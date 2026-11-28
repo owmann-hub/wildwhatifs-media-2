@@ -9,7 +9,7 @@
   "blogId": "7970179",
   "free_plan_posts_per_month": 20,
   "posts_used": {
-   "2026-11": 17
+   "2026-11": 18
   }
  },
  "zapier_youtube_connection_id": "024e8223-8129-8378-ae74-36264dc05b99",
@@ -829,11 +829,15 @@
    "caption": "A table by the sea, and your food is ten minutes away. Then the sea starts rising one metre every second: the terrace, your car, the church, the Statue of Liberty, the Eiffel Tower, Everest… and it doesn't stop. Mittens keeps playing chess. How long would you wait for your food? 👇",
    "hashtags": "#whatif #sealevel #science #ocean #shorts",
    "youtube": {
-    "status": "pending",
-    "due": "2026-11-28T20:57-03:00"
+    "status": "posted",
+    "id": "qbv9Bj6qs2s",
+    "url": "https://www.youtube.com/shorts/qbv9Bj6qs2s",
+    "posted_at": "2026-11-28T20:59-03:00",
+    "via": "zapier"
    },
    "tiktok": {
-    "status": "pending",
+    "status": "scheduled",
+    "metricool_id": 445943402,
     "due": "2026-11-28T23:05-03:00"
    },
    "instagram": {
