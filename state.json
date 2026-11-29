@@ -843,8 +843,13 @@
     "url": "https://www.tiktok.com/@wild.what.if/video/7713408755362303252"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-11-29T06:35"
+    "status": "posted",
+    "due": "2026-11-29T06:35",
+    "id": "17922501528534581",
+    "shortcode": "DgUhlI0BfVR",
+    "url": "https://www.instagram.com/reel/DgUhlI0BfVR/",
+    "posted_at": "2026-11-29T06:39-03:00",
+    "ai_label": true
    },
    "style": "A_explainer",
    "opening": "calm (★.1: you and Mittens at the trattoria table with the chessboard + title only for the first ~3.5 s; the waiter steps out at 3.6 s: 'TEN MINUTES!')",
