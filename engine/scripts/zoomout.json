@@ -1,0 +1,122 @@
+[
+ {
+  "id": "n0",
+  "text": "What if you zoomed out ten times further every second?",
+  "formula": "Title question word for word (STANDARD 1.3); the rate is in the title (0.13). The big number is your view's DISTANCE from you: d(s) = 1 m x 10^s, s = seconds since you pressed the button (small label 'AFTER s SECONDS', floor(s))."
+ },
+ {
+  "id": "n1",
+  "text": "Sunday. Rooftop couch. Nothing good on TV.",
+  "formula": "Opening wish / stake (0.14): something good to watch. Paid off by n22 ('You just watched everything')."
+ },
+ {
+  "id": "n2",
+  "text": "Standing up, you can see about five kilometres. That's the horizon.",
+  "formula": "Reality first (2.11) + LEAN: horizon distance d = sqrt(2 R h) = sqrt(2 x 6,371,000 m x 1.7 m) = 4,654 m ~ 'about five kilometres' (eye height 1.7 m, Earth radius 6,371 km)."
+ },
+ {
+  "id": "n3",
+  "text": "Press this, and every second, your view is ten times further away.",
+  "formula": "Explains the rule before it happens (1.4): d multiplies by 10 each second."
+ },
+ {
+  "id": "n4",
+  "text": "In twenty-seven seconds, you'd see the whole universe.",
+  "formula": "SNAPBACK: observable universe diameter ~93 billion light-years = 8.8e26 m (radius 4.4e26 m). From 1 m, 10^27 m = 1 m x 10^27 -> 27 seconds; at d = 10^27 m the whole ball fits in the frame."
+ },
+ {
+  "id": "n5",
+  "text": "One second. Ten metres. Your roof, and one confused pigeon.",
+  "formula": "d(1) = 10 m above you: the frame is ~4.8 m wide (horizontal field of view 26.8 deg: width = 2 x d x tan(13.4 deg) = 0.48 d) -> the whole roof terrace."
+ },
+ {
+  "id": "n6",
+  "text": "Two seconds. A hundred metres. The neighbour films it, and hates the lighting.",
+  "formula": "d(2) = 100 m, frame ~48 m wide x 85 m tall -> the neighbouring roofs. THE FILMER on the next roof films upward (bubble: 'BAD LIGHTING!')."
+ },
+ {
+  "id": "n7",
+  "text": "Three seconds. One kilometre. A hot-air balloon floats right past you.",
+  "formula": "d(3) = 1,000 m. Hot-air balloons usually fly from a few hundred metres up to about 1-3 km; ours is at 1,000 m, so it is right beside the view."
+ },
+ {
+  "id": "n8",
+  "text": "Four seconds. Ten kilometres. That's where passenger jets fly.",
+  "formula": "d(4) = 10,000 m. Airliners cruise at about 10-12 km (33,000-39,000 ft). A jet passes just under the view."
+ },
+ {
+  "id": "n9",
+  "text": "Five seconds. A hundred kilometres. The air ends here. That's space.",
+  "formula": "d(5) = 100 km = the Karman line, the usual edge of space (FAI); above it there is almost no air (the blue haze over the ground disappears)."
+ },
+ {
+  "id": "n10",
+  "text": "Four hundred kilometres. The space station shoots past.",
+  "formula": "ISS orbits about 400-420 km up at about 28,000 km/h (NASA/ESA/CSA). d = 400 km at s = log10(4e5) = 5.6 s."
+ },
+ {
+  "id": "n11",
+  "text": "Seven seconds. The whole Earth. And you still haven't got up.",
+  "formula": "d(7) = 10,000 km above the surface = 16,371 km from Earth's centre; Earth's angular radius = asin(6,371/16,371) = 22.9 deg ~ the vertical half field of view (23 deg) -> the whole Earth just fits top to bottom. Narrator against the hero (setup: the couch)."
+ },
+ {
+  "id": "n12",
+  "text": "Eight seconds. Half a million kilometres. You pass the Moon.",
+  "formula": "d(8.7) = 10^8.7 m = 501,000 km ~ half a million km (label shows 8 s). The Moon is 384,400 km from Earth (NASA), so you have just passed it; it rises into view below you."
+ },
+ {
+  "id": "n13",
+  "text": "Then Mittens sits on the remote.",
+  "formula": "HALFWAY TWIST (STANDARD 4): reset. Setup: the remote is put down next to Mittens at 12 s."
+ },
+ {
+  "id": "n14",
+  "text": "Straight back in. You left the remote next to Mittens.",
+  "formula": "Zoom in: d goes back to 1 m. Narrator against the hero."
+ },
+ {
+  "id": "n15",
+  "text": "You take it back. Twelve seconds. A billion kilometres. The Sun.",
+  "formula": "Second climb (bigger). d(12) = 1e9 km; Earth-Sun 149.6 million km -> the Sun is in view, Earth a dot."
+ },
+ {
+  "id": "n16",
+  "text": "Fourteen seconds. Voyager 1. This month, it reached one light-day away.",
+  "formula": "TREND NOD (current news): NASA's Voyager 1 reached one light-day (~25.9 billion km = 2.59e13 m) from Earth on Nov 17-18, 2026 (NASA SVS 'How far away is Voyager 1? One light-day, explained'; EarthSky). d(14) = 1e14 m = 100 billion km -> Voyager and all the planets' orbits (Neptune 4.5 billion km) are in view."
+ },
+ {
+  "id": "n17",
+  "text": "Seventeen seconds. The nearest star. Four light-years away.",
+  "formula": "1 light-year = 9.461e15 m. d(17) = 1e17 m = 10.6 light-years. Proxima Centauri 4.24 ly (4.0e16 m), the nearest star to the Sun."
+ },
+ {
+  "id": "n18",
+  "text": "Twenty-one seconds. The whole Milky Way. Hundreds of billions of stars.",
+  "formula": "Milky Way disc ~100,000 ly across, 100-400 billion stars (NASA); the Sun is ~26,000 ly from the centre. d(21.5) = 3.2e21 m = 334,000 ly -> the whole disc fits (label shows 21 s)."
+ },
+ {
+  "id": "n19",
+  "text": "Twenty-three seconds. Andromeda, our neighbour galaxy.",
+  "formula": "Andromeda (M31) is ~2.5 million ly away (2.37e22 m); d(23) = 1e23 m = 10.6 million ly."
+ },
+ {
+  "id": "n20",
+  "text": "Twenty-seven seconds. The whole observable universe.",
+  "formula": "Observable universe ~93 billion ly across (radius 46.5 billion ly = 4.4e26 m; Britannica/NASA). d(27.4) = 2.5e27 m = 266 billion ly -> the whole ball fits (label shows 27 s)."
+ },
+ {
+  "id": "n21",
+  "text": "And past that? Wait. Is that Mittens?",
+  "formula": "Absurd final image (0.15) + loop (1.10): beyond what anyone can see, the universe turns out to be the glowing marble Mittens was playing with in the first shot (set up at 0 s). Counter keeps climbing."
+ },
+ {
+  "id": "n22",
+  "text": "You wanted something to watch. You just watched everything.",
+  "formula": "Callback paying off n1."
+ },
+ {
+  "id": "n23",
+  "text": "At which second would you stop zooming?",
+  "formula": "Closing question, specific and answerable (STANDARD 1.9)."
+ }
+]

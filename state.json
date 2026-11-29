@@ -864,6 +864,38 @@
    "qa": "PASS (with 2 noted deviations): render.mjs qa 0.5 s -> 1 flag (17.5-25.5 s focus_hidden by the water plane = you floating chest-deep in the ring; false alarm, checked by eye). ~45 stills + 5 qa.py sheets (1 fps) viewed. qa.py: 66.5 s, no black/frozen stretches, loudness ok, first line = title, last line is a question. Title on screen + spoken from frame 0; calm opening; one big number (+sea level) with a small label (SEA LEVEL · AFTER <time>) + one italic caption only; every step visible: terrace floods and chairs float, your red car floats away, everyone floats (Unbothered man eating, waiter with tray, Salesman), restaurant roof + town under, church tower goes under (pigeons leave), Statue of Liberty torch, Eiffel Tower top, Burj Khalifa spire, Everest summit sink beside you; twist: no land left, the sky turns black, the Moon goes under, the Sun touches the sea (steam). Counter matches every narrated milestone and is still climbing on the last frame (+1.2 billion km, ~37,000 years). Mittens cam 3x (car, Eiffel, Moon); one boom zoom on Mittens' deadpan face at 62.9 s (snapzoom); chess-genius Mittens nod ('CHECK.' at Everest). Mix: voice-over-music 9.0 dB, voice-over-effects 19.5 dB; 1080x1920, 38.6 MB (no-music 38.6 MB). DEVIATIONS: (1) no loop - the last frame (space) cannot match the calm terrace opening while the counter keeps climbing; (2) in the world-sea part Mittens sits at the right edge of frame (partly cropped) and there are ~1.5 s camera pans with only you in frame between landmarks (36-37.5 s, 41-42 s).",
    "version": "Nov 26 STANDARD (★ calm, rewarding, simple). Sea level L = 1 m x seconds, formulas in engine/scripts/searise.json. Triple hook: question 0-2.4 s, wish (food 10 min) 2.7 s, lean (real rise 4.5 mm/yr) 6.0 s, snapback (1 m/s = 7 billion times faster) 9.2 s. Twist at 46 s: no land left, the sea keeps rising into space. Callback: 'And your food? Still ten minutes away.'",
    "notes": "Facts checked: NASA sea-level rate 4.5 mm/yr (2023-24, NASA Sea Level Change Portal / Earthdata Feb 2025); UNSW float tests ~60 cm floats a small car (VICSES '15 to Float'); Statue of Liberty 93 m ground to torch (NPS); Eiffel 330 m on ~33 m ground; Burj Khalifa 828 m; Everest 8,849 m; Karman line 100 km (27.8 h); Moon 384,400 km - radii -> 11.9 yr; Sun 149.6 M km - radii -> 4,718 yr. Each milestone happens at the narrated time on the counter."
+  },
+  {
+   "slug": "zoomout",
+   "post_date": "2026-11-29",
+   "file": "videos/2026-11-29-zoomout.mp4",
+   "file_tiktok": "videos/2026-11-29-zoomout-nomusic.mp4",
+   "title": "WHAT IF you zoomed out ten times further every second? 🔭",
+   "caption": "Sunday, a rooftop couch, nothing good on TV. Then every second your view is ten times further away: your roof, a hot-air balloon, a passenger jet, the space station, the Moon, Voyager 1, the Milky Way… and Mittens sits on the remote. At which second would you stop zooming? 👇",
+   "hashtags": "#whatif #space #universe #science #shorts",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-11-29T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-11-29T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-11-30T06:35"
+   },
+   "style": "A_explainer",
+   "opening": "calm (★.1: you lying on the rooftop couch with Mittens loafing on your belly batting a glowing marble, the Pigeon on the backrest, title only for the first ~3 s; the counter appears at 13.5 s when the zoom starts)",
+   "place": "rooftop terrace couch (tiled roof terrace with pergola, string lights and an outdoor TV) in an old European town at golden hour; the view rises straight up: the roof, the street block, the town, the river valley, the coast, the Earth, the Moon, then (after the twist) the Sun and planets, Voyager 1, the nearest stars, the Milky Way, Andromeda, the cosmic web - which turns out to be Mittens' marble back on the couch",
+   "cast": [
+    "THE PIGEON (on the couch backrest, judging; looks up at the zoom: 'COO??', then flies off)",
+    "THE FILMER (on the next roof filming it with his phone: 'BAD LIGHTING!')"
+   ],
+   "no_narrator_test": false,
+   "duration_s": 86.8,
+   "qa": "PASS (1 noted deviation): render.mjs qa 0.5 s -> 7 'focus_hidden' ranges, all checked by eye: 12-16.5/53-54 s = Mittens lying on your belly between you and the top-down camera (fixed by raising the camera; you and Mittens both readable), 33-41.5/55 s = the ground maps / Earth under the 'you are here' ring (false alarm), 28 s = the balloon passing under the view (intended), 80.5-83.5 s = Mittens in front of you in the closing shot (intended). ~70 stills + 6 qa.py sheets (1 fps) viewed. Fixed after the first full render: a 3-line caption at 21-25 s cut off by the counter (smaller font, re-rendered 21-25.5 s) and a single-frame white glow on Earth at 45.47 s (frame replaced by its neighbour). qa.py: 86.8 s, no black/frozen stretches, loudness ok (max -1.2 dB), first line = title, last line is a question. Title on screen + spoken from frame 0; calm opening; one big number (DISTANCE) with a small label (DISTANCE · AFTER n SECONDS = floor(s)) + one italic caption only. Every step visible: your roof + confused pigeon (10 m), the Filmer on the next roof (100 m), hot-air balloon passes right under the view with waving passengers (1 km), passenger jet crosses under you (10 km), blue haze gone (100 km), the ISS crosses big (415 km), the whole Earth (10,000 km), the Moon rises into view (half a million km); TWIST at 48.4 s: Mittens sits on the remote -> rush back in to the couch; second climb: the Sun with the planets' orbits, Voyager 1 with its path, the nearest stars, the Milky Way spiral, Andromeda, the cosmic web / observable universe -> it is Mittens' glowing marble (loop: the last shot = the opening shot). Counter matches every narrated milestone and is still climbing on the last frame (233 trillion light-years). Mittens cam 2x (jet shock, smug on the remote); one boom zoom on Mittens' deadpan face at 83.15 s (snapzoom); trend nod: Voyager 1 reached one light-day from Earth on Nov 17-18, 2026. Mix: voice-over-music 9.0 dB, voice-over-effects 21.5 dB; 1080x1920, 33.7 MB (no-music 33.6 MB). DEVIATION: qa.py 'ending too still' (motion 2.1 vs 4.4) - the last 3 s are the loop back to the calm couch opening shot (STANDARD 1.10) while the counter keeps climbing; Mittens is not visible in the space shots (8.7-29 s of zoom) except via the Mittens cam.",
+   "version": "Nov 26 STANDARD (★ calm, rewarding, simple). Distance d = 1 m x 10^s, formulas in engine/scripts/zoomout.json. Triple hook: question 0-2.7 s, wish (nothing good on TV) 3.2 s, lean (real horizon ~5 km) 6.4 s, rule 10.3 s, snapback (27 seconds to the whole universe) 14.0 s. Twist at 48.4 s (Mittens sits on the remote)."
   }
  ],
  "premise_bank": [
@@ -891,7 +923,8 @@
   "bubblegum",
   "spinfaster",
   "jumpdouble",
-  "searise"
+  "searise",
+  "zoomout"
  ],
  "plan_november": [
   {
@@ -1096,7 +1129,9 @@
    "notes": "RUNAWAY FORMAT (see format_v5.rules[0]). Distance counter powers of ten: 1 m -> city -> Earth -> Moon orbit -> Solar System -> Milky Way -> observable universe. Place: slouching on the couch with the remote. Check every number before scripting.",
    "tiktok": true,
    "style": "A_explainer",
-   "no_narrator_test": false
+   "no_narrator_test": false,
+   "made": "2026-11-29",
+   "note_made": "title with the rate: 'WHAT IF you zoomed out ten times further every second?'; rooftop couch; counter = distance d = 10^s m; steps roof, street, balloon 1 km, jet 10 km, space 100 km, ISS 415 km, Earth, Moon; twist (Mittens sits on the remote); Sun, Voyager 1 (one light-day, Nov 2026 news), nearest star, Milky Way, Andromeda, observable universe = Mittens' marble (loop)"
   },
   {
    "post_date": "2026-11-30",
@@ -1716,6 +1751,10 @@
   {
    "slug": "searise",
    "place": "seaside trattoria terrace in a hilly harbour town (golden hour), then the open world sea and space"
+  },
+  {
+   "slug": "zoomout",
+   "place": "rooftop terrace couch in an old European town at golden hour, then straight up to the universe"
   }
  ],
  "cast_log": [
@@ -1817,6 +1856,13 @@
    "cast": [
     "unbothered (next table, keeps eating spaghetti on his floating chair)",
     "salesman (swim rings €10)"
+   ]
+  },
+  {
+   "slug": "zoomout",
+   "cast": [
+    "pigeon (couch backrest, 'COO??')",
+    "filmer (next roof, 'BAD LIGHTING!')"
    ]
   }
  ],
