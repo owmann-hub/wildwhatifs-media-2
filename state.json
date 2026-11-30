@@ -2058,5 +2058,89 @@
    "tiktok": true,
    "no_narrator_test": false
   }
+ ],
+ "weekly_reports": [
+  {
+   "date": "2026-11-30",
+   "week": "posts of 2026-11-23..2026-11-29",
+   "instagram": {
+    "source": "vidIQ owner insights (cost 5 credits, not free)",
+    "total_views": 8910,
+    "prev_week_views": 9194,
+    "per_reel": {
+     "rain": [
+      1794,
+      "35s",
+      58.1
+     ],
+     "fallforever": [
+      231,
+      "43s",
+      31.6
+     ],
+     "ants": [
+      1927,
+      "38s",
+      52.1
+     ],
+     "bubblegum": [
+      1874,
+      "39s",
+      52.3
+     ],
+     "spinfaster": [
+      1444,
+      "40s",
+      53.3
+     ],
+     "jumpdouble": [
+      968,
+      "62s",
+      57.2
+     ],
+     "searise": [
+      672,
+      "66s",
+      38.3
+     ]
+    },
+    "per_reel_format": "[views, length, avg watched %]",
+    "best": "ants 1,927 (38 s, 52%)",
+    "worst": "fallforever 231 (43 s, 31.6% watched, 32.8% skip)",
+    "note": "zoomout (86 s) at 228 after <1 day; shares/saves ~0 all week"
+   },
+   "tiktok": {
+    "source": "Metricool (free), lifetime views",
+    "total_views": 1123,
+    "avg_per_post": 160,
+    "prev_week_avg_per_post": 234,
+    "per_post": {
+     "rain": 227,
+     "fallforever": 131,
+     "ants": 126,
+     "bubblegum": 106,
+     "spinfaster": 208,
+     "jumpdouble": 187,
+     "searise": 138
+    },
+    "best": "rain 227",
+    "worst": "bubblegum 106",
+    "note": "zoomout not synced yet; 0 shares on every post; all automatic Metricool posts"
+   },
+   "youtube": {
+    "source": "Metricool channel evolution only; per-video data empty, vidIQ credits too low",
+    "subscribers": "19 (Nov 22) -> 24 (Nov 27)",
+    "daily_views": "2,006 on Nov 23; later days not reported",
+    "per_video": null
+   },
+   "other_channels": "not checked: vidIQ balance 2 credits (calls cost 5); watchlist rotation not advanced",
+   "suggestions": [
+    "Keep 35-45 s (already in STANDARD since Nov 30). This week confirms it: Reels of 35-40 s averaged ~1,760 IG views, 62-86 s ones 230-970.",
+    "Premise: winners were one everyday object that keeps growing (ant, gum bubble, rain); the loser was abstract speed on the hero (fallforever). Prefer a visible object that grows and breaks things.",
+    "TikTok: automatic Metricool posts average 160 views vs 600-1,500 when posted by hand with an in-app sound. Test posting 2-3 next week by hand with a trending sound.",
+    "vidIQ: monthly 150 credits ran out before this report and reset Dec 7 19:10 UTC. Move the weekly report to Tuesday, or skip the 5-credit IG call on other days, so YouTube retention and the trend scan can run."
+   ],
+   "vidiq_credits_left": 2
+  }
  ]
 }
