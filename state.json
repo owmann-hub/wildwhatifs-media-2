@@ -1149,15 +1149,6 @@
    "no_narrator_test": false,
    "made": "2026-11-29",
    "note_made": "title with the rate: 'WHAT IF you zoomed out ten times further every second?'; rooftop couch; counter = distance d = 10^s m; steps roof, street, balloon 1 km, jet 10 km, space 100 km, ISS 415 km, Earth, Moon; twist (Mittens sits on the remote); Sun, Voyager 1 (one light-day, Nov 2026 news), nearest star, Milky Way, Andromeda, observable universe = Mittens' marble (loop)"
-  },
-  {
-   "post_date": "2026-11-30",
-   "slug": "stairs",
-   "premise": "What if every step you climbed was twice as tall as the last?",
-   "notes": "RUNAWAY FORMAT (see format_v5.rules[0]). Step height 15 cm x 2^n: step 5 ~2.4 m, 10 ~77 m, 15 ~2.5 km, 20 ~79 km (edge of space), 25 ~2,500 km. Place: apartment stairwell with grocery bags. Check every number before scripting.",
-   "tiktok": true,
-   "style": "A_explainer",
-   "no_narrator_test": false
   }
  ],
  "style_notes": [
@@ -1911,5 +1902,115 @@
    "why": "owner reference Nov 15 (humans disappeared time-lapse)"
   }
  ],
- "watchlist_last": null
+ "watchlist_last": null,
+ "plan_december": [
+  {
+   "post_date": "2026-11-30",
+   "slug": "moon-gone",
+   "type": "timelapse",
+   "premise": "What if the Moon disappeared tonight?",
+   "notes": "TYPE TIME-LAPSE: one place, time jumps forward (1 min, 1 hour, 1 day, 1 year...), we watch it change; counter = time. Real effects in order: no moonlight, tides shrink to about a third (Sun tides remain), nights much darker, nocturnal animals confused, over thousands of years Earth's axis wobbles more and seasons go wild. Start: hero on a beach at night with a date/picnic. Twist: the tide goes out and doesn't come back the same. Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-01",
+   "slug": "no-internet",
+   "type": "rule",
+   "premise": "What if the internet disappeared for one day?",
+   "notes": "TYPE RULE CHANGE: one rule of the world changes for a day; no doubling counter - the counter is the clock (8:00, 9:00...); funny everyday consequences growing through the day (home, street, school/office, city, world). Hero wakes up: no phone alarm, no maps, card payments fail, trains and planes delayed, people talk to each other, paper maps, Mittens finally gets attention. Keep facts real (banks, flights, hospitals use networks; offline backups exist). Ending: it comes back and everyone checks their phone at once. Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-02",
+   "slug": "mittens-vs-lion",
+   "type": "duel",
+   "premise": "What if Mittens fought a lion and both doubled every minute?",
+   "notes": "TYPE DUEL: two things compete step by step; the viewer wants to know who wins; scoreboard instead of a counter. Scoreboard: size and weight of each, real comparisons; the lion keeps the lead until a twist (cats are relatively stronger/faster for their size, Mittens is smarter, uses the chess brain). Funny, no gore: they just get huge and knock buildings over. Mittens wins (smug). Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-03",
+   "slug": "never-dark",
+   "type": "rule",
+   "premise": "What if the sky never got dark again?",
+   "notes": "TYPE RULE CHANGE: one rule of the world changes for a day; no doubling counter - the counter is the clock (8:00, 9:00...); funny everyday consequences growing through the day (home, street, school/office, city, world). 24-hour daylight: sleep problems, plants, animals, streetlights off forever, ice cream sales, people at the beach at 3 am, birds confused, cities overheat. Use real facts from places with midnight sun (Norway, Alaska). Hero just wants to sleep. Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-04",
+   "slug": "blackhole-kitchen",
+   "type": "race",
+   "premise": "What if a tiny black hole appeared in your kitchen?",
+   "notes": "TYPE RACE: the hero against/next to real things at each step, twist halfway. Size starts as a marble-sized black hole with real-ish physics (a black hole with Earth's mass would be ~1.8 cm wide). Steps: it eats the sugar, the spoon, the table, the fridge, the house, the street... everyday things visibly pulled and stretched. Twist: Mittens jumps in to get his toy and comes out 'spaghettified' fine (cartoon). Keep physics claims simple and correct. Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-05",
+   "slug": "last-person",
+   "type": "timelapse",
+   "premise": "What if you were the last person on Earth?",
+   "notes": "TYPE TIME-LAPSE: one place, time jumps forward (1 min, 1 hour, 1 day, 1 year...), we watch it change; counter = time. Day 1 free pizza and empty streets; week 1 power plants stop; month 1 cities dark; year 1 plants take roads; 10 years buildings crack; Mittens always there. Twist: a ringing phone halfway (it's just a recording). Real facts on how long infrastructure lasts. Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-06",
+   "slug": "thoughts-loud",
+   "type": "rule",
+   "premise": "What if everyone could hear your thoughts for one day?",
+   "notes": "TYPE RULE CHANGE: one rule of the world changes for a day; no doubling counter - the counter is the clock (8:00, 9:00...); funny everyday consequences growing through the day (home, street, school/office, city, world). Comedy rule-change: at breakfast, in the bus, at school/office, on a date; escalating awkwardness and honesty; the whole city goes quiet; ends with Mittens' thoughts (he thinks about chess). No science counter: clock counter. Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-07",
+   "slug": "meteor-street",
+   "type": "race",
+   "premise": "What if a meteorite landed on your street every hour, each one twice as big?",
+   "notes": "TYPE RACE: the hero against/next to real things at each step, twist halfway. Pebble, football, car, house, stadium, mountain-size (Chicxulub ~10 km). Real comparisons and craters. Hero keeps moving the car. Fictional, no real event or victims; nobody gets hurt on screen (people run away comically). Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-08",
+   "slug": "no-mosquitoes",
+   "type": "rule",
+   "premise": "What if all mosquitoes disappeared tomorrow?",
+   "notes": "TYPE RULE CHANGE: one rule of the world changes for a day; no doubling counter - the counter is the clock (8:00, 9:00...); funny everyday consequences growing through the day (home, street, school/office, city, world). Real science: they cause most deaths among animals via disease, but some birds, fish and bats eat them; scientists think most ecosystems would adapt. Hero's summer night without bites; then the food-chain twist. Keep claims accurate and gentle. Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-09",
+   "slug": "ice-cream-melt",
+   "type": "duel",
+   "premise": "What if your ice cream and the polar ice melted at the same speed?",
+   "notes": "TYPE DUEL: two things compete step by step; the viewer wants to know who wins; scoreboard instead of a counter. Duel scoreboard: your cone vs the world's ice; real numbers on sea level if all ice melted (~70 m). Neutral science only, no politics or blame. Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-10",
+   "slug": "gravity-flip-school",
+   "type": "rule",
+   "premise": "What if gravity flipped every hour at school?",
+   "notes": "TYPE RULE CHANGE: one rule of the world changes for a day; no doubling counter - the counter is the clock (8:00, 9:00...); funny everyday consequences growing through the day (home, street, school/office, city, world). Classroom chaos, backpacks on the ceiling, lunch floating, sports hall, the whole town; clock counter; Mittens unbothered upside down. Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-11",
+   "slug": "sun-basketball",
+   "type": "race",
+   "premise": "What if the Sun shrank to the size of a basketball?",
+   "notes": "TYPE RACE: the hero against/next to real things at each step, twist halfway. Real physics: it would become a black hole only if much smaller (Sun's Schwarzschild radius ~3 km); a basketball-sized Sun with the same mass = black hole; Earth's orbit unchanged; sky goes dark after 8 min 20 s. Steps show the 8-minute delay, cold, snow on the beach. Check every number before scripting. Max 50 s.",
+   "tiktok": true,
+   "no_narrator_test": false
+  }
+ ]
 }

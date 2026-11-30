@@ -25,7 +25,7 @@ Model: polystoriesdaily "What would happen if your speed doubled every minute?" 
    A number going up is not a reward. Seeing what that number DOES to the world is. Every step must show at least one of these moments clearly, with the hero and Mittens reacting.
 3. **Steady pace:** about 4–5 seconds per step, one short sentence per step (in the caption and spoken by the narrator). Never rushed, never nerve-wracking.
 4. **Halfway twist** (around the middle): something resets or changes the race. A rival joins with their own counter, the rules flip, or it starts again in a new place. Then a second climb, bigger than the first, all the way to the end.
-5. **No length limit.** Any length is fine (40–120 s) as long as every step pays off. Cut any step that isn't a reward.
+5. **Length 35–50 s** (Nov 30 data: after the length limit was removed, videos grew to 62–86 s and views fell from ~1,900 to 218 on Instagram; the 35–40 s ones did best). Cut any step that isn't a reward.
 6. **Very little on screen:**
    - the hero and the thing he is up against;
    - one big number with a small label under it;
@@ -64,10 +64,19 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 
 ---
 
+## TOPICS (owner, Nov 30: "the topic is the problem… change them up and have them be more interesting")
+
+1. **Rotate four video types; never the same type two days in a row:** RACE (hero vs. real things), TIME-LAPSE (one place, time jumps), RULE CHANGE (one rule of the world changes for a day, the clock is the counter), DUEL (two things compete, scoreboard).
+2. **"Doubles every X" premises: at most 1 video in 4.** They had become the same video every day.
+3. **Pick topics people already wonder about or talk about:** classic what-ifs (the Moon disappears, black holes, the last person on Earth), everyday life (internet, sleep, school, food, pets), and Mittens. Avoid abstract ones (zooming out, folding paper, relativity).
+4. **The plan lives in state.json `plan_december`** (then the next month's plan); follow each entry's type and notes.
+
+---
+
 ## 1. Structure
 
 1. **Runaway format.** The premise is a process that never stops and keeps multiplying ("you fold paper and never stop", "every jump is twice as high"), not "X for 5 seconds".
-2. **Length:** no fixed limit (see ★.5).
+2. **Length:** 35–50 s (see ★.5).
 2b. (Removed Nov 26: the meme opening is replaced by the calm opening in ★.1.)
 3. **Say the "what if" the same way every time, from the very first frame.** The title is on screen from frame 0 (over the payoff opening too), and the narrator starts saying it at second 0, word for word ("What if you folded a piece of paper and never stopped?"). Context must never wait until after the opening: delaying it raises the skip rate (owner's hook-method reference, Nov 20). Every video, no exceptions.
 3b. **Triple hook in the first ~6 seconds** (from Kallaway's "Triple Hook Method", owner Nov 20):
