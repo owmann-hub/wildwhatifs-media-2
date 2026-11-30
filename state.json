@@ -913,6 +913,39 @@
    "duration_s": 86.8,
    "qa": "PASS (1 noted deviation): render.mjs qa 0.5 s -> 7 'focus_hidden' ranges, all checked by eye: 12-16.5/53-54 s = Mittens lying on your belly between you and the top-down camera (fixed by raising the camera; you and Mittens both readable), 33-41.5/55 s = the ground maps / Earth under the 'you are here' ring (false alarm), 28 s = the balloon passing under the view (intended), 80.5-83.5 s = Mittens in front of you in the closing shot (intended). ~70 stills + 6 qa.py sheets (1 fps) viewed. Fixed after the first full render: a 3-line caption at 21-25 s cut off by the counter (smaller font, re-rendered 21-25.5 s) and a single-frame white glow on Earth at 45.47 s (frame replaced by its neighbour). qa.py: 86.8 s, no black/frozen stretches, loudness ok (max -1.2 dB), first line = title, last line is a question. Title on screen + spoken from frame 0; calm opening; one big number (DISTANCE) with a small label (DISTANCE · AFTER n SECONDS = floor(s)) + one italic caption only. Every step visible: your roof + confused pigeon (10 m), the Filmer on the next roof (100 m), hot-air balloon passes right under the view with waving passengers (1 km), passenger jet crosses under you (10 km), blue haze gone (100 km), the ISS crosses big (415 km), the whole Earth (10,000 km), the Moon rises into view (half a million km); TWIST at 48.4 s: Mittens sits on the remote -> rush back in to the couch; second climb: the Sun with the planets' orbits, Voyager 1 with its path, the nearest stars, the Milky Way spiral, Andromeda, the cosmic web / observable universe -> it is Mittens' glowing marble (loop: the last shot = the opening shot). Counter matches every narrated milestone and is still climbing on the last frame (233 trillion light-years). Mittens cam 2x (jet shock, smug on the remote); one boom zoom on Mittens' deadpan face at 83.15 s (snapzoom); trend nod: Voyager 1 reached one light-day from Earth on Nov 17-18, 2026. Mix: voice-over-music 9.0 dB, voice-over-effects 21.5 dB; 1080x1920, 33.7 MB (no-music 33.6 MB). DEVIATION: qa.py 'ending too still' (motion 2.1 vs 4.4) - the last 3 s are the loop back to the calm couch opening shot (STANDARD 1.10) while the counter keeps climbing; Mittens is not visible in the space shots (8.7-29 s of zoom) except via the Mittens cam.",
    "version": "Nov 26 STANDARD (★ calm, rewarding, simple). Distance d = 1 m x 10^s, formulas in engine/scripts/zoomout.json. Triple hook: question 0-2.7 s, wish (nothing good on TV) 3.2 s, lean (real horizon ~5 km) 6.4 s, rule 10.3 s, snapback (27 seconds to the whole universe) 14.0 s. Twist at 48.4 s (Mittens sits on the remote)."
+  },
+  {
+   "slug": "moongone",
+   "post_date": "2026-11-30",
+   "type": "timelapse",
+   "file": "videos/2026-11-30-moongone.mp4",
+   "file_tiktok": "videos/2026-11-30-moongone-nomusic.mp4",
+   "title": "WHAT IF the Moon disappeared tonight? 🌕",
+   "caption": "A full Moon over the beach, and you just want one good selfie with it. Click. It's gone. The night goes dark, the Milky Way comes out, high tide comes in less than half as high and the boats stay stuck… then Earth starts to wobble. Mittens keeps playing chess. What would you miss most about the Moon? 👇",
+   "hashtags": "#whatif #moon #space #science #shorts",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-11-30T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-11-30T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-01T06:35"
+   },
+   "style": "A_explainer",
+   "opening": "calm (★.1: you sitting on the picnic blanket with Mittens and his chessboard, the full Moon over the sea behind you, title only for the first ~4 s; you raise the phone for a selfie at 2.6 s, the proposing couple walks in at 4.2 s)",
+   "place": "night beach in a small seaside town (picnic blanket + lantern, little harbour with fishing boats on the sand and a stone jetty, promenade lamps, lighthouse and a far shore with warm town lights); time-lapse in the same place: dark night, Milky Way, the six-hour tide, then a million years of snowy winters, hot summers, the midnight Sun and polar night",
+   "cast": [
+    "BAD TIMING (a man proposing at the water's edge just as the Moon goes; in the dark: 'WHERE'S THE RING?!', she looks with her phone torch)",
+    "THE UNBOTHERED PERSON (deckchair, keeps eating his sandwich through every season)"
+   ],
+   "no_narrator_test": false,
+   "duration_s": 49.6,
+   "qa": "PASS (2 noted deviations): render.mjs qa 0.5 s -> 0 flags (checked twice, after the last change too). qa.py: 49.6 s, no black/frozen stretches, loudness ok, first line = title, last line is a question, loop ok (last frame = opening shot at night). 4 qa.py sheets (1 fps) + ~40 stills viewed. Title on screen + spoken from frame 0; calm opening; one big number (time since the Moon vanished: 0 SECONDS -> 1 SECOND -> 1 MINUTE -> 6 HOURS -> 1,000,000 YEARS -> 10,000,000 YEARS -> still climbing at ~30 million years on the last frame) with the small label 'WITHOUT THE MOON' + one italic caption. Every step visible: the Moon vanishes at the click (selfie), the beach goes dark and the proposal loses the ring, the Milky Way comes out, the stars wheel round during the 6 hours, high tide stops well short of the seaweed line and the fisherman can't push his boat off the sand, TWIST at 28.2 s (days and nights rush by), snow buries the beach (you shiver, Mittens moves a chess piece: 'CHECK.'), a hot summer with the Sun high, the midnight Sun circling, a polar-night winter, the payoff close-up on your blurry selfie. Mittens cam 2x (Milky Way: happy; snow: annoyed); one boom zoom on Mittens' shocked face at 7.2 s (snapzoom). Trend nod: Mittens the smug chess genius (last used Nov 28, within 1 in 3). Mix: voice-over-music 9.0 dB, voice-over-effects 20.6 dB; 1080x1920, 39.1 MB (no-music 39.0 MB). DEVIATIONS: (1) Mittens is not in frame during the harbour shot (18.6-28.2 s, the tide step) - he is just behind the camera on the blanket; (2) final encode used -maxrate 6M instead of 9M to stay under the 40 MB file limit (the starfield made the 9M encode 57 MB).",
+   "facts_file": "engine/scripts/moongone.json"
   }
  ],
  "premise_bank": [
@@ -1763,6 +1796,10 @@
   {
    "slug": "zoomout",
    "place": "rooftop terrace couch in an old European town at golden hour, then straight up to the universe"
+  },
+  {
+   "slug": "moongone",
+   "place": "night beach with a picnic blanket and a little fishing harbour (full Moon, then time-lapse seasons)"
   }
  ],
  "cast_log": [
@@ -1872,6 +1909,13 @@
     "pigeon (couch backrest, 'COO??')",
     "filmer (next roof, 'BAD LIGHTING!')"
    ]
+  },
+  {
+   "slug": "moongone",
+   "cast": [
+    "bad timing (proposal at the water's edge, loses the ring in the dark)",
+    "unbothered (deckchair, sandwich through every season)"
+   ]
   }
  ],
  "youtube_note": "Nov 25: NEVER post YouTube via Metricool - the ants Short posted that way (with the synthetic-content flag) got 17 views in 11 h vs a 1,000-2,700 floor for Zapier uploads. If Zapier fails: retry, then the 23:31 check asks the owner to upload by hand.",
@@ -1911,7 +1955,9 @@
    "premise": "What if the Moon disappeared tonight?",
    "notes": "TYPE TIME-LAPSE: one place, time jumps forward (1 min, 1 hour, 1 day, 1 year...), we watch it change; counter = time. Real effects in order: no moonlight, tides shrink to about a third (Sun tides remain), nights much darker, nocturnal animals confused, over thousands of years Earth's axis wobbles more and seasons go wild. Start: hero on a beach at night with a date/picnic. Twist: the tide goes out and doesn't come back the same. Check every number before scripting. Max 50 s.",
    "tiktok": true,
-   "no_narrator_test": false
+   "no_narrator_test": false,
+   "made": "2026-11-30",
+   "note_made": "slug moongone; title 'WHAT IF the Moon disappeared tonight? 🌕'; time-lapse on one night beach; twist = the Moon's second job (keeping Earth's tilt steady)"
   },
   {
    "post_date": "2026-12-01",
