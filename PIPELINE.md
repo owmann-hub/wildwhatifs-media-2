@@ -65,3 +65,9 @@ video download link, title, caption + hashtags and the AI-label reminder. Mark t
 Keep that mp4 for at least 7 days.
 For TikTok, if the queue item has `file_tiktok` (the no-music version), give THAT link and add the line
 "Add a trending sound in TikTok at ~15–20% volume (voice must stay clear)".
+
+## Owner approval (Dec 1)
+Every new queue item gets `"approval": "pending"`. The owner reviews the video from the 🎬 notification and replies in the Youtube chat:
+- "ok" → set `approval: "approved"`.
+- corrections → set `approval: "changes_requested"` (with notes), fix and re-render, then set `approved` once he says ok (or back to `pending` if he's not around to see the new version).
+At 20:57 the posting job posts items whose approval is `approved` OR still `pending` (no reply = post anyway, to keep the daily streak). It never posts an item marked `changes_requested` or `hold: true`; those get youtube/tiktok status `held` and the nightly check skips them.

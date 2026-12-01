@@ -2158,5 +2158,6 @@
    ],
    "vidiq_credits_left": 2
   }
- ]
+ ],
+ "approval_rule": "New items get approval 'pending'. Owner replies ok → 'approved'. Posting at 20:57 posts 'approved' or 'pending'; never 'changes_requested' or hold:true (see PIPELINE.md)."
 }
