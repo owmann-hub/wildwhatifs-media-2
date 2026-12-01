@@ -940,8 +940,16 @@
     "posted_at": "2026-11-30T23:05-03:00"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-01T06:35"
+    "status": "posted",
+    "due": "2026-12-01T06:35",
+    "id": "18131273222294552",
+    "media_id": "18131273222294552",
+    "shortcode": "DgZrMdCytBk",
+    "url": "https://www.instagram.com/reel/DgZrMdCytBk/",
+    "permalink": "https://www.instagram.com/reel/DgZrMdCytBk/",
+    "posted_at": "2026-12-01T06:38-03:00",
+    "via": "vidiq",
+    "ai_label": true
    },
    "style": "A_explainer",
    "opening": "calm (★.1: you sitting on the picnic blanket with Mittens and his chessboard, the full Moon over the sea behind you, title only for the first ~4 s; you raise the phone for a selfie at 2.6 s, the proposing couple walks in at 4.2 s)",
