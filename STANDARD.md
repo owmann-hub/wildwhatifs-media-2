@@ -40,6 +40,12 @@ Model: polystoriesdaily "What would happen if your speed doubled every minute?" 
 
 ---
 
+10. **Absurd situations, real physics** (owner, Dec 1: "make the situations a bit more absurd, but still real"). Each step shows a funny, unexpected everyday consequence that really follows from the premise, not just the obvious one. The physics stays correct; the joke is where it shows up and how people react.
+   - Obvious (avoid on its own): "the sea rises". Absurd but real: the sea rises and a guy keeps mowing his lawn while the water reaches his ankles, then his waist; a beach umbrella floats away with someone still holding it.
+   - Moon gone: tides stop, so a surfer waits all day for a wave that never comes; a werewolf-costume party is cancelled.
+   - No internet: someone shouts a question across the street to "search" it; two people play a real paper map like a video game.
+   - Rules: every absurd moment must be something that could really happen in that what-if (check the cause → effect), and at least 2 per video. Keep the narrator dry and deadpan; let the picture be the joke. No gross-out, violence or real people.
+
 ## 0. REALLY, REALLY CLEAR (owner, Nov 20; this comes before everything else)
 
 Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K shares). It won by being impossible to misunderstand. Every video must pass these tests:
@@ -213,6 +219,7 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 - [ ] Opening place different from the last two videos
 - [ ] Bright, golden light; varied buildings; lively street
 - [ ] All numbers computed and stored with their formulas
+- [ ] At least 2 absurd-but-real moments (★.10)
 - [ ] Simple opening (hero, Mittens, title) with the event visibly starting by 1 s; length 30–40 s
 - [ ] One trend/meme nod (not war, politics, disasters or tragedy)
 - [ ] Every step is a visible reward: everyday things visibly affected (flying, floating, breaking), each bigger than the last; ~4–5 s per step; twist halfway
