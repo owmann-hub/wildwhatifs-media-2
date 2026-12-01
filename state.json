@@ -962,6 +962,40 @@
    "duration_s": 49.6,
    "qa": "PASS (2 noted deviations): render.mjs qa 0.5 s -> 0 flags (checked twice, after the last change too). qa.py: 49.6 s, no black/frozen stretches, loudness ok, first line = title, last line is a question, loop ok (last frame = opening shot at night). 4 qa.py sheets (1 fps) + ~40 stills viewed. Title on screen + spoken from frame 0; calm opening; one big number (time since the Moon vanished: 0 SECONDS -> 1 SECOND -> 1 MINUTE -> 6 HOURS -> 1,000,000 YEARS -> 10,000,000 YEARS -> still climbing at ~30 million years on the last frame) with the small label 'WITHOUT THE MOON' + one italic caption. Every step visible: the Moon vanishes at the click (selfie), the beach goes dark and the proposal loses the ring, the Milky Way comes out, the stars wheel round during the 6 hours, high tide stops well short of the seaweed line and the fisherman can't push his boat off the sand, TWIST at 28.2 s (days and nights rush by), snow buries the beach (you shiver, Mittens moves a chess piece: 'CHECK.'), a hot summer with the Sun high, the midnight Sun circling, a polar-night winter, the payoff close-up on your blurry selfie. Mittens cam 2x (Milky Way: happy; snow: annoyed); one boom zoom on Mittens' shocked face at 7.2 s (snapzoom). Trend nod: Mittens the smug chess genius (last used Nov 28, within 1 in 3). Mix: voice-over-music 9.0 dB, voice-over-effects 20.6 dB; 1080x1920, 39.1 MB (no-music 39.0 MB). DEVIATIONS: (1) Mittens is not in frame during the harbour shot (18.6-28.2 s, the tide step) - he is just behind the camera on the blanket; (2) final encode used -maxrate 6M instead of 9M to stay under the 40 MB file limit (the starfield made the 9M encode 57 MB).",
    "facts_file": "engine/scripts/moongone.json"
+  },
+  {
+   "slug": "nointernet",
+   "post_date": "2026-12-01",
+   "type": "rule",
+   "file": "videos/2026-12-01-nointernet.mp4",
+   "file_tiktok": "videos/2026-12-01-nointernet-nomusic.mp4",
+   "title": "WHAT IF the internet disappeared for one day? 📵",
+   "caption": "8 AM at the café. You just want to message your boss 'running late'. Then the internet vanishes: cash only, people shout their questions down the street, the delivery guy is lost with a paper map… and everyone finally looks at Mittens. What would you do first without the internet? 👇",
+   "hashtags": "#whatif #internet #funny #animation #shorts",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-01T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-01T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-02T06:35"
+   },
+   "style": "A_explainer",
+   "approval": "pending",
+   "opening": "simple (★.1): you at a café terrace table with Mittens on the table, the café's pink FREE WI-FI neon behind you; title on screen and spoken from 0 s; the neon flickers and dies at 0.5-0.85 s (dark by 1.0 s), Mittens jumps, your phone can't connect",
+   "place": "café terrace (Caffè Alba, next to Panificio Rosa) on a cobbled pedestrian street of warm European town houses, golden morning -> noon -> evening -> night with wall lamps -> dawn",
+   "cast": [
+    "THE SALESMAN (purple shirt, paper-map stand: 'PAPER MAPS! €5!')",
+    "THE FILMER (red hair, films Mittens with no internet: 'I'LL POST IT TOMORROW!')"
+   ],
+   "no_narrator_test": false,
+   "duration_s": 38.6,
+   "qa": "PASS (1 noted deviation): render.mjs qa 0.5 s -> 6 flagged ranges, all checked by eye: focus_hidden on the hero by Mittens/phone/paper map at 8.0, 18.5, 20.5-25.5, 30-33.5 (hero still visible beside them; false alarms). Two real problems found on the first full render and fixed (rider pass at 11 s covering the frame -> moved behind the terrace; shouting man's head in front of the camera at 12 s). qa.py: 38.6 s, no black/frozen stretches, loudness ok, first line = title, last line a question, loop ok. 3 sheets (1 fps) + ~45 stills viewed. Frame 0.1 s bright with neon on; 1.0 s neon dead (premise visibly started). One big number = the clock (from 5.3 s) with NO INTERNET / BACK ONLINE label + one caption line. Steps: neon dies -> message 'Not sent' -> CASH ONLY sign flips, card machine blinks red, you pat empty pockets (Mittens cam annoyed) -> man shouts 'HOW TALL IS THE EIFFEL TOWER?', baker shouts '330 METRES!' -> delivery rider with giant paper map passes 3 times, Salesman sells paper maps -> TWIST 19.95 s the street looks up, crowd gathers round Mittens, Filmer films anyway (Mittens cam happy) -> 8 PM antenna TV, whole street watches -> midnight every phone buzzes, neon back, BOOM ZOOM on abandoned Mittens -> message finally sends (✓✓) -> clock runs to 8 AM, last frame = opening shot. Absurd-but-real: shouted search, lost rider with paper map, crowd for a real cat, street watching one TV. Meme nod: 'the internet runs on cat videos'. Mix: voice-over-music 9.0 dB, voice-over-effects 20.5 dB; no-music copy made. Deviation: no hero voice clips (optional).",
+   "files_note": "37.9 MB each (crf 21, maxrate 7.5M to stay under 40 MB)"
   }
  ],
  "premise_bank": [
@@ -1816,6 +1850,10 @@
   {
    "slug": "moongone",
    "place": "night beach with a picnic blanket and a little fishing harbour (full Moon, then time-lapse seasons)"
+  },
+  {
+   "slug": "nointernet",
+   "place": "café terrace on a cobbled pedestrian street (Caffè Alba), morning to night"
   }
  ],
  "cast_log": [
@@ -1932,6 +1970,13 @@
     "bad timing (proposal at the water's edge, loses the ring in the dark)",
     "unbothered (deckchair, sandwich through every season)"
    ]
+  },
+  {
+   "slug": "nointernet",
+   "cast": [
+    "salesman (paper maps €5)",
+    "filmer (films Mittens, 'I'LL POST IT TOMORROW!')"
+   ]
   }
  ],
  "youtube_note": "Nov 25: NEVER post YouTube via Metricool - the ants Short posted that way (with the synthetic-content flag) got 17 views in 11 h vs a 1,000-2,700 floor for Zapier uploads. If Zapier fails: retry, then the 23:31 check asks the owner to upload by hand.",
@@ -1982,7 +2027,9 @@
    "premise": "What if the internet disappeared for one day?",
    "notes": "TYPE RULE CHANGE: one rule of the world changes for a day; no doubling counter - the counter is the clock (8:00, 9:00...); funny everyday consequences growing through the day (home, street, school/office, city, world). Hero wakes up: no phone alarm, no maps, card payments fail, trains and planes delayed, people talk to each other, paper maps, Mittens finally gets attention. Keep facts real (banks, flights, hospitals use networks; offline backups exist). Ending: it comes back and everyone checks their phone at once. Check every number before scripting. Length 30-40 s. Make steps absurd but real (★.10): at least 2 funny unexpected everyday consequences that really follow from the premise.",
    "tiktok": true,
-   "no_narrator_test": false
+   "no_narrator_test": false,
+   "made": "2026-12-01",
+   "note_made": "slug nointernet; title 'WHAT IF the internet disappeared for one day? 📵'; rule change on one café terrace, clock counter 8 AM -> midnight -> 8 AM; twist = the street looks up from its phones"
   },
   {
    "post_date": "2026-12-02",
