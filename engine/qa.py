@@ -9,7 +9,7 @@ name = os.path.splitext(os.path.basename(vid))[0]; out = f'out/qa_final_{name}';
 run = lambda c: subprocess.run(c, shell=True, capture_output=True, text=True)
 dur = float(run(f'ffprobe -v error -show_entries format=duration -of csv=p=0 "{vid}"').stdout)
 issues = []
-if not 33 <= dur <= 52: issues.append(f'duration {dur:.1f}s is outside 35-50 s')
+if not 29 <= dur <= 41: issues.append(f'duration {dur:.1f}s is outside 30-40 s')
 bl = run(f'ffmpeg -i "{vid}" -vf blackdetect=d=0.4:pix_th=0.06 -an -f null - 2>&1').stdout + run(f'ffmpeg -i "{vid}" -vf blackdetect=d=0.4:pix_th=0.06 -an -f null - 2>&1').stderr
 for m in re.finditer(r'black_start:([\d.]+) black_end:([\d.]+)', bl): issues.append(f'black/dark screen {float(m[1]):.1f}-{float(m[2]):.1f}s (no black end cards; nothing dark for >0.4 s)')
 fz = run(f'ffmpeg -i "{vid}" -vf freezedetect=n=0.004:d=3.0 -an -f null - 2>&1'); fz = fz.stdout + fz.stderr

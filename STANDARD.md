@@ -11,7 +11,7 @@ Before rendering, go through the checklist at the bottom.
 
 Model: polystoriesdaily "What would happen if your speed doubled every minute?" (113 s, and people still watch to the end). The owner: "the whole point is to make a video so good that it doesn't matter how long it is, people still stay."
 
-1. **Calm opening.** The first ~4 seconds show only the hero (and Mittens) in the everyday place, plus the title, and the narrator saying the question. No counter yet, no labels, no meme effect, nothing else.
+1. **Simple opening, but never still** (owner Nov 26 + Dec 1 data: the Moon video's calm 4-second opening made viewers swipe away, 3 views in 9 h). On screen: only the hero (and Mittens) in the everyday place, plus the title, while the narrator asks the question. No counter, labels or meme effects. BUT the event must visibly START by second 1 (the Moon starts fading, the first drop falls, the first jump happens), so the first second already shows the premise happening.
 2. **Every step is a reward you SEE happen.** Each step puts the hero against or next to something real at that exact scale, and something happens between them:
    - he races the dog, then the cars, then the bullet train, then a jet;
    - the bubble swallows the lamp, then the bus, then the stadium.
@@ -25,7 +25,7 @@ Model: polystoriesdaily "What would happen if your speed doubled every minute?" 
    A number going up is not a reward. Seeing what that number DOES to the world is. Every step must show at least one of these moments clearly, with the hero and Mittens reacting.
 3. **Steady pace:** about 4–5 seconds per step, one short sentence per step (in the caption and spoken by the narrator). Never rushed, never nerve-wracking.
 4. **Halfway twist** (around the middle): something resets or changes the race. A rival joins with their own counter, the rules flip, or it starts again in a new place. Then a second climb, bigger than the first, all the way to the end.
-5. **Length 35–50 s** (Nov 30 data: after the length limit was removed, videos grew to 62–86 s and views fell from ~1,900 to 218 on Instagram; the 35–40 s ones did best). Cut any step that isn't a reward.
+5. **Length 30–40 s** (owner, Dec 1). Never longer than 40 s. Cut any step that isn't a reward.
 6. **Very little on screen:**
    - the hero and the thing he is up against;
    - one big number with a small label under it;
@@ -76,7 +76,7 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 ## 1. Structure
 
 1. **Runaway format.** The premise is a process that never stops and keeps multiplying ("you fold paper and never stop", "every jump is twice as high"), not "X for 5 seconds".
-2. **Length:** 35–50 s (see ★.5).
+2. **Length:** 30–40 s (see ★.5).
 2b. (Removed Nov 26: the meme opening is replaced by the calm opening in ★.1.)
 3. **Say the "what if" the same way every time, from the very first frame.** The title is on screen from frame 0 (over the payoff opening too), and the narrator starts saying it at second 0, word for word ("What if you folded a piece of paper and never stopped?"). Context must never wait until after the opening: delaying it raises the skip rate (owner's hook-method reference, Nov 20). Every video, no exceptions.
 3b. **Triple hook in the first ~6 seconds** (from Kallaway's "Triple Hook Method", owner Nov 20):
@@ -213,7 +213,7 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 - [ ] Opening place different from the last two videos
 - [ ] Bright, golden light; varied buildings; lively street
 - [ ] All numbers computed and stored with their formulas
-- [ ] Calm opening: only hero, Mittens and title for ~4 s
+- [ ] Simple opening (hero, Mittens, title) with the event visibly starting by 1 s; length 30–40 s
 - [ ] One trend/meme nod (not war, politics, disasters or tragedy)
 - [ ] Every step is a visible reward: everyday things visibly affected (flying, floating, breaking), each bigger than the last; ~4–5 s per step; twist halfway
 - [ ] On screen only: hero + thing, one big number, one caption; Mittens circle 2–3 times at most
