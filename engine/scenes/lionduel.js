@@ -12,8 +12,11 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 // Cast: THE UNBOTHERED PERSON (bench, sandwich) + THE PIGEON (fence rail, 'COO?!', then judges from the bench).
 const FONT = '"Inter Display", Inter, sans-serif';
 const FS = 'Georgia, "Times New Roman", serif';
-const T = { w0: 0.05, w1: 2.85, w2: 7.98, w3: 10.25, w4: 12.7, w4s: 15.4, w5: 16.7, w6: 19.35, w7: 21.55, w8: 25.05, w9: 27.6, w10: 30.75, w11: 33.45, w12: 36.0 };
+const T = { w0: 0.05, w1: 2.75, w2: 7.98, w3: 10.25, w4: 12.7, w4s: 15.4, w5: 16.7, w6: 19.35, w7: 21.55, w8: 25.05, w9: 27.6, w10: 30.75, w11: 33.45, w12: 36.0 };
 const TOT = 38.6;
+// Dec 2 retention rule (first reward by ~5 s): video time tv -> scene time ts. The setup stretch ts 2.75-10.2 plays in tv 2.75-6.55; after it everything is 3.65 s earlier.
+const WA = 2.75, WB = 6.55, WS = 10.2, DT = WS - WB; const TOTV = +(TOT - DT).toFixed(2);
+const warp = (tv) => tv <= WA ? tv : tv <= WB ? WA + (tv - WA) * (WS - WA) / (WB - WA) : tv + DT;
 const CUT = 30.72;               // scene A (metres) -> scene B (space, km)
 const ONTOP = 26.55;             // Mittens lands on the lion's head
 // doubling count m vs video time (continuous growth, fast rolls at the step lines)
@@ -191,7 +194,8 @@ export async function create({ THREE, W, H }) {
     if (pos.y < 0.35) pos.y = 0.35;
     return { pos, look, fov, s }; }
 
-  function update(tt) {
+  function update(tv) { return updateS(warp(tv)); }
+  function updateS(tt) {
     if (tt > 38.25) { const o = update((tt - 38.25) * 0.1); o.flash = 0.35 * (1 - clamp((tt - 38.25) / 0.2)); return o; } // loop: snap back to the opening shot
     const m = mAt(tt), s = Math.pow(2, m); const out = { tt, m, s, env: 0.45, exposure: 0.98, sat: 1.22, contrast: 1.04, voff: 1.35, bloom: 0.3, bloomThreshold: 0.92, vignette: 0.38 };
     const mm = mitMood(tt), lm = lionMood(tt);
@@ -276,12 +280,12 @@ export async function create({ THREE, W, H }) {
   }
 
   // ---------------- on-screen text: title, one caption line, the duel scoreboard ----------------
-  const VO = ['w1', 'w2', 'w3', 'w4', 'w4s', 'w5', 'w6', 'w7', 'w8', 'w9', 'w10', 'w11', 'w12'];
-  const TXT = { w1: 'Normal size: Mittens, 25 cm. The lion, 1.2 m.', w2: 'Mittens should lose. But he has a plan.', w3: 'One minute. The lion steps over the fence.', w4: 'Mittens, half a metre, goes for the real prize.', w4s: 'YOUR ICE CREAM.',
+  const VO = ['w1', 'w3', 'w4', 'w4s', 'w5', 'w6', 'w7', 'w8', 'w9', 'w10', 'w11', 'w12'];
+  const TXT = { w1: 'Mittens, 25 cm. The lion, 1.2 m.', w2: 'Mittens should lose. But he has a plan.', w3: 'One minute. The lion steps over the fence.', w4: 'Mittens, half a metre, goes for the real prize.', w4s: 'YOUR ICE CREAM.',
     w5: 'Four minutes. The lion is six floors tall.', w6: 'Its tail flips the ice-cream van.', w7: 'Both double, so the lion stays almost 5x taller.', w8: 'So Mittens does what cats do. He climbs.', w9: 'Thirteen minutes. Mittens swats a jet like a fly.',
     w10: 'Nineteen minutes. Higher than the Space Station.', w11: 'Mittens wins. Still licking your ice cream.', w12: 'Who do you think really won? 👇' };
   let DUR = {}; try { DUR = await (await fetch('audio/lionduel_dur.json')).json(); } catch (_) {}
-  const CAP = VO.map((id, i) => [T[id], i + 1 < VO.length ? Math.min(T[id] + (DUR[id] ?? 2.2) + 0.45, T[VO[i + 1]] - 0.05) : 1e9, TXT[id], id]);
+  const CAP = VO.map((id, i) => [T[id], i + 1 < VO.length ? (id === 'w1' ? T[VO[i + 1]] - 0.05 : Math.min(T[id] + (DUR[id] ?? 2.2) + 0.45, T[VO[i + 1]] - 0.05)) : 1e9, TXT[id], id]);
   function wrapText(ctx, text, maxW) { const ws = text.split(' '); const ls = []; let cur = ''; for (const w of ws) { const n = cur ? cur + ' ' + w : w; if (ctx.measureText(n).width > maxW && cur) { ls.push(cur); cur = w; } else cur = n; } ls.push(cur); return ls; }
   function topText(ctx, W, t, a, b, txt, size = 50, y = 250, shout = false) { if (t < a || t > b) return; const al = clamp(Math.min((t - a) / 0.15, (b - t) / 0.15));
     ctx.save(); ctx.globalAlpha = al; ctx.font = shout ? `900 ${size * 1.6}px ${FONT}` : `italic 700 ${size}px ${FS}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.shadowColor = 'rgba(0,0,0,0.95)'; ctx.shadowBlur = 16; ctx.lineJoin = 'round'; ctx.lineWidth = 8; ctx.strokeStyle = 'rgba(0,0,0,0.8)'; ctx.fillStyle = shout ? '#ffd23f' : '#fff';
@@ -306,5 +310,5 @@ export async function create({ THREE, W, H }) {
       bubAt(ctx, MC.head, camO, 'CHECKMATE.', tt, 26.7, 28.0, 40, 0.15 * kM * st.s, 760); }
     if (tt >= T.w12) topText(ctx, W, tt, T.w12, 1e9, TXT.w12, 56, 250);
   }
-  return { scene: S, camera: cam, update, hud, info: { TOTAL: TOT } };
+  return { scene: S, camera: cam, update, hud, info: { TOTAL: TOTV } };
 }
