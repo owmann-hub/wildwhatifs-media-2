@@ -982,9 +982,12 @@
         "note": "first Zapier attempt 20:59 returned 503 Service Unavailable; retry after 5 min succeeded"
       },
       "tiktok": {
-        "status": "scheduled",
+        "status": "posted",
         "due": "2026-12-01T23:05-03:00",
-        "metricool_id": 450268390
+        "metricool_id": 450268390,
+        "id": "7714522027671014708",
+        "url": "https://www.tiktok.com/@wild.what.if/video/7714522027671014708",
+        "posted_at": "2026-12-01T23:05-03:00"
       },
       "instagram": {
         "status": "pending",
