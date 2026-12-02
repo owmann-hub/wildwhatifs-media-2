@@ -46,6 +46,22 @@ Model: polystoriesdaily "What would happen if your speed doubled every minute?" 
    - No internet: someone shouts a question across the street to "search" it; two people play a real paper map like a video game.
    - Rules: every absurd moment must be something that could really happen in that what-if (check the cause → effect), and at least 2 per video. Keep the narrator dry and deadpan; let the picture be the joke. No gross-out, violence or real people.
 
+11. **One "comment moment" per video** (owner, Dec 2: famous videos have a random change of tone, someone shouting really loud or the narrator whispering slowly and weirdly, so people comment to point it out or joke about it). Once per video, at a funny step, break the calm narrator tone on purpose:
+   - SHOUT: one or two words suddenly loud ("THE CAT.") — Kokoro at speed ~1.15, +6 dB, light compression/saturation, then straight back to calm.
+   - WHISPER: one line slow and weird ("...nobody... checks... the map...") — Kokoro at speed ~0.7, −8 dB, high-pass ~300 Hz, a little breath noise, close and dry.
+   - Or a long awkward silence where only Mittens stares at the camera.
+   Keep it strange-funny, never mean. Give it a matching visual (snap zoom, Mittens' face). It replaces nothing else; it is the thing people should comment about.
+
+## OPENING TEST, Dec 2–8 (owner approved a format freeze)
+Everything above stays the same for a week. Only the first 2 seconds change, one style per day, and the queue item records `opening_variant` so we can compare retention (owner sends YouTube Studio retention screenshots):
+- Dec 2 **A – already happening:** the event is visibly under way at frame 0 (current rule).
+- Dec 3 **B – payoff flash:** frame 0 is the most absurd moment from the END for ~1 s while the title is spoken, then a quick rewind (our rewind sound) to the start.
+- Dec 4 **C – Mittens stare:** frame 0 is a close-up of Mittens reacting in shock, title spoken, camera pulls back to reveal why.
+- Dec 5 **D – whisper title:** the narrator whispers the title question slowly over the first shot (counts as that video's comment moment).
+- Dec 6 **E – mid-chaos cold open:** start at step 2 with things already flying, title spoken, then the story continues from there.
+- Dec 7–8: repeat the two best so far.
+After Dec 8, the winner becomes the opening rule.
+
 ## 0. REALLY, REALLY CLEAR (owner, Nov 20; this comes before everything else)
 
 Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K shares). It won by being impossible to misunderstand. Every video must pass these tests:
@@ -220,6 +236,8 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 - [ ] Bright, golden light; varied buildings; lively street
 - [ ] All numbers computed and stored with their formulas
 - [ ] At least 2 absurd-but-real moments (★.10)
+- [ ] One comment moment: shout, whisper or awkward stare (★.11)
+- [ ] Opening follows today's OPENING TEST variant; `opening_variant` saved in the queue item
 - [ ] Simple opening (hero, Mittens, title) with the event visibly starting by 1 s; length 30–40 s
 - [ ] One trend/meme nod (not war, politics, disasters or tragedy)
 - [ ] Every step is a visible reward: everyday things visibly affected (flying, floating, breaking), each bigger than the last; ~4–5 s per step; twist halfway
