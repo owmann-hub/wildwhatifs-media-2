@@ -53,6 +53,7 @@ Model: polystoriesdaily "What would happen if your speed doubled every minute?" 
    Keep it strange-funny, never mean. Give it a matching visual (snap zoom, Mittens' face). It replaces nothing else; it is the thing people should comment about.
 
 ## OPENING TEST, Dec 2–8 (owner approved a format freeze)
+**Why (YouTube Studio retention, Dec 2):** zoom out (1:27) and sea rise (1:06) both lose ~40% of viewers in the first ~10 s, then decline slowly; sea rise holds ~40% flat to the end. The first 10 s are the problem, not the middle. So the title line + ONE setup line must be done by ~4 s, and the first visible reward must land by ~5 s. No explaining before the first reward.
 Everything above stays the same for a week. Only the first 2 seconds change, one style per day, and the queue item records `opening_variant` so we can compare retention (owner sends YouTube Studio retention screenshots):
 - Dec 2 **A – already happening:** the event is visibly under way at frame 0 (current rule).
 - Dec 3 **B – payoff flash:** frame 0 is the most absurd moment from the END for ~1 s while the title is spoken, then a quick rewind (our rewind sound) to the start.
