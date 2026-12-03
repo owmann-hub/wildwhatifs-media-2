@@ -1,7 +1,11 @@
 """Build word-by-word ASS captions from cue (vo events) + script text. usage: captions.py name"""
 import json, sys, re, soundfile as sf
 name = sys.argv[1]
-lines = {L['id']: L['text'] for L in json.load(open(f'scripts/{name}.json'))}
+import os
+_L = json.load(open(f'scripts/{name}.json'))
+lines = {L['id']: L['text'] for L in _L}
+keys = {L['id']: re.sub(r'[^a-z0-9-]', '', L.get('key', '').lower()) for L in _L}
+nocap = {L['id'] for L in _L if L.get('nocap')}
 if name == 'sneeze': lines['pay'] = 'And somewhere, very far away, someone whispers...'
 cue = json.load(open(f'scripts/{name}_cue.json'))
 def ts(t): h=int(t//3600); m=int(t%3600//60); s=t%60; return f"{h}:{m:02d}:{s:05.2f}"
@@ -13,18 +17,21 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: W,Inter Display Black,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,4,5,40,40,0,1
+Style: W,Inter Display Black,{CAPSZ},&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,4,5,40,40,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
 ev = []
-Y = 1123
+hdr = hdr.replace("{CAPSZ}", os.environ.get("CAP_SIZE", "86"))
+Y = int(os.environ.get('CAP_Y', 1123))
 for e in cue['events']:
     if e['type'] != 'vo': continue
     m = re.search(rf'audio/{name}_(\w+)\.wav', e['file'])
     if not m: continue
-    lid = m.group(1); text = lines[lid].replace('T N T', 'TNT')
+    lid = m.group(1)
+    if lid in nocap: continue
+    text = lines[lid].replace('T N T', 'TNT')
     dur = sf.info(e['file']).duration
     words = text.split()
     # weights: letters + pauses after punctuation
@@ -41,8 +48,11 @@ for e in cue['events']:
         st, en = t, t + d_word + d_pause * 0.6
         clean = wd.strip(',').upper()
         clean = re.sub(r'[.,!]+$', '', clean)
-        color = '&H003FD2FF&' if i % 3 == 0 else '&H00FFFFFF&'
-        ev.append(f"Dialogue: 0,{ts(st)},{ts(en)},W,,0,0,0,,{{\\pos(540,{Y})\\c{color}\\fscx70\\fscy70\\t(0,90,\\fscx108\\fscy108)\\t(90,160,\\fscx100\\fscy100)}}{clean}")
+        if keys.get(lid):
+            iskey = re.sub(r'[^a-z0-9-]', '', wd.lower()) == keys[lid]; color = '&H003FD2FF&' if iskey else '&H00FFFFFF&'; big = 130 if iskey else 100
+        else:
+            color = '&H003FD2FF&' if i % 3 == 0 else '&H00FFFFFF&'; big = 100
+        ev.append(f"Dialogue: 0,{ts(st)},{ts(en)},W,,0,0,0,,{{\\pos(540,{Y})\\c{color}\\fscx{int(big*0.7)}\\fscy{int(big*0.7)}\\t(0,90,\\fscx{int(big*1.08)}\\fscy{int(big*1.08)})\\t(90,160,\\fscx{big}\\fscy{big})}}{clean}")
         t += d_word + d_pause
 open(f'out/{name}.ass', 'w').write(hdr + '\n'.join(ev) + '\n')
 print(name, len(ev), 'words')

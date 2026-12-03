@@ -1,0 +1,87 @@
+[
+ {
+  "id": "w0",
+  "text": "What if your hair grew one metre every minute?",
+  "key": "metre",
+  "formula": "Title question word for word (STANDARD 1.3), spoken from 0 s over the END STATE (town street full of hair, only the bald friend's shiny head clear), then REWIND (★★.1). TYPE RACE (plan_december 'hair-grow', moved to Dec 3 by the owner). Rate: L(min) = 1 m x minutes. Counter = hair length.",
+  "nocap": true
+ },
+ {
+  "id": "w1",
+  "text": "You just paid for a haircut.",
+  "key": "haircut",
+  "formula": "Opening wish / stake (STANDARD 0.14, 2.3): the fresh haircut at a sidewalk barber. Paid off in w12 ('the only head that doesn't need a haircut')."
+ },
+ {
+  "id": "w2",
+  "text": "Real hair grows about a centimetre a month.",
+  "key": "centimetre",
+  "formula": "Reality first (2.11). Scalp hair grows ~0.5 inch (1.25 cm) a month, ~6 inches (15 cm) a year (American Academy of Dermatology; Medical News Today 'how fast does hair grow'; Wikipedia 'Human hair growth': ~1 cm/month)."
+ },
+ {
+  "id": "w3",
+  "text": "Yours is over three million times faster.",
+  "key": "million",
+  "formula": "1 m/min = 100 cm/min. A month = 30 x 24 x 60 = 43,200 min. Real: 1.0-1.25 cm/month = 2.3e-5 - 2.9e-5 cm/min. Ratio = 100 / 2.9e-5 = 3.46 million (with 1.25 cm) up to 4.32 million (with 1 cm) -> 'over three million times faster' is true for both. Minute 1: 1 m, the hair reaches the floor under the barber chair."
+ },
+ {
+  "id": "w4",
+  "text": "A haircut takes thirty minutes. That's thirty more metres.",
+  "key": "thirty",
+  "formula": "ABSURD-BUT-REAL #1: a cut takes ~30 min; 30 min x 1 m/min = 30 m grow back while the barber snips. Counter rolls 1 -> 30 m, the hair pours off the chair and down the sidewalk."
+ },
+ {
+  "id": "w5",
+  "text": "One hour. Sixty metres, all the way down the street.",
+  "key": "sixty",
+  "formula": "60 min x 1 m/min = 60 m (about five city buses, a bus is ~12 m). You give up and walk home; the hair trails behind you down the street."
+ },
+ {
+  "id": "w6",
+  "text": "A full head of hair can hold about ten tonnes.",
+  "key": "tonnes",
+  "formula": "One strand holds ~100 g before breaking; a head has ~100,000-150,000 hairs -> 100,000 x 0.1 kg = 10,000 kg = 10 t (Imperial College / Blue Peter Rapunzel test; Scientific American 'Test the strength of hair': 'a full head could support ~12 tons')."
+ },
+ {
+  "id": "w7",
+  "text": "So when a car catches it... the car tows you.",
+  "key": "tows",
+  "formula": "ABSURD-BUT-REAL #2: the hair (10 t strength) is far stronger than the ~50 kgf needed to drag an 80 kg person along the street (80 kg x friction ~0.6). The car pulls, you slide behind it on your back, Mittens riding on you. Nobody hurt (comic slide)."
+ },
+ {
+  "id": "w8",
+  "text": "Then it spreads. Everyone's hair.",
+  "key": "everyone's",
+  "formula": "HALFWAY TWIST (★.4): the rule now applies to every head (and Mittens' fur). Then COMMENT MOMENT (★.11): ~1.2 s silence, boom zoom on Mittens - a giant orange fluffball - staring at the camera."
+ },
+ {
+  "id": "w9",
+  "text": "Everyone's... except your bald friend.",
+  "key": "bald",
+  "formula": "Owner's running joke (Dec 3): the bald friend stays perfectly bald and smug the whole time."
+ },
+ {
+  "id": "w10",
+  "text": "One metre a minute times zero hairs is still zero.",
+  "key": "zero",
+  "formula": "1 m/min x 0 hairs = 0 m. The joke is pure arithmetic. Bald friend polishes his head, glint."
+ },
+ {
+  "id": "w11",
+  "text": "One month. Forty-three kilometres each. The streets are full.",
+  "key": "forty-three",
+  "formula": "30 days x 1,440 min x 1 m = 43,200 m = 43.2 km per person. Mass per person: 100,000 hairs x 70 um diameter -> 100,000 x pi x (35e-6 m)^2 = 3.85e-4 m^2 of keratin; x 43,200 m = 16.6 m^3 x 1,300 kg/m^3 = ~21.6 t of hair each per month; loose hair is ~10-20x bulkier -> ~170-330 m^3 per person. A town of ~5,000 people/km^2 -> ~1.2-1.6 million m^3 per km^2, i.e. ~1.2-1.6 m deep averaged over ALL the land, several metres in the streets between the houses -> 'the streets are full' (shown at ~2.5-3 m, first-floor windows). Counter keeps climbing to the last frame (day 30 -> ~33)."
+ },
+ {
+  "id": "w12",
+  "text": "The only head on Earth that doesn't need a haircut.",
+  "key": "only",
+  "formula": "Pays off the stake (w1, the haircut) and the owner's payoff: the bald friend is the only bald head left on the planet."
+ },
+ {
+  "id": "w13",
+  "text": "Who's your bald friend? Send him this.",
+  "key": "send",
+  "formula": "Closing question + send-to-a-friend angle (★★.8, owner: 'Send this to your bald friend')."
+ }
+]

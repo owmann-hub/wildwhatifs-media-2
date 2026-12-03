@@ -1050,6 +1050,39 @@
    "duration_s": 34.95,
    "qa": "PASS (1 noted deviation): render.mjs qa 0.5 s -> 2 ranges checked by eye (25.5 s Mittens mid-leap partly behind a roof edge; 29-30.5 s jet in front of Mittens' face = intended) - false alarms; real problems fixed before the full render (oversized mane hiding the lion's body, detached tail tuft, camera inside the lion at 9 s, town house blocking the camera at 22 s, ISS off screen, white polar Earth). qa.py: 34.97 s, no black/frozen stretches, loudness ok, first line = title, last line a question, loop ok. 3 sheets (1 fps) + ~30 stills viewed; frame 0.1 s and 1.0 s bright with the roar/hiss and growth under way. Duel scoreboard (MITTENS vs LION + MINUTE, crown on the leader) + one caption line. Steps: roar/hiss -> minute 1 paw breaks the fence (pigeon 'COO?!') -> Mittens hops up and takes YOUR ICE CREAM (SHOUT comment moment + boom zoom) -> minute 4 lion six floors tall -> tail flips the GELATO van, Unbothered keeps eating -> TWIST: both double so the lion stays ~5x taller (Mittens cam annoyed, with the cone) -> Mittens climbs onto its head, crown moves to Mittens, 'CHECKMATE.' (chess-cat nod) -> minute 13, 11.9 km, Mittens swats a jet -> cut to space, minute 19, higher than the Space Station passing below -> Mittens cam licking the cone -> last 0.35 s snaps back to the opening shot (loop). Absurd-but-real: cat steals the ice cream, tail flips the van while the man keeps eating, cat swats a jet like a fly. Mix: voice-over-music 9.0 dB, voice-over-effects 15.9 dB; no-music copy made. Deviation: for the loop the counter is back at 25 cm / 1.2 m in the final 0.35 s (it climbs until 38.25 s); no hero voice clips (optional). RE-CUT after the Dec 2 retention note landed mid-run (first reward by ~5 s): dropped 'Mittens should lose. But he has a plan.', setup line shortened to 'Mittens, 25 centimetres. The lion, 1.2 metres.' (done 6.5 s), the growth in the setup plays ~2x faster, first reward (paw breaks the fence, pigeon COO?!) at 6.6 s instead of 10.2 s; total 38.6 -> 34.95 s. Re-rendered in full, sheets re-checked.",
    "files_note": "34.4 MB each (crf 20, maxrate 7.5M)"
+  },
+  {
+   "slug": "hairgrow",
+   "post_date": "2026-12-03",
+   "type": "race",
+   "file": "videos/2026-12-03-hairgrow.mp4",
+   "file_tiktok": "videos/2026-12-03-hairgrow-nomusic.mp4",
+   "title": "WHAT IF your hair grew one metre every minute? 💇",
+   "caption": "You just paid for a haircut. Then your hair starts growing a metre a minute: the barber can't keep up, it fills the street, a car catches it and tows you… then everyone's hair does it. Everyone except your bald friend. Who's your bald friend? Send him this 👨‍🦲👇",
+   "hashtags": "#whatif #hair #funny #animation #shorts",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-03T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-03T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-04T06:35"
+   },
+   "style": "A_explainer",
+   "approval": "pending",
+   "duration_s": 37.2,
+   "opening": "★★ end state + REWIND: frame 0 = one month later, the street full of hair chest-deep, heads poking out, your bald friend waving with a shiny glinting head; title on screen + spoken from 0 s; 1.3 s hold, ◀◀ REWIND (rewind sound + tag) to the sidewalk barber; first reward (hair WHOOMPs down, Mittens jumps) at 4.2 s",
+   "place": "sidewalk barber 'BARBIERE LUCA' on a warm European town street at golden hour; the same street full of hair a month later",
+   "cast": [
+    "THE BALD FRIEND (new, owner Dec 3: shiny head, sunglasses, newspaper, polishes his head)",
+    "THE SALESMAN (COMBS €5 stand, his own hair explodes)",
+    "the barber (part of the place)"
+   ],
+   "qa": "PASS: render.mjs qa 0.5 s -> 1 range (21.5-22 s focus off screen = intended pan to the Salesman; focus set to him) ; qa.py: 37.2 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok (after adding a pull-back + flowing hair sea). 3 sheets + ~45 stills viewed incl. 0.1 s (end state, bright, title) and ~4-5 s (hair whoomp). Fixed before final: camera inside Mittens' fluffball at the stare, hero/car off screen in the walk/tow shots, bald friend cut off in frame 0 and the last 5 s, volcano-like hair mounds. Steps: haircut (stake) -> minute 1 floor -> 30-min haircut = 30 more m (barber 'SIT STILL!', absurd #1) -> hour 1, 60 m down the street -> 10 t: a car catches it and tows you, Mittens rides on your chest (absurd #2) -> TWIST everyone's hair (Salesman 'COMBS! €5!', Mittens = giant fluffball) -> COMMENT MOMENT: ~1.2 s silent awkward Mittens stare + boom zoom -> bald friend: 1 m/min x 0 hairs = 0 (polishes head) -> month: 43 km each, streets full -> 'The only head on Earth that doesn't need a haircut' -> 'Who's your bald friend? Send him this.' Big word-by-word captions mid-screen (key word yellow + bigger), no italic line. Mix: voice-over-music 9.0 dB, voice-over-effects 17.0 dB; no-music copy made. Trend nod: the classic bald-head shine joke (sparkle). Deviations: hero voice clips not used (optional); Mittens cam circle not used (optional)."
   }
  ],
  "premise_bank": [
@@ -1912,6 +1945,10 @@
   {
    "slug": "lionduel",
    "place": "lion enclosure of a small town zoo at golden hour, then cruising height and space"
+  },
+  {
+   "slug": "hairgrow",
+   "place": "sidewalk barber 'BARBIERE LUCA' on a warm European town street (golden hour), the street full of hair a month later"
   }
  ],
  "cast_log": [
@@ -2042,6 +2079,13 @@
     "unbothered (bench by the GELATO van, sandwich)",
     "pigeon (fence rail 'COO?!', then the bench)"
    ]
+  },
+  {
+   "slug": "hairgrow",
+   "cast": [
+    "THE BALD FRIEND (new, owner Dec 3: shiny head, sunglasses, smug, newspaper, polishes his head)",
+    "THE SALESMAN (COMBS €5 stand, his own hair explodes)"
+   ]
   }
  ],
  "youtube_note": "Nov 25: NEVER post YouTube via Metricool - the ants Short posted that way (with the synthetic-content flag) got 17 views in 11 h vs a 1,000-2,700 floor for Zapier uploads. If Zapier fails: retry, then the 23:31 check asks the owner to upload by hand.",
@@ -2108,24 +2152,16 @@
    "note_made": "slug lionduel; title 'WHAT IF Mittens and a lion doubled every minute? 🦁'; duel at a zoo lion enclosure, scoreboard MITTENS vs LION; twist = doubling never closes the gap, so Mittens climbs onto the lion's head"
   },
   {
-   "post_date": "2026-12-11",
+   "post_date": "2026-12-03",
    "slug": "hair-grow",
    "type": "race",
    "premise": "What if the Sun shrank to the size of a basketball?",
    "notes": "Personal, physical topic (★★.2). Open on the craziest end state, then REWIND (★★.1). 30-40 s. Big word-by-word captions. 2 absurd-but-real moments, one comment moment, Mittens. OWNER (Dec 3): include a BALD FRIEND running joke to trigger shares: everyone's hair explodes (yours, Mittens' fur, the barber, strangers) EXCEPT your bald friend, who stays perfectly bald and smug the whole time — the final payoff is him as the only bald head on the planet. Friendly teasing, never mean. End question / caption: 'Send this to your bald friend 👨‍🦲'.",
    "tiktok": true,
    "no_narrator_test": false,
-   "title": "What if your hair grew one metre every minute?"
-  },
-  {
-   "post_date": "2026-12-03",
-   "slug": "no-sleep",
-   "type": "rule",
-   "premise": "What if the sky never got dark again?",
-   "notes": "Personal, physical topic (★★.2). Open on the craziest end state, then REWIND (★★.1). 30-40 s. Big word-by-word captions. 2 absurd-but-real moments, one comment moment, Mittens.",
-   "tiktok": true,
-   "no_narrator_test": false,
-   "title": "What if you never needed to sleep again?"
+   "title": "What if your hair grew one metre every minute?",
+   "made": "2026-12-03",
+   "note_made": "slug hairgrow; title 'WHAT IF your hair grew one metre every minute? 💇'; owner moved it to Dec 3 (commit 5c8be08 changed the order but left post_date 2026-12-11, fixed here); sidewalk barber, bald-friend running joke as asked, ends 'Who's your bald friend? Send him this.'"
   },
   {
    "post_date": "2026-12-04",
@@ -2191,6 +2227,17 @@
    "notes": "TYPE RULE CHANGE: one rule of the world changes for a day; no doubling counter - the counter is the clock (8:00, 9:00...); funny everyday consequences growing through the day (home, street, school/office, city, world). Classroom chaos, backpacks on the ceiling, lunch floating, sports hall, the whole town; clock counter; Mittens unbothered upside down. Check every number before scripting. Length 30-40 s. Make steps absurd but real (★.10): at least 2 funny unexpected everyday consequences that really follow from the premise. ★★ BASICS: open on the ending + REWIND; big word-by-word captions; make it hit YOU personally.",
    "tiktok": true,
    "no_narrator_test": false
+  },
+  {
+   "post_date": "2026-12-11",
+   "slug": "no-sleep",
+   "type": "rule",
+   "premise": "What if the sky never got dark again?",
+   "notes": "Personal, physical topic (★★.2). Open on the craziest end state, then REWIND (★★.1). 30-40 s. Big word-by-word captions. 2 absurd-but-real moments, one comment moment, Mittens.",
+   "tiktok": true,
+   "no_narrator_test": false,
+   "title": "What if you never needed to sleep again?",
+   "note_moved": "swapped with hair-grow (owner moved hair-grow to Dec 3)"
   }
  ],
  "weekly_reports": [
