@@ -2156,12 +2156,13 @@
   },
   {
    "post_date": "2026-12-08",
-   "slug": "no-mosquitoes",
-   "type": "rule",
+   "slug": "phone-heavy",
+   "type": "race",
    "premise": "What if all mosquitoes disappeared tomorrow?",
-   "notes": "TYPE RULE CHANGE: one rule of the world changes for a day; no doubling counter - the counter is the clock (8:00, 9:00...); funny everyday consequences growing through the day (home, street, school/office, city, world). Real science: they cause most deaths among animals via disease, but some birds, fish and bats eat them; scientists think most ecosystems would adapt. Hero's summer night without bites; then the food-chain twist. Keep claims accurate and gentle. Check every number before scripting. Length 30-40 s. Make steps absurd but real (★.10): at least 2 funny unexpected everyday consequences that really follow from the premise. ★★ BASICS: open on the ending + REWIND; big word-by-word captions; make it hit YOU personally.",
+   "notes": "Personal, physical topic (★★.2). Open on the craziest end state (the phone so heavy it sinks through the floor / bends the street), then REWIND (★★.1). Real numbers: a ~200 g phone x1.1 per notification; average person gets ~50-100 notifications a day. 30-40 s. Big word-by-word captions. 2 absurd-but-real moments (group chat spam makes it worse; someone texts 'u up?'), one comment moment, Mittens. Send-to-a-friend angle: 'the friend who never mutes the group chat'.",
    "tiktok": true,
-   "no_narrator_test": false
+   "no_narrator_test": false,
+   "title": "What if your phone got 10% heavier with every notification?"
   },
   {
    "post_date": "2026-12-09",
