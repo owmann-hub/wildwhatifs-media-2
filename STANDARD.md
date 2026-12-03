@@ -19,6 +19,12 @@ Evidence: `what-if-channel/top-videos-analysis-dec2.md`. 9 of our 10 most-viewed
 6. **One comment moment:** a sudden shout, a slow weird whisper or an awkward Mittens stare (★.11).
 7. **Mittens in every video** with readable expressions; a running bit people come back for.
 8. **A "send this to a friend" angle when possible:** a relatable situation or character people tag a friend about ("the friend who'd still say it's fine").
+9. **At least 7 upgrades, every one clear** (owner, Dec 3). An upgrade = a new, bigger, VISIBLE thing happening. The best videos (sneeze, heat, grow, cat, gum) have 7–10; the weak ones have 5–6 (Moon, no internet, hair).
+   - The first upgrade by line 2 or 3. At most ONE setup/reality line before it.
+   - One upgrade every ~4 s, each bigger than the last, never two "explaining" lines in a row.
+   - Each upgrade line = a number + what visibly happens to an everyday thing: "Sneeze three. Faster than sound. Every window on the street… gone." / "Two hundred thirty-three degrees. Your homework? Gone."
+   - The number is on screen AND spoken; the consequence is on screen at the same moment.
+   - Never invisible upgrades (tilt, tides, "time slows down"): if you can't see it, it doesn't count.
 
 ## ★ REWARDING, SIMPLE (owner, Nov 26: this comes first and overrides anything below that disagrees)
 
@@ -244,6 +250,7 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 - [ ] At least 2 absurd-but-real moments (★.10)
 - [ ] One comment moment: shout, whisper or awkward stare (★.11)
 - [ ] ★★ Frame 0 = the craziest end state + title spoken, then REWIND to the normal moment; first reward by ~5 s; length 30–40 s
+- [ ] ★★ At least 7 clear upgrades (number + visible consequence), first by line 2–3, one every ~4 s
 - [ ] ★★ Personal, physical topic (your body / pet / food / stuff / street)
 - [ ] ★★ Big word-by-word captions in the middle, key word in yellow; no small italic caption line
 - [ ] One trend/meme nod (not war, politics, disasters or tragedy)
