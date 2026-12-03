@@ -1081,7 +1081,7 @@
     "due": "2026-12-04T06:35"
    },
    "style": "A_explainer",
-   "approval": "approved",
+   "approval": "changes_requested",
    "duration_s": 37.2,
    "opening": "★★ end state + REWIND: frame 0 = one month later, the street full of hair chest-deep, heads poking out, your bald friend waving with a shiny glinting head; title on screen + spoken from 0 s; 1.3 s hold, ◀◀ REWIND (rewind sound + tag) to the sidewalk barber; first reward (hair WHOOMPs down, Mittens jumps) at 4.2 s",
    "place": "sidewalk barber 'BARBIERE LUCA' on a warm European town street at golden hour; the same street full of hair a month later",
@@ -1091,7 +1091,8 @@
     "the barber (part of the place)"
    ],
    "qa": "PASS: render.mjs qa 0.5 s -> 1 range (21.5-22 s focus off screen = intended pan to the Salesman; focus set to him) ; qa.py: 37.2 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok (after adding a pull-back + flowing hair sea). 3 sheets + ~45 stills viewed incl. 0.1 s (end state, bright, title) and ~4-5 s (hair whoomp). Fixed before final: camera inside Mittens' fluffball at the stare, hero/car off screen in the walk/tow shots, bald friend cut off in frame 0 and the last 5 s, volcano-like hair mounds. Steps: haircut (stake) -> minute 1 floor -> 30-min haircut = 30 more m (barber 'SIT STILL!', absurd #1) -> hour 1, 60 m down the street -> 10 t: a car catches it and tows you, Mittens rides on your chest (absurd #2) -> TWIST everyone's hair (Salesman 'COMBS! €5!', Mittens = giant fluffball) -> COMMENT MOMENT: ~1.2 s silent awkward Mittens stare + boom zoom -> bald friend: 1 m/min x 0 hairs = 0 (polishes head) -> month: 43 km each, streets full -> 'The only head on Earth that doesn't need a haircut' -> 'Who's your bald friend? Send him this.' Big word-by-word captions mid-screen (key word yellow + bigger), no italic line. Mix: voice-over-music 9.0 dB, voice-over-effects 17.0 dB; no-music copy made. Trend nod: the classic bald-head shine joke (sparkle). Deviations: hero voice clips not used (optional); Mittens cam circle not used (optional).",
-   "approved_at": "2026-12-03T08:18-03:00"
+   "approved_at": "2026-12-03T08:18-03:00",
+   "changes": "Owner Dec 3 16:07: redo with at least 7-8 clear upgrades (★★.9). Rebuild in progress; set back to 'pending' when the new render is in."
   }
  ],
  "premise_bank": [
