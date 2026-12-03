@@ -1,17 +1,30 @@
 # Wild What Ifs — Official Video Standard
 
-The owner's corrections, collected in one place (last updated Nov 26, 2026).
+The owner's corrections, collected in one place (last updated Dec 2, 2026).
 **Every new video must follow this list.** It overrides older rules in PIPELINE.md and state.json
 (`format_v4`, `hook_rules`, `visual_rules`, and the older entries of `format_v5.rules`) wherever they disagree.
 Before rendering, go through the checklist at the bottom.
 
 ---
 
-## ★ REWARDING, CALM, SIMPLE (owner, Nov 26: this comes first and overrides anything below that disagrees)
+## ★★ THE BASICS (owner, Dec 2 — from the top-10 analysis; these come FIRST and override everything below)
+
+Evidence: `what-if-channel/top-videos-analysis-dec2.md`. 9 of our 10 most-viewed videos open on the ending; every one of the worst opens calmly. Retention: calm openings lose ~40% in the first 10 s.
+
+1. **Open on the ending, then REWIND.** Frame 0 is the craziest, most absurd end state of THIS video (the Earth covered in rain, the bubble bigger than the Sun, the man standing on the planet), with the title on screen and the narrator saying the title question from second 0. Hold ~1–1.5 s, then a fast rewind (our `rewind` sound + a small "◀◀ REWIND" tag) back to the normal everyday moment. First visible reward by ~5 s. No calm opening, no explaining before the first reward.
+2. **Personal, physical topics only:** your body, your pet, your food, your stuff, your street, your house, something everyone has done (sneezing, tripping, rain, a snowball, gum). No abstract or far-away topics (zooming out, the Earth's spin, the Moon, the sea level, space facts) unless they hit YOU personally from the first second.
+3. **30–40 s.** Never longer than 40 s.
+4. **Big word-by-word captions in the middle of the screen** (like sneeze, body temperature, grew 10x): bold white words popping in as they are spoken, the key word bigger and highlighted in yellow. No small italic caption line at the top. Never cover faces.
+5. **At least 2 absurd-but-real moments** (★.10).
+6. **One comment moment:** a sudden shout, a slow weird whisper or an awkward Mittens stare (★.11).
+7. **Mittens in every video** with readable expressions; a running bit people come back for.
+8. **A "send this to a friend" angle when possible:** a relatable situation or character people tag a friend about ("the friend who'd still say it's fine").
+
+## ★ REWARDING, SIMPLE (owner, Nov 26: this comes first and overrides anything below that disagrees)
 
 Model: polystoriesdaily "What would happen if your speed doubled every minute?" (113 s, and people still watch to the end). The owner: "the whole point is to make a video so good that it doesn't matter how long it is, people still stay."
 
-1. **Simple opening, but never still** (owner Nov 26 + Dec 1 data: the Moon video's calm 4-second opening made viewers swipe away, 3 views in 9 h). On screen: only the hero (and Mittens) in the everyday place, plus the title, while the narrator asks the question. No counter, labels or meme effects. BUT the event must visibly START by second 1 (the Moon starts fading, the first drop falls, the first jump happens), so the first second already shows the premise happening.
+1. **Opening:** see ★★.1 (open on the ending, then REWIND). The old "calm opening" rule is retired (Dec 2): it caused the drop.
 2. **Every step is a reward you SEE happen.** Each step puts the hero against or next to something real at that exact scale, and something happens between them:
    - he races the dog, then the cars, then the bullet train, then a jet;
    - the bubble swallows the lamp, then the bus, then the stadium.
@@ -52,16 +65,8 @@ Model: polystoriesdaily "What would happen if your speed doubled every minute?" 
    - Or a long awkward silence where only Mittens stares at the camera.
    Keep it strange-funny, never mean. Give it a matching visual (snap zoom, Mittens' face). It replaces nothing else; it is the thing people should comment about.
 
-## OPENING TEST, Dec 2–8 (owner approved a format freeze)
-**Why (YouTube Studio retention, Dec 2):** zoom out (1:27) and sea rise (1:06) both lose ~40% of viewers in the first ~10 s, then decline slowly; sea rise holds ~40% flat to the end. The first 10 s are the problem, not the middle. So the title line + ONE setup line must be done by ~4 s, and the first visible reward must land by ~5 s. No explaining before the first reward.
-Everything above stays the same for a week. Only the first 2 seconds change, one style per day, and the queue item records `opening_variant` so we can compare retention (owner sends YouTube Studio retention screenshots):
-- Dec 2 **A – already happening:** the event is visibly under way at frame 0 (current rule).
-- Dec 3 **B – payoff flash:** frame 0 is the most absurd moment from the END for ~1 s while the title is spoken, then a quick rewind (our rewind sound) to the start.
-- Dec 4 **C – Mittens stare:** frame 0 is a close-up of Mittens reacting in shock, title spoken, camera pulls back to reveal why.
-- Dec 5 **D – whisper title:** the narrator whispers the title question slowly over the first shot (counts as that video's comment moment).
-- Dec 6 **E – mid-chaos cold open:** start at step 2 with things already flying, title spoken, then the story continues from there.
-- Dec 7–8: repeat the two best so far.
-After Dec 8, the winner becomes the opening rule.
+## Opening test (cancelled Dec 2)
+The planned Dec 2–8 opening test is cancelled: the top-10 analysis already showed the winner (open on the ending + REWIND, ★★.1).
 
 ## 0. REALLY, REALLY CLEAR (owner, Nov 20; this comes before everything else)
 
@@ -238,8 +243,9 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 - [ ] All numbers computed and stored with their formulas
 - [ ] At least 2 absurd-but-real moments (★.10)
 - [ ] One comment moment: shout, whisper or awkward stare (★.11)
-- [ ] Opening follows today's OPENING TEST variant; `opening_variant` saved in the queue item
-- [ ] Simple opening (hero, Mittens, title) with the event visibly starting by 1 s; length 30–40 s
+- [ ] ★★ Frame 0 = the craziest end state + title spoken, then REWIND to the normal moment; first reward by ~5 s; length 30–40 s
+- [ ] ★★ Personal, physical topic (your body / pet / food / stuff / street)
+- [ ] ★★ Big word-by-word captions in the middle, key word in yellow; no small italic caption line
 - [ ] One trend/meme nod (not war, politics, disasters or tragedy)
 - [ ] Every step is a visible reward: everyday things visibly affected (flying, floating, breaking), each bigger than the last; ~4–5 s per step; twist halfway
 - [ ] On screen only: hero + thing, one big number, one caption; Mittens circle 2–3 times at most
