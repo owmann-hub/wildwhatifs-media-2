@@ -1034,8 +1034,16 @@
     "handed_at": "2026-12-02"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-03T06:35"
+    "status": "posted",
+    "due": "2026-12-03T06:35",
+    "id": "18180392488452117",
+    "media_id": "18180392488452117",
+    "shortcode": "Dge0z0bBKW7",
+    "url": "https://www.instagram.com/reel/Dge0z0bBKW7/",
+    "permalink": "https://www.instagram.com/reel/Dge0z0bBKW7/",
+    "posted_at": "2026-12-03T06:40-03:00",
+    "via": "vidiq",
+    "ai_label": true
    },
    "style": "A_explainer",
    "approval": "pending",
