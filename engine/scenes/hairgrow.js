@@ -12,12 +12,16 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 const FONT = '"Inter Display", Inter, sans-serif';
 const FS = 'Georgia, "Times New Roman", serif';
 const T = { w0: 0.05, w1: 2.6, w2: 4.25, w3: 6.8, w4: 9.2, w5: 12.3, w6: 15.5, w7: 17.85, w8: 20.5, stare: 22.35, w9: 23.7, w10: 25.85, w11: 28.8, w12: 32.2, w13: 34.75 };
-const TOT = 37.2;
+const TOT = 37.5;   // v2 (owner Dec 3 16:07): 8 clear upgrades; the old v1 timeline is reused through a time map, then day 1 / month / year
+const NV = { w2: 4.15, w3: 6.72, w4: 9.74, w5: 12.76, w6: 15.6, stare: 17.9, w7: 19.15, w8: 22.55, w9: 25.8, w10: 28.8, w11: 32.5, w12: 35.05 };
+const OMAP = [[0, 0], [4.15, 4.15], [6.7, 9.2], [9.7, 12.5], [14.1, 18.4], [15.6, 20.5], [17.9, 22.35], [19.15, 23.7], [22.45, 28.55], [22.55, 29.05]];
+function oldT(n) { for (let i = 1; i < OMAP.length; i++) if (n <= OMAP[i][0]) { const [a, oa] = OMAP[i - 1], [b, ob] = OMAP[i]; return oa + (ob - oa) * (n - a) / (b - a); } return 29.05 + (n - 22.55) * 0.7; }
+let NT = 0;  // current new story time (set in update)
 const HOLD = 1.3, RW = 2.5;   // 0-1.3 s: end state (title spoken), 1.3-2.5 s: rewind
 const SEA0 = 29.0;            // the hair sea starts rising
 export { TOT };
 // story minutes vs scene time (the counter = hair length in metres = minutes)
-const MK = [[0, 0.02], [4.15, 0.02], [4.55, 0.6], [9.2, 1.2], [12.2, 30], [15.3, 60], [20.5, 70], [28.7, 90], [30.3, 43200], [TOT, 47520]];
+const MK = [[0, 0.02], [4.15, 0.02], [4.5, 0.6], [5.6, 1.0], [6.7, 1.3], [9.4, 30], [11.8, 60], [15.6, 70], [22.45, 90], [23.2, 1440], [25.75, 1700], [26.5, 43200], [28.75, 46000], [29.75, 525600], [TOT, 545000]];
 function minAt(t) { if (t <= MK[0][0]) return MK[0][1]; for (let i = 1; i < MK.length; i++) if (t <= MK[i][0]) { const [a, la] = MK[i - 1], [b, lb] = MK[i]; const u = smooth(0, 1, (t - a) / (b - a)); return lb / la > 50 ? Math.exp(lerp(Math.log(la), Math.log(lb), u)) : lerp(la, lb, (lb - la) > 5 ? u : (t - a) / (b - a)); } return MK[MK.length - 1][1]; }
 
 export async function create({ THREE, W, H }) {
@@ -59,14 +63,16 @@ export async function create({ THREE, W, H }) {
   // ---------------- town houses: near row (fronts at z = -6, facing +z) + mirrored far row (fronts at z = 12) ----------------
   const shopNames = ['LIBRERIA', 'FIORI', 'GELATO', 'OTTICA', 'BICI', 'VINI', 'SARTO', 'FOTO', 'DOLCI', 'CASA', 'PANE', 'MODA'];
   const signTex = (txt, bg, fg = '#fff8e8', w0 = 256) => canvasTex(w0, 48, (c, w, h) => { c.fillStyle = bg; c.fillRect(0, 0, w, h); c.fillStyle = fg; c.font = `800 30px ${FS}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(txt, w / 2, h / 2 + 2); });
-  function row(seed, skipSlot) { const G = new THREE.Group(); const B = Builder(); const R = rng(seed);
+  function row(seed, skipSlot, terr = null) { const G = new THREE.Group(); const B = Builder(); const R = rng(seed);
     const walls = [0xf2d6a8, 0xe9b48e, 0xf6cfc0, 0xdfe3c8, 0xf8ead0, 0xe8a47a, 0xf0c27a, 0xcfe0e8].map(c => M(c, 0.85)), roofs = [0xb5523a, 0xa85a40, 0x9a4a36].map(c => M(c, 0.75));
     const glass = M(0x3a4a5a, 0.15, 0.3), frame = M(0xf8f4ec, 0.6), shut = [0x3f7a5a, 0x2f6a9a, 0x8a5a3a, 0x5a8a8a].map(c => M(c, 0.7)), corn = M(0xfff4e0, 0.7), iron = M(0x2a2a30, 0.5, 0.4);
     const xs = []; let x = -150; while (x < 150) { const w = 4.5 + R() * 4; xs.push([x, x + w]); x += w; }
     const shops = [];
-    xs.forEach(([x0, x1], hi) => { const w = x1 - x0, cx = (x0 + x1) / 2; const fl = 3 + Math.floor(R() * 3); const fh = 3.1, h = fl * fh + 0.6; const wm = walls[Math.floor(R() * walls.length)]; const zf = -6 - (hi % 3 === 1 ? 0.25 : 0);
+    xs.forEach(([x0, x1], hi) => { const w = x1 - x0, cx = (x0 + x1) / 2; let fl = 3 + Math.floor(R() * 3); const isT = terr && x0 < 0.3 && x1 > 0.3; if (isT) fl = 5; const fh = 3.1, h = fl * fh + 0.6; const wm = walls[Math.floor(R() * walls.length)]; const zf = -6 - (hi % 3 === 1 ? 0.25 : 0);
       B.add(BX(w - 0.05, h, 8), wm, cx, h / 2, zf - 4); B.add(BX(w + 0.1, 0.35, 0.5), corn, cx, h - 0.1, zf + 0.1); B.add(BX(w + 0.1, 0.18, 0.25), corn, cx, fh + 0.2, zf + 0.05);
-      B.add(BX(w, 1.6, 7), roofs[hi % 3], cx, h + 0.55, zf - 3.6, -0.32, 0, 0);
+      if (isT) { terr.cx = cx; terr.w = w; terr.y = h; terr.zf = zf; B.add(BX(w + 0.1, 0.12, 8.1), M(0xd8c8b0, 0.85), cx, h + 0.06, zf - 4); for (let k = 0; k <= Math.floor(w / 0.3); k++) B.add(BX(0.04, 0.9, 0.04), iron, x0 + 0.1 + k * 0.3 * (w - 0.2) / w, h + 0.55, zf - 0.12); B.add(BX(w, 0.06, 0.06), iron, cx, h + 1.0, zf - 0.12);
+         }
+      else B.add(BX(w, 1.6, 7), roofs[hi % 3], cx, h + 0.55, zf - 3.6, -0.32, 0, 0);
       const nw = Math.max(1, Math.floor(w / 2.1)); for (let f = 1; f < fl; f++) for (let i = 0; i < nw; i++) { const wx = x0 + (i + 0.5) * w / nw, wy = f * fh + 1.5; B.add(BX(0.85, 1.4, 0.06), glass, wx, wy, zf + 0.02); B.add(BX(1.0, 0.1, 0.14), frame, wx, wy - 0.75, zf + 0.07); const sm = shut[(hi + f) % shut.length]; B.add(BX(0.42, 1.4, 0.05), sm, wx - 0.66, wy, zf + 0.04); B.add(BX(0.42, 1.4, 0.05), sm, wx + 0.66, wy, zf + 0.04);
         if ((hi + f + i) % 3 === 0) { B.add(BX(1.3, 0.1, 0.6), corn, wx, wy - 0.8, zf + 0.3); B.add(BX(1.3, 0.04, 0.04), iron, wx, wy - 0.1, zf + 0.58); for (let k = 0; k < 6; k++) B.add(BX(0.025, 0.7, 0.025), iron, wx - 0.6 + k * 0.24, wy - 0.42, zf + 0.58); B.add(SP(0.16, 8, 6), M(0x4a8a3a, 0.8), wx - 0.45, wy - 0.6, zf + 0.35); B.add(SP(0.08, 8, 6), M(0xe04a6a, 0.7), wx - 0.4, wy - 0.48, zf + 0.42); } }
       if (!skipSlot(x0, x1)) { B.add(BX(Math.min(2.4, w * 0.45), 1.9, 0.06), glass, cx - w * 0.18, 1.35, zf + 0.02); B.add(BX(1.0, 2.2, 0.06), M(0x6a3a2a, 0.6), cx + w * 0.28, 1.1, zf + 0.02); shops.push([cx, w, zf, hi]); } });
@@ -74,7 +80,7 @@ export async function create({ THREE, W, H }) {
     shops.forEach(([cx, w, zf, hi]) => { const s = new THREE.Mesh(new THREE.PlaneGeometry(Math.min(2.6, w * 0.5), 0.46), new THREE.MeshStandardMaterial({ map: signTex(shopNames[(hi + seed) % shopNames.length], ['#2f5a4a', '#7a2a2a', '#2a3a6a', '#5a3a6a'][hi % 4]), roughness: 0.6 })); s.position.set(cx - w * 0.18, 2.6, zf + 0.05); G.add(s);
       const aw = new THREE.Mesh(BX(Math.min(2.8, w * 0.5), 0.06, 1.1), M([0xd8463a, 0x2f7a5a, 0x2f5aa0, 0xe8a02a][hi % 4], 0.8)); aw.position.set(cx - w * 0.18, 2.35, zf + 0.55); aw.rotation.x = 0.28; aw.castShadow = true; G.add(aw); });
     return G; }
-  S.add(row(3, (x0, x1) => x1 > -3.2 && x0 < 3.2));
+  const TER = {}; S.add(row(3, (x0, x1) => x1 > -3.2 && x0 < 3.2, TER));
   { const far = row(8, () => false); far.rotation.y = Math.PI; far.position.z = 6; S.add(far); }
   // street trees + lamps (near sidewalk, kept away from the barber)
   { const B = Builder(); for (const x of [-16, -26, 9, 18, 30, -40]) { B.add(BX(1.0, 0.6, 1.0), M(0xc8b8a0, 0.8), x, SW + 0.3, -2.6); B.add(CY(0.07, 0.1, 1.6, 8), M(0x6a4a2a, 0.8), x, 1.4, -2.6); B.add(SP(0.8, 12, 10), M(0x5a9a3a, 0.8), x, 2.6, -2.6); B.add(SP(0.55, 12, 10), M(0x6aaa44, 0.8), x + 0.4, 2.9, -2.4); }
@@ -192,9 +198,9 @@ export async function create({ THREE, W, H }) {
     if (tower > 0) { hs.top.position.set(tv.x, tv.y + 0.1, tv.z - 0.03); hs.top.scale.set(0.32 + 0.25 * tower, 1.6 * tower, 0.32 + 0.25 * tower); } }
 
   // ---------------- the hair sea (one month) + heads of everyone else poking out ----------------
-  const seaGeo = new THREE.PlaneGeometry(320, 18, 160, 12); seaGeo.rotateX(-Math.PI / 2); const seaBase = seaGeo.attributes.position.array.slice();
-  const seaT = canvasTex(512, 512, (c, w, h) => { c.fillStyle = '#6a4428'; c.fillRect(0, 0, w, h); const r = rng(21); for (let i = 0; i < 1400; i++) { const x = r() * w, y = r() * h, rr = 8 + r() * 26, a0 = r() * 6.28; c.strokeStyle = ['#a8743e', '#3e2614', '#8a5a30', '#c08a50', '#4e3018'][Math.floor(r() * 5)]; c.globalAlpha = 0.4 + r() * 0.5; c.lineWidth = 1.2 + r() * 2.5; c.beginPath(); c.arc(x, y, rr, a0, a0 + 1.5 + r() * 2.5); c.stroke(); } }); seaT.wrapS = seaT.wrapT = THREE.RepeatWrapping; seaT.repeat.set(110, 6);
-  const sea = new THREE.Mesh(seaGeo, new THREE.MeshStandardMaterial({ map: seaT, roughness: 0.6 })); sea.position.set(0, 0, 3.0); sea.receiveShadow = true; sea.name = 'hairsea'; S.add(sea);
+  const seaGeo = new THREE.PlaneGeometry(400, 200, 200, 60); seaGeo.rotateX(-Math.PI / 2); const seaBase = seaGeo.attributes.position.array.slice();
+  const seaT = canvasTex(512, 512, (c, w, h) => { c.fillStyle = '#6a4428'; c.fillRect(0, 0, w, h); const r = rng(21); for (let i = 0; i < 1400; i++) { const x = r() * w, y = r() * h, rr = 8 + r() * 26, a0 = r() * 6.28; c.strokeStyle = ['#a8743e', '#3e2614', '#8a5a30', '#c08a50', '#4e3018'][Math.floor(r() * 5)]; c.globalAlpha = 0.4 + r() * 0.5; c.lineWidth = 1.2 + r() * 2.5; c.beginPath(); c.arc(x, y, rr, a0, a0 + 1.5 + r() * 2.5); c.stroke(); } }); seaT.wrapS = seaT.wrapT = THREE.RepeatWrapping; seaT.repeat.set(137, 67);
+  const sea = new THREE.Mesh(seaGeo, new THREE.MeshStandardMaterial({ map: seaT, roughness: 0.6 })); sea.position.set(0, 0, 0); sea.receiveShadow = true; sea.name = 'hairsea'; S.add(sea);
   const greyT = hairTex('#8a8a8a', '#d8d8d8', '#4a4a4a', 13); greyT.wrapS = greyT.wrapT = THREE.RepeatWrapping; const NH = 110; const headsG = new THREE.InstancedMesh(SP(0.19, 16, 12), new THREE.MeshStandardMaterial({ roughness: 0.6 }), NH), domesG = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.21, 0.4, 1, 18, 1, true, Math.PI * 0.3, Math.PI * 1.4).translate(0, -0.5, 0), new THREE.MeshStandardMaterial({ map: greyT, roughness: 0.6, side: THREE.DoubleSide }), NH);
   const HEADS = []; { const r = rng(55); const skins = [0xf1c6a5, 0xd8a47e, 0xb5835a, 0x8d5a3b, 0xe8b890], hc = [0x5a3a20, 0x1a1a1a, 0xe0c070, 0xa04a2a, 0x3a2412, 0xc8a070];
     for (let i = 0; i < NH; i++) { let x, z; do { x = -70 + r() * 85; z = -5 + r() * 15.5; } while ((Math.abs(x - 1) < 3 && z < 0) || (Math.abs(x + 10) < 2.2 && Math.abs(z + 1) < 2)); HEADS.push({ x, z, s: 0.9 + r() * 0.25, ph: r() * 6, tw: 0.8 + r() * 1.6 }); headsG.setColorAt(i, new THREE.Color(skins[i % 5])); domesG.setColorAt(i, new THREE.Color(hc[i % 6]).multiplyScalar(1.6)); } }
@@ -205,6 +211,7 @@ export async function create({ THREE, W, H }) {
   function walkPose(Q, t, on, sp = 7) { const s = Math.sin(t * sp) * on; Q.legL.rotation.set(0.6 * s, 0, 0); Q.legR.rotation.set(-0.6 * s, 0, 0); Q.armL.rotation.set(-0.5 * s, 0, -0.08); Q.armR.rotation.set(0.5 * s, 0, 0.08); Q.group.position.y += Math.abs(Math.sin(t * sp)) * 0.05 * on; }
   function sit(Q, x, z, ry = 0) { Q.group.position.set(x, SEAT - 0.805, z); Q.group.rotation.set(0, ry, 0); Q.legL.rotation.set(-1.45, 0, -0.06); Q.legR.rotation.set(-1.45, 0, 0.06); Q.armL.rotation.set(-0.5, 0, -0.12); Q.armR.rotation.set(-0.5, 0, 0.12); Q.headPivot.rotation.set(0, 0, 0); }
   function stand0(Q, x, z, ry = 0, y = SW) { Q.group.position.set(x, y, z); Q.group.rotation.set(0, ry, 0); Q.legL.rotation.set(0, 0, 0); Q.legR.rotation.set(0, 0, 0); Q.armL.rotation.set(0.05, 0, -0.1); Q.armR.rotation.set(0.05, 0, 0.1); Q.headPivot.rotation.set(0, 0, 0); }
+  const seaNew = (n) => n < 22.5 ? 0 : 0.2 * smooth(22.55, 23.3, n) + 1.12 * smooth(25.8, 26.6, n) + 13.0 * smooth(29.5, 32.0, n) + 0.25 * smooth(32.0, TOT, n);
   const seaLevel = (t) => t < SEA0 ? 0 : lerp(0, 1.32, smooth(SEA0, SEA0 + 2.2, t)) + 0.04 * smooth(SEA0 + 2.2, TOT, t);
   const zoomAt = (t) => smooth(T.stare - 0.05, T.stare + 0.12, t) * (1 - smooth(T.w9 - 0.25, T.w9 - 0.05, t)); // silent Mittens stare (comment moment)
   const fluffR = (t) => t < 20.75 ? 0 : lerp(0.15, 0.95, easeOut(clamp((t - 20.75) / 0.6))) + 0.12 * smooth(21.4, 30, t);
@@ -216,14 +223,14 @@ export async function create({ THREE, W, H }) {
     if (tv0 < HOLD) { tt = TOT - 0.04 - (HOLD - tv0) * 0.25; hold = true; }
     else if (tv0 < RW) { const u = (tv0 - HOLD) / (RW - HOLD); rw = u; tt = lerp(TOT - 0.04, RW, Math.pow(u, 0.55)); }
     else tt = tv0;
-    const out = updateS(tt); out.tt0 = tv0; out.rw = rw; out.hold = hold;
+    NT = tt; const out = updateS(oldT(tt)); out.tn = tt; out.tt0 = tv0; out.rw = rw; out.hold = hold;
     if (rw > 0) { out.sat = 0.85; out.contrast = 1.15; out.shake = 0.03; }
     return out; }
 
   function updateS(tt) {
     const out = { tt, env: 0.45, exposure: 1.0, sat: 1.24, contrast: 1.05, voff: 0, bloom: 0.25, bloomThreshold: 0.9, vignette: 0.34, dof: 0 };
-    const L = minAt(tt); out.L = L;
-    const sl = seaLevel(tt); const inSea = tt >= SEA0;
+    const L = minAt(NT); out.L = L;
+    const sl = seaNew(NT); const inSea = NT >= 22.5; const YEAR = NT >= 29.5; const lift = Math.max(0, sl - 1.32);
     // ---------- you ----------
     const stage = tt < 12.5 ? 'sit' : tt < 18.9 ? 'walk' : 'tow';
     let hx = 0, hz = CHZ, hy = 0; let ground;
@@ -294,7 +301,7 @@ export async function create({ THREE, W, H }) {
       cloth.visible = tt > T.w10 && !inSea; if (cloth.visible) { bf.armR.userData.end.getWorldPosition(tv); cloth.position.copy(tv); }
       bf.head.getWorldPosition(tv); const tw = Math.pow(Math.max(0, Math.sin(tt * 2.6)), 6); const big = (tt > T.w9 + 0.6 || inSea || tt < 4.2) ? 1 : 0.4; spark.position.copy(tv).add(v.set(0.09, 0.22, 0.12)); spark.scale.setScalar((0.16 + 0.34 * tw) * big); spark.material.opacity = 0.6 + 0.4 * tw; spark.material.rotation = tt * 0.8; }
     // ---------- the barber ----------
-    { const ry = tt < 20.5 ? Math.PI / 2 - 0.2 : 0.35; stand0(barber, -0.75, CHZ + 0.1, ry); if (inSea) stand0(barber, -3.2, -4.9, 0.6);
+    { const ry = tt < 20.5 ? Math.PI / 2 - 0.2 : 0.35; stand0(barber, -0.75, CHZ + 0.1, ry); if (inSea) stand0(barber, -3.2, -4.9, 0.6, SW + lift);
       const snip = tt > 9.2 && tt < 12.5 ? 1 : tt > 2.5 && tt < 4.1 ? 0.3 : 0; barber.armR.rotation.set(-1.5 - 0.25 * Math.sin(tt * 14) * snip, 0, 0.3); barber.armL.rotation.set(-1.0, 0, -0.3 - 0.2 * Math.sin(tt * 9) * snip);
       if (tt > 20.6) { barber.armR.rotation.set(-2.7, 0, 0.5); barber.armL.rotation.set(-2.7, 0, -0.5); }
       setFace(barber, tt < 4.2 ? { brows: 'neutral', eyes: 1.0, mouth: 'smile' } : tt < 9.2 ? { brows: 'up', eyes: 1.4, mouth: 'o' } : tt < 20.6 ? { brows: 'angry', eyes: 1.1, mouth: 'grit', look: [0.5, -0.3] } : { brows: 'up', eyes: 1.5, mouth: 'open', open: 1.4 }); life(barber, tt, 0.6); barber.group.updateMatrixWorld(true);
@@ -303,18 +310,28 @@ export async function create({ THREE, W, H }) {
     stand0(sal, -4.2, -3.75, 0.25); sal.armR.rotation.set(tt > 21.2 ? -2.6 : -0.4, 0, 0.3); setFace(sal, tt < 20.6 ? { brows: 'neutral', eyes: 1, mouth: 'smile' } : { brows: 'up', eyes: 1.2, mouth: 'open', open: 1.2 }); life(sal, tt, 0.6);
     stand0(pedA, -6.6, -4.6, 0.6); pedA.armR.rotation.set(-1.3, 0, 0.2); setFace(pedA, tt < 20.6 ? { brows: 'neutral', eyes: 0.9, mouth: 'flat', look: [0, -0.6] } : { brows: 'worried', eyes: 1.4, mouth: 'o' }); life(pedA, tt, 0.6);
     stand0(pedB, 3.6, -4.7, -0.5); setFace(pedB, tt < 20.6 ? { brows: 'neutral', eyes: 1, mouth: 'flat', look: [-0.6, 0] } : { brows: 'up', eyes: 1.5, mouth: 'open', open: 1.3 }); life(pedB, tt, 0.6);
-    if (inSea) { stand0(sal, -4.2, -3.2, 0.25, SW); stand0(pedA, -6.6, -3.4, 0.4); stand0(pedB, -1.6, -4.7, -0.4); }
+    if (inSea) { stand0(sal, -4.2, -3.2, 0.25, SW + lift); stand0(pedA, -6.6, -3.4, 0.4, lift); stand0(pedB, -1.6, -4.7, -0.4, SW + lift); }
     [sal, pedA, pedB].forEach(p => p.group.updateMatrixWorld(true));
     { const g = (t0) => clamp((tt - t0) / 0.5); const pile = (t0) => tt < t0 ? 0 : 0.3 + 0.8 * smooth(t0, t0 + 6, tt);
       setHair(HS.barber, barber, g(21.1), barber.group.rotation.y, SW, pile(21.1), inSea ? 0.8 : 0.35 * g(21.1)); setHair(HS.sal, sal, g(21.25), 0.25, SW, pile(21.25), inSea ? 0.9 : 0.4 * g(21.25));
       setHair(HS.pedA, pedA, g(21.4), 0.6, SW, pile(21.4), inSea ? 0.7 : 0.3 * g(21.4)); setHair(HS.pedB, pedB, g(21.5), -0.5, SW, pile(21.5), inSea ? 1.0 : 0.3 * g(21.5)); }
+    // ---------- one year: everyone you know on the barber's roof terrace, the town buried ----------
+    if (YEAR) { const TY = TER.y + 0.12, tz = TER.zf - 1.1, cx = TER.cx; const kk = Math.max(0, NT - 32.3), fa = -0.8 * (0.15 * kk + 0.012 * kk * kk);
+      stand0(P, cx - 0.95, tz - 0.15, Math.PI - 0.25 + fa, TY); P.armL.rotation.set(-0.3, 0, -0.5); P.armR.rotation.set(-0.3, 0, 0.5); setFace(P, { brows: 'worried', eyes: 1.0, mouth: 'flat', look: [0.6, 0.1] }); life(P, NT, 0.5);
+      stand0(bf, cx + 0.35, tz - 0.45, Math.PI + 0.1 + fa, TY); bf.armL.rotation.set(-0.2, 0, -0.2); bf.group.position.y += 0.16 * Math.abs(Math.sin(NT * 7)) * smooth(32, 33, NT); bf.armR.rotation.set(-2.8, 0, 0.3 + 0.5 * Math.sin(NT * 9)); setFace(bf, { brows: 'up', eyes: 0.9, mouth: 'smile', look: [0, 0] }); life(bf, NT, 0.5);
+      [P, bf].forEach(p => p.group.updateMatrixWorld(true));
+      setHair(HS.hero, P, 1, Math.PI - 0.25 + fa, TY, 0.8, 0.45);
+      const mp2 = new THREE.Vector3(cx + 1.15, TY, tz - 0.35); const R2 = 0.62; fluff.visible = true; fluff.scale.set(R2, R2 * 0.92, R2); fluff.position.copy(mp2).add(v.set(0, R2 * 0.9, R2 * 0.55)); mit.position.copy(mp2).add(v.set(0, R2 * 0.5, -0.1)); mit.rotation.set(0, Math.PI - 0.2 + fa, 0); mit.scale.setScalar(MS * 1.1); setCatFace(mit, NT > NV.w11 ? 'smug' : 'unimpressed', 0.3); catLife(mit, NT, 1.1);
+      paper.visible = false; cloth.visible = true; bf.armR.userData.end.getWorldPosition(tv); cloth.position.copy(tv);
+      bf.head.getWorldPosition(tv); const tw = Math.pow(Math.max(0, Math.sin(NT * 2.6)), 6); spark.position.copy(tv).add(v.set(0.09, 0.22, -0.12)); spark.scale.setScalar(0.22 + 0.42 * tw); spark.material.opacity = 0.6 + 0.4 * tw;
+    }
     // ---------- the sea ----------
-    sea.visible = inSea; headsG.visible = domesG.visible = eyesG.visible = inSea;
-    if (inSea) { sea.position.y = sl; seaT.offset.set(tt * 0.35 + Math.max(0, tt - 31) * 0.6, tt * 0.05); const a = seaGeo.attributes.position.array; for (let i = 0; i < a.length; i += 3) { const x = seaBase[i], zz = seaBase[i + 2]; a[i + 1] = 0.18 * Math.sin(x * 0.35 + tt * 2.2) * Math.cos(zz * 0.6 + tt * 1.6) + 0.08 * Math.sin(x * 1.3 - tt * 3); } seaGeo.attributes.position.needsUpdate = true; seaGeo.computeVertexNormals();
-      for (let i = 0; i < NH; i++) { const h = HEADS[i]; const y = sl + 0.12 + 0.08 * Math.sin(tt * 3 + h.ph); m4.compose(v.set(h.x, y, h.z), q.setFromEuler(e.set(0, h.ph, 0)), sc.set(h.s, h.s, h.s)); headsG.setMatrixAt(i, m4); m4.compose(v.set(h.x, y, h.z), q.setFromEuler(e.set(0, 0.25, 0)), sc.set(h.s, h.s, h.s)); eyesG.setMatrixAt(i, m4); q.setFromEuler(e.set(0, Math.PI / 2 + (h.ph - 3) * 0.08, 0)); m4.compose(v.set(h.x, y + 0.2 * h.s, h.z), q, sc.set(h.s, 0.5 * h.s, h.s)); domesG.setMatrixAt(i, m4); }
+    sea.visible = inSea; headsG.visible = domesG.visible = inSea && sl > 0.9; eyesG.visible = false;
+    if (inSea) { sea.position.y = sl; seaT.offset.set(tt * 0.35 + Math.max(0, tt - 31) * 0.6 + Math.max(0, NT - 31) * 1.2, tt * 0.05 + Math.max(0, NT - 31) * 0.3); const a = seaGeo.attributes.position.array; for (let i = 0; i < a.length; i += 3) { const x = seaBase[i], zz = seaBase[i + 2]; const wa = 1 + 2.5 * smooth(31, 33, NT); a[i + 1] = wa * (0.18 * Math.sin(x * 0.35 + tt * 2.2 * wa) * Math.cos(zz * 0.6 + tt * 1.6) + 0.08 * Math.sin(x * 1.3 - tt * 3 * wa)); } seaGeo.attributes.position.needsUpdate = true; seaGeo.computeVertexNormals();
+      for (let i = 0; i < NH; i++) { const h = HEADS[i]; const y = sl + 0.12 + (0.08 + 0.3 * smooth(31, 33, NT)) * Math.sin(tt * (3 + 3 * smooth(31, 33, NT)) + h.ph); m4.compose(v.set(h.x, y, h.z), q.setFromEuler(e.set(0, h.ph, 0)), sc.set(h.s, h.s, h.s)); headsG.setMatrixAt(i, m4); m4.compose(v.set(h.x, y, h.z), q.setFromEuler(e.set(0, 0.25, 0)), sc.set(h.s, h.s, h.s)); eyesG.setMatrixAt(i, m4); q.setFromEuler(e.set(0, Math.PI / 2 + (h.ph - 3) * 0.08, 0)); m4.compose(v.set(h.x, y + 0.2 * h.s, h.z), q, sc.set(h.s, 0.5 * h.s, h.s)); domesG.setMatrixAt(i, m4); }
       headsG.instanceMatrix.needsUpdate = domesG.instanceMatrix.needsUpdate = eyesG.instanceMatrix.needsUpdate = true; }
     // ---------- camera ----------
-    const C = camAt(tt, hx, hz); cam.position.copy(C.pos); cam.fov = C.fov; cam.lookAt(C.look);
+    const C = NT >= 22.5 ? camNew(NT) : camAt(tt, hx, hz); cam.position.copy(C.pos); cam.fov = C.fov; cam.lookAt(C.look);
     if (z > 0) { mit.updateMatrixWorld(true); MC.head.getWorldPosition(tv); const fpos = tv.clone().add(v.set(Math.sin(mry) * 1.5, 0.05, Math.cos(mry) * 1.5)); cam.position.lerp(fpos, z); cam.lookAt(C.look.clone().lerp(tv, z)); cam.fov = lerp(C.fov, 30, z); }
     cam.near = 0.05; cam.far = 3000; cam.updateProjectionMatrix();
     const look = C.look; const dd = cam.position.distanceTo(look);
@@ -322,12 +339,20 @@ export async function create({ THREE, W, H }) {
     sky.scale.setScalar(1500); sky.position.copy(cam.position);
     faceL.position.copy(cam.position).lerp(look, 0.35).add(v.set(0, 0.6, 0)); faceL.intensity = dd < 8 ? 3.2 : 1.5;
     out.scene = S; out.camera = cam; out.zoom = z;
-    out.focus = z > 0.5 ? mit : (tt > 21.3 && tt < 22.3) ? sal.group : (tt > T.w9 - 0.1 && tt < SEA0) ? bf.group : inSea ? bf.group : P.group;
+    out.focus = YEAR ? bf.group : inSea ? P.group : z > 0.5 ? mit : (tt > 21.3 && tt < 22.3) ? sal.group : (tt > T.w9 - 0.1 && tt < SEA0) ? bf.group : inSea ? bf.group : P.group;
     out.shake = 0.05 * pulse(tt, 4.15, 0.5) + 0.06 * pulse(tt, 18.9, 0.5) + 0.03 * pulse(tt, 20.6, 0.6) + 0.02 * pulse(tt, SEA0, 1.5);
     return out;
   }
   // camera keys per shot (pos, look, fov), blended
   const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  function camNew(n) { const mix = (A, B, u) => ({ pos: A.pos.clone().lerp(B.pos, u), look: A.look.clone().lerp(B.look, u), fov: lerp(A.fov, B.fov, u) });
+    const d1 = { pos: V3(-9.6, 2.4, 6.2), look: V3(-9.4, 0.7, -2.4), fov: 50 }, d2 = { pos: V3(-9.2, 3.0, 7.0), look: V3(-9.0, 1.3, -2.4), fov: 50 }, d3 = { pos: V3(-8.4, 3.4, 7.6), look: V3(-8.4, 1.6, -2.4), fov: 50 };
+    const cx = TER.cx, ty = TER.y, tz = TER.zf - 1.1;
+    const up1 = { pos: V3(-2.5, 6.5, 9.8), look: V3(-2.0, 7.5, -6), fov: 52 }, up2 = { pos: V3(cx - 0.5, ty + 5.0, 2.0), look: V3(cx, ty + 0.5, tz), fov: 50 };
+    const y1 = { pos: V3(cx - 0.2, ty + 1.75, tz - 5.0), look: V3(cx + 0.15, ty + 1.1, tz + 3), fov: 48 };
+    let r = n < 25.8 ? mix(d1, d2, smooth(22.5, 25.8, n)) : n < 28.8 ? mix(d2, d3, smooth(25.8, 28.8, n)) : n < 29.6 ? mix(d3, up1, smooth(28.8, 29.45, n)) : n < 31.0 ? mix(up1, up2, smooth(29.6, 31.0, n)) : mix(up2, y1, smooth(31.0, 32.3, n));
+    const k = Math.max(0, n - 32.3); if (k > 0) { const P0 = V3(cx + 0.15, ty + 1.0, tz - 0.3); r.look.lerp(P0, smooth(0, 1.2, k)); const ang = (0.15 * k + 0.012 * k * k), dx = r.pos.x - P0.x, dz = r.pos.z - P0.z; const rs = 1 - 0.2 * Math.sin(k * 1.9); r.pos.x = P0.x + rs * (dx * Math.cos(ang) - dz * Math.sin(ang)); r.pos.z = P0.z + rs * (dx * Math.sin(ang) + dz * Math.cos(ang)); r.pos.y += 0.22 * k + 0.25 * Math.sin(k * 2.2); }
+    return r; }
   function camAt(tt, hx, hz) {
     const shots = [];
     // S1: the barber chair (you + Mittens on your lap; your bald friend beside you)
@@ -362,7 +387,7 @@ export async function create({ THREE, W, H }) {
     if (st.rw > 0) drawTeaser(ctx, W, 1920, 'rewind', st.rw);
     if (t > 2.6 && st.zoom < 0.3) { const L = st.L; drawSideCounter(ctx, W, 1920, { label: 'YOUR HAIR', value: fmtL(L), note: fmtT(L), y: 1920 * 0.25 }); }
     if (st.hold || st.rw > 0 || st.zoom > 0.3) return;
-    const camO = st.camera;
+    const camO = st.camera; if (st.tn >= 22.5) return;
     bubAt(ctx, barber.head, camO, 'SIT STILL!', tt, 10.0, 11.6, 40, 0.35);
     bubAt(ctx, sal.head, camO, 'COMBS! €5!', tt, 21.3, 22.3, 38, 0.4);
     bubAt(ctx, bf.head, camO, 'NOT MY PROBLEM.', tt, 6.9, 8.6, 34, 0.35);
