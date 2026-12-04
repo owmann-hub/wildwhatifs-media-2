@@ -963,7 +963,8 @@
    "no_narrator_test": false,
    "duration_s": 49.6,
    "qa": "PASS (2 noted deviations): render.mjs qa 0.5 s -> 0 flags (checked twice, after the last change too). qa.py: 49.6 s, no black/frozen stretches, loudness ok, first line = title, last line is a question, loop ok (last frame = opening shot at night). 4 qa.py sheets (1 fps) + ~40 stills viewed. Title on screen + spoken from frame 0; calm opening; one big number (time since the Moon vanished: 0 SECONDS -> 1 SECOND -> 1 MINUTE -> 6 HOURS -> 1,000,000 YEARS -> 10,000,000 YEARS -> still climbing at ~30 million years on the last frame) with the small label 'WITHOUT THE MOON' + one italic caption. Every step visible: the Moon vanishes at the click (selfie), the beach goes dark and the proposal loses the ring, the Milky Way comes out, the stars wheel round during the 6 hours, high tide stops well short of the seaweed line and the fisherman can't push his boat off the sand, TWIST at 28.2 s (days and nights rush by), snow buries the beach (you shiver, Mittens moves a chess piece: 'CHECK.'), a hot summer with the Sun high, the midnight Sun circling, a polar-night winter, the payoff close-up on your blurry selfie. Mittens cam 2x (Milky Way: happy; snow: annoyed); one boom zoom on Mittens' shocked face at 7.2 s (snapzoom). Trend nod: Mittens the smug chess genius (last used Nov 28, within 1 in 3). Mix: voice-over-music 9.0 dB, voice-over-effects 20.6 dB; 1080x1920, 39.1 MB (no-music 39.0 MB). DEVIATIONS: (1) Mittens is not in frame during the harbour shot (18.6-28.2 s, the tide step) - he is just behind the camera on the blanket; (2) final encode used -maxrate 6M instead of 9M to stay under the 40 MB file limit (the starfield made the 9M encode 57 MB).",
-   "facts_file": "engine/scripts/moongone.json"
+   "facts_file": "engine/scripts/moongone.json",
+   "files_deleted": "2026-12-04 (housekeeping: all platforms posted >3 days)"
   },
   {
    "slug": "nointernet",
@@ -1082,8 +1083,17 @@
     "handed_on": "2026-12-03"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-04T06:35"
+    "status": "posted",
+    "due": "2026-12-04T06:35",
+    "id": "18146390671615405",
+    "media_id": "18146390671615405",
+    "container_id": "18043594847691705",
+    "shortcode": "DghZftYJTiI",
+    "url": "https://www.instagram.com/reel/DghZftYJTiI/",
+    "permalink": "https://www.instagram.com/reel/DghZftYJTiI/",
+    "posted_at": "2026-12-04T06:41-03:00",
+    "via": "vidiq",
+    "ai_label": true
    },
    "style": "A_explainer",
    "approval": "pending",
