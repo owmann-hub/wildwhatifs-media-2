@@ -1,0 +1,81 @@
+[
+ {
+  "id": "w0",
+  "text": "What if every hiccup was twice as strong as the last?",
+  "key": "twice",
+  "nocap": true,
+  "formula": "Title question word for word (STANDARD 1.3), spoken from 0 s over the END STATE (hiccup 27: you, still in your garden chair with a pizza slice, floating above Earth higher than the space station; Mittens hiccuping beside you), then REWIND (★★.1). TYPE RACE (plan_december 'hiccups', Dec 4). Rule: each hiccup's jolt doubles, so the hop height doubles: h(n) = 1 cm x 2^(n-1). (A real hiccup is a sudden diaphragm spasm followed by the vocal cords snapping shut: Cleveland Clinic 'Hiccups'; it only makes you twitch.)"
+ },
+ {
+  "id": "w1",
+  "text": "You ate your pizza too fast. Now you have hiccups.",
+  "key": "hiccups",
+  "formula": "The ONE setup line (★★.9) + stake (STANDARD 0.14): eating too much or too fast is a common hiccup trigger (Mayo Clinic 'Hiccups - symptoms & causes'). Reality first (2.11): hiccups 1-4 shown as small real twitches, 1-8 cm (counter). Paid off in w11."
+ },
+ {
+  "id": "w2",
+  "text": "Hiccup five. Sixteen centimetres. The pizza flips.",
+  "key": "sixteen",
+  "formula": "UPGRADE 1. h(5) = 1 cm x 2^4 = 16 cm. ABSURD-BUT-REAL #1: the jolt bumps the table, the slice flips and lands on Mittens' head."
+ },
+ {
+  "id": "w3",
+  "text": "Hiccup eight. One point three metres. Over the table.",
+  "key": "table",
+  "formula": "UPGRADE 2. h(8) = 1 cm x 2^7 = 128 cm = ~1.3 m; a garden table is ~0.75 m tall -> you clear it."
+ },
+ {
+  "id": "w4",
+  "text": "Hiccup eleven. Ten metres. Over your house.",
+  "key": "house",
+  "formula": "UPGRADE 3. h(11) = 1 cm x 2^10 = 1,024 cm = 10.24 m; a two-storey house with its roof is ~8-10 m. The Pigeon on the ridge: 'COO?!'"
+ },
+ {
+  "id": "w5",
+  "text": "Hiccup fourteen. Eighty metres. Higher than the church bells.",
+  "key": "eighty",
+  "formula": "UPGRADE 4. h(14) = 1 cm x 2^13 = 8,192 cm = 81.9 m; the town church tower in the scene is ~45 m (typical town bell towers 30-60 m) -> you pass above its bells."
+ },
+ {
+  "id": "w6",
+  "text": "Then Mittens catches them too.",
+  "key": "mittens",
+  "formula": "HALFWAY TWIST (★.4): a rival joins with his own counter. Cats really do get hiccups, often from eating too fast (PetMD 'Cat Hiccups: What You Need to Know'). Then COMMENT MOMENT (★.11): a tiny squeaky 'hic', Mittens hops 1 cm, then ~1.2 s silent awkward Mittens stare + boom zoom."
+ },
+ {
+  "id": "w7",
+  "text": "Hiccup eighteen. One kilometre up. Through the clouds.",
+  "key": "clouds",
+  "formula": "UPGRADE 5. h(18) = 1 cm x 2^17 = 131,072 cm = 1.31 km ('one kilometre up' = over a kilometre); low cumulus cloud bases are typically ~0.6-2 km."
+ },
+ {
+  "id": "w8",
+  "text": "Hiccup twenty-one. Ten kilometres. A passenger closes the window.",
+  "key": "window",
+  "formula": "UPGRADE 6 + ABSURD-BUT-REAL #2. h(21) = 1 cm x 2^20 = 1,048,576 cm = 10.5 km = airliner cruising height (~10-12 km). One passenger films you, the one next to him calmly pulls the shade down."
+ },
+ {
+  "id": "w9",
+  "text": "Hiccup twenty-five. A hundred and sixty kilometres. Space.",
+  "key": "space",
+  "formula": "UPGRADE 7. h(25) = 1 cm x 2^24 = 16,777,216 cm = 167.8 km ('a hundred and sixty' rounds down); space starts at the Kármán line, 100 km (FAI)."
+ },
+ {
+  "id": "w10",
+  "text": "Hiccup twenty-seven. Higher than the space station.",
+  "key": "station",
+  "formula": "UPGRADE 8 (biggest). h(27) = 1 cm x 2^26 = 67,108,864 cm = 671 km; the ISS orbits at ~400-420 km (NASA). Counter keeps climbing to the last frame (hiccup 28 = 1,342 km starts as it ends)."
+ },
+ {
+  "id": "w11",
+  "text": "Well. You won't eat that fast again.",
+  "key": "fast",
+  "formula": "Pays off the stake (w1: ate the pizza too fast)."
+ },
+ {
+  "id": "w12",
+  "text": "What's your best hiccup cure?",
+  "key": "cure",
+  "formula": "Closing question viewers answer with their own cure (STANDARD 1.9). The send-to-a-friend angle (★★.8) is in the caption: 'Send this to the friend who always has hiccups'."
+ }
+]
