@@ -1186,12 +1186,18 @@
    "caption": "You wake up and everyone is gone. Free pizza, all the ice cream, wild boars on your street… and twenty years later you're still late for work. Send this to the friend who'd still go to work. What's the first thing you'd do? 👇",
    "hashtags": "#whatif #lastpersononearth #funny #animation #shorts",
    "youtube": {
-    "status": "pending",
-    "due": "2026-12-05T20:57-03:00"
+    "status": "posted",
+    "due": "2026-12-05T20:57-03:00",
+    "id": "baNIZviaRI0",
+    "url": "https://youtube.com/shorts/baNIZviaRI0",
+    "posted_at": "2026-12-05T20:58-03:00",
+    "via": "zapier",
+    "approval_at_post": "pending"
    },
    "tiktok": {
-    "status": "pending",
-    "due": "2026-12-05T23:05-03:00"
+    "status": "handed_to_owner",
+    "due": "2026-12-05T23:05-03:00",
+    "handed_at": "2026-12-05"
    },
    "instagram": {
     "status": "pending",
