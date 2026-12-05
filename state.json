@@ -1142,8 +1142,15 @@
     "handed_at": "2026-12-04"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-05T06:35"
+    "status": "posted",
+    "due": "2026-12-05T06:35",
+    "media_id": "18081417122754890",
+    "container_id": "18043782887691705",
+    "shortcode": "Dgj-NBLBL76",
+    "permalink": "https://www.instagram.com/reel/Dgj-NBLBL76/",
+    "url": "https://www.instagram.com/reel/Dgj-NBLBL76/",
+    "posted_at": "2026-12-05T06:37-03:00",
+    "ai_label": true
    },
    "style": "A_explainer",
    "approval": "pending",
