@@ -1,0 +1,89 @@
+[
+ {
+  "id": "w0",
+  "text": "What if you were the last person on Earth?",
+  "key": "last",
+  "nocap": true,
+  "formula": "Title question word for word (STANDARD 1.3), spoken from 0 s over the END STATE (year 20: your street is a forest, you on your couch in the middle of the road with a beard to your belly, Mittens on the backrest, boars and a deer around), then REWIND (★★.1) to the morning everyone vanished. TYPE TIME-LAPSE (plan_december 'last-person', Dec 5): one place (your street), the time counter jumps hour -> day -> month -> year."
+ },
+ {
+  "id": "w1",
+  "text": "You wake up. Everyone's gone. No work today.",
+  "key": "gone",
+  "formula": "The ONE setup line (★★.9) + stake (STANDARD 0.14): 'no work today' -> paid off in w6 (the alarm for work) and w11 (twenty years late). Shown: empty street, cars parked with their doors open, a bike lying on the road."
+ },
+ {
+  "id": "w2",
+  "text": "Hour one. Free pizza. All of it.",
+  "key": "pizza",
+  "formula": "UPGRADE 1 (counter HOUR 1): you walk out of the empty pizzeria with a tower of pizza boxes taller than you. Trend nod: you go LIVE on your phone - '0 viewers' (the streamer-with-no-viewers joke). The internet still works in hour one; it needs power and staff to keep running."
+ },
+ {
+  "id": "w3",
+  "text": "Day two. No one runs the power plants. Lights out.",
+  "key": "lights",
+  "formula": "UPGRADE 2 (DAY 2): the street lamps and shop signs go dark. Source: Alan Weisman, 'The World Without Us' (2007) and History Channel 'Life After People' (2008): without operators, power stations trip and shut down within hours to about two days, so the grid goes dark (most of it within ~48 h). Shown at dusk: every lamp clicks off, only your camping lantern is lit."
+ },
+ {
+  "id": "w4",
+  "text": "Day three. The freezers stop. You eat all the ice cream.",
+  "key": "ice",
+  "formula": "UPGRADE 3 + ABSURD-BUT-REAL #1. A full, closed freezer keeps food frozen for about 48 hours without power (USDA FSIS 'Food Safety in a Power Outage'), so by day three it is melting. You save it the only way you can: a pile of ice-cream tubs on the couch, Mittens licking one."
+ },
+ {
+  "id": "w5",
+  "text": "Day five. A phone rings.",
+  "key": "phone",
+  "formula": "HALFWAY TWIST (★.4): a phone ringing means someone else might be alive."
+ },
+ {
+  "id": "w5s",
+  "text": "SOMEONE'S ALIVE!",
+  "key": "alive",
+  "speed": 1.15,
+  "shout": true,
+  "formula": "COMMENT MOMENT (★.11, SHOUT): Kokoro speed 1.15, +6 dB, light saturation; boom zoom on your face."
+ },
+ {
+  "id": "w6",
+  "text": "It's your alarm. For work.",
+  "key": "alarm",
+  "formula": "ABSURD-BUT-REAL #2: a phone alarm works with no network and no power grid while the battery lasts (a phone left on low power lasts days; you charged it before the lights went out). The weekday alarm you set for work still goes off. Then ~1 s awkward silent Mittens stare (★.11) + boom zoom (★.9). Pays off the stake from w1."
+ },
+ {
+  "id": "w7",
+  "text": "Month two. The grass is up to your knees.",
+  "key": "knees",
+  "formula": "UPGRADE 4 (MONTH 2). Unmown lawn grass grows about 2-7 cm a week in the growing season (university extension lawn guides, e.g. Penn State Extension: cool-season lawns grow fastest in spring); 8-9 weeks x ~5-6 cm = ~45-50 cm = knee height (knee ~0.5 m). Shown: the verges and the grass strip in the middle of the road reach your knees, weeds in the cracks."
+ },
+ {
+  "id": "w8",
+  "text": "Year one. Wild boars walk down your street.",
+  "key": "boars",
+  "formula": "UPGRADE 5 (YEAR 1). Real: when people stayed home in the 2020 lockdowns, wild boars walked the streets of Barcelona and Haifa; in the Chernobyl exclusion zone, boar, deer and wolf numbers rose after people left (Deryabina et al., Current Biology 2015). Absurd-but-real #3: a boar eats your leftover pizza boxes."
+ },
+ {
+  "id": "w9",
+  "text": "Year five. Trees grow through the road.",
+  "key": "trees",
+  "formula": "UPGRADE 6 (YEAR 5). Without repairs, water and frost widen the cracks every winter and seeds take root in them (Weisman 2007, 'The World Without Us', ch. 2). Pioneer trees such as birch, poplar and tree-of-heaven grow about 1 m or more a year when young, so after five years saplings 2-4 m tall stand in the road; cars have flat tyres and rust spots."
+ },
+ {
+  "id": "w10",
+  "text": "Year twenty. Your street is a forest.",
+  "key": "forest",
+  "formula": "UPGRADE 7 (biggest). Real example: Pripyat (Chernobyl), empty since 1986 - by the mid-2000s, about 20 years later, its streets and squares had turned into young forest. Shown: trees taller than the shops, ivy up the houses, broken windows, a deer at the bakery door, you still on the couch. The counter keeps climbing to the last frame (year 21, 22...)."
+ },
+ {
+  "id": "w11",
+  "text": "Well. You're twenty years late for work.",
+  "key": "late",
+  "formula": "Pays off the stake (w1 'No work today' -> w6 the alarm for work)."
+ },
+ {
+  "id": "w12",
+  "text": "What's the first thing you'd do?",
+  "key": "first",
+  "formula": "Closing question viewers answer with their own idea (STANDARD 1.9). Send-to-a-friend angle (★★.8) in the caption: 'Send this to the friend who'd still go to work.'"
+ }
+]

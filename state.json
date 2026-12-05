@@ -1175,6 +1175,49 @@
    ],
    "qa": "PASS: render.mjs qa 0.5 s -> 5 ranges, all checked by eye (focus_hidden = Mittens/chair partly in front of the hero, false alarms). qa.py: 38.2 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok after adding a faster orbit + push/pull, Earth turning and the chair tumbling (first two tries failed: 1.52 and 1.98 vs ~4.5). 3 sheets + ~45 stills viewed incl. 0.1 s (bright: you + chair + Mittens above a lit Earth, title) and ~5-6 s (hiccup 5 jolt, slice flying). Fixed before final: suburb street running under the garden, Mittens hiding your face, roof/church shots with you too small, hero cut at the edge in the end orbit, invisible ISS pass (now a slowed close pass at ~32.5 s), counter/narration mismatch at hiccup 27. Mix: voice-over-music 9.0 dB, voice-over-effects 17.3 dB; no-music copy made. 8 upgrades, first at line 3 (5.6 s). Absurd-but-real: the slice lands on Mittens' head and stays there; a passenger pulls the shade on you at 10 km; you rise in your garden chair. Comment moment: Mittens' tiny 'hic' + ~1.3 s silent stare + boom zoom (19.6 s). Known soft spots: ~21 s transition through the haze is pale for ~0.5 s; hero voice clips and Mittens cam circle not used (optional); trend nod only light (the filmer). Physics note: real hiccups only make you twitch; the jump is the what-if.",
    "version": 1
+  },
+  {
+   "slug": "lastperson",
+   "post_date": "2026-12-05",
+   "type": "timelapse",
+   "file": "videos/2026-12-05-lastperson.mp4",
+   "file_tiktok": "videos/2026-12-05-lastperson-nomusic.mp4",
+   "title": "WHAT IF you were the last person on Earth? 🌳",
+   "caption": "You wake up and everyone is gone. Free pizza, all the ice cream, wild boars on your street… and twenty years later you're still late for work. Send this to the friend who'd still go to work. What's the first thing you'd do? 👇",
+   "hashtags": "#whatif #lastpersononearth #funny #animation #shorts",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-05T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-05T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-06T06:35"
+   },
+   "style": "A_explainer",
+   "approval": "pending",
+   "duration_s": 38.6,
+   "opening": "★★ end state + REWIND: frame 0 = year 22, your street is a forest, you on the faded couch in the middle of the road with a beard to your belly, Mittens on the backrest, a deer beside you; title on screen + spoken from 0 s; 1.4 s hold, ◀◀ REWIND (sound + tag) back to the morning; you step out of your front door into the empty street ('HELLO?'), first reward (tower of free pizza, HOUR 1) at 5.3 s",
+   "place": "your own street: cobbled town street of warm European town houses, your blue front door next to PIZZERIA NINO, a teal couch dragged into the middle of the road; golden day, the dusk of day 2, then the same street overgrown (knee-high grass, saplings, ivy, a forest)",
+   "cast": [
+    "THE BOARS (new: a mother + two striped piglets, eat your pizza boxes: 'OINK.')",
+    "THE DEER (new, grazes next to your couch in year 20)"
+   ],
+   "upgrades": [
+    "hour 1: a tower of free pizza (LIVE · 0 VIEWERS)",
+    "day 2: no one runs the power plants, the lamps, signs and windows go dark",
+    "day 3: freezers stop, you eat all the ice cream (tubs everywhere, puddle)",
+    "day 5 twist: a phone rings -> SHOUT 'SOMEONE'S ALIVE!' + boom zoom -> it's your alarm for work + Mittens stare",
+    "month 2: grass up to your knees, Mittens hops to see over it",
+    "year 1: wild boars walk down your street and eat your pizza boxes",
+    "year 5: trees through the road, rusty cars with flat tyres, your beard",
+    "year 20: the street is a forest, ivy, broken windows, a deer; counter climbs to year 22 at the end"
+   ],
+   "qa": "PASS: render.mjs qa 0.5 s -> 1 range (6.5-7.0 hero off screen while walking with the pizza tower) fixed by a camera that follows him and a path around the couch; re-run clean by eye. qa.py: 38.6 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok. 3 sheets + ~45 stills viewed incl. 0.1 s (bright forest end state: you + beard + Mittens + deer + title) and ~5-6 s (pizza tower). Fixed before final: couch visible before you dragged it out, Mittens lit up by the lantern glow, day 2 not dark enough, boar seen from behind as a blob, end-shot captions over your face (camera re-aimed, 0-2.6 s and 31.4-38.6 s re-rendered). Mix: voice-over-music 9.0 dB, voice-over-effects 16.1 dB; no-music copy made. 8 upgrades, first at line 3 (5.3 s). Absurd-but-real: eating all the ice cream before it melts; your phone alarm for work still ringing; boars eating your pizza boxes. Comment moment: SHOUT 'SOMEONE'S ALIVE!' (18.0 s, boom zoom) + 1 s silent Mittens stare (20.95 s). Trend nod: going LIVE to 0 viewers. Known soft spots: your face is turned away for ~0.5 s while walking with the pizza (7 s); the deer is simple and thin; captions are the standard size.",
+   "version": 1
   }
  ],
  "premise_bank": [
@@ -2045,6 +2088,10 @@
   {
    "slug": "hiccups",
    "place": "back-garden pizza dinner behind your house (golden hour), then up through the town, clouds, cruising height and space"
+  },
+  {
+   "slug": "lastperson",
+   "place": "your own street: a couch in the middle of the cobbled road by your front door and PIZZERIA NINO, time-lapse from the morning everyone vanished to a forest 20 years later"
   }
  ],
  "cast_log": [
@@ -2190,6 +2237,13 @@
     "filmer (plane window, 'NOBODY WILL BELIEVE THIS')",
     "unbothered (plane window, pulls the shade down)"
    ]
+  },
+  {
+   "slug": "lastperson",
+   "cast": [
+    "the boars (new, mother + two piglets, eat your pizza boxes)",
+    "the deer (new, year 20)"
+   ]
   }
  ],
  "youtube_note": "Nov 25: NEVER post YouTube via Metricool - the ants Short posted that way (with the synthetic-content flag) got 17 views in 11 h vs a 1,000-2,700 floor for Zapier uploads. If Zapier fails: retry, then the 23:31 check asks the owner to upload by hand.",
@@ -2286,7 +2340,9 @@
    "premise": "What if you were the last person on Earth?",
    "notes": "TYPE TIME-LAPSE: one place, time jumps forward (1 min, 1 hour, 1 day, 1 year...), we watch it change; counter = time. Day 1 free pizza and empty streets; week 1 power plants stop; month 1 cities dark; year 1 plants take roads; 10 years buildings crack; Mittens always there. Twist: a ringing phone halfway (it's just a recording). Real facts on how long infrastructure lasts. Check every number before scripting. Length 30-40 s. Make steps absurd but real (★.10): at least 2 funny unexpected everyday consequences that really follow from the premise. ★★ BASICS: open on the ending + REWIND; big word-by-word captions; make it hit YOU personally.",
    "tiktok": true,
-   "no_narrator_test": false
+   "no_narrator_test": false,
+   "made": "2026-12-05",
+   "note_made": "slug lastperson; title 'WHAT IF you were the last person on Earth? 🌳'; time-lapse on your own street (a couch dragged into the middle of the road by the pizzeria), counter HOUR 1 -> DAY 2/3/5 -> MONTH 2 -> YEAR 1/5/20 (climbing to 22); twist = a phone rings: it's your alarm for work"
   },
   {
    "post_date": "2026-12-06",
