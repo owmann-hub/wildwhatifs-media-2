@@ -10,7 +10,7 @@
   "free_plan_posts_per_month": 20,
   "posts_used": {
    "2026-11": 20,
-   "2026-12": 1
+   "2026-12": 4
   }
  },
  "zapier_youtube_connection_id": "024e8223-8129-8378-ae74-36264dc05b99",
@@ -1030,9 +1030,8 @@
     "approval_at_post": "pending (no reply)"
    },
    "tiktok": {
-    "status": "handed_to_owner",
-    "due": "2026-12-02T23:05-03:00",
-    "handed_at": "2026-12-02"
+    "status": "skipped",
+    "note": "Dec 6: missed handoff; skipped (weakest video)"
    },
    "instagram": {
     "status": "posted",
@@ -1078,9 +1077,10 @@
     "approval_at_post": "pending (no reply)"
    },
    "tiktok": {
-    "status": "handed_to_owner",
-    "due": "2026-12-03T23:05-03:00",
-    "handed_on": "2026-12-03"
+    "status": "scheduled",
+    "metricool_id": 456806468,
+    "due": "2026-12-07T13:05-03:00",
+    "note": "catch-up Dec 6: handoff was a mistake, owner never asked for it"
    },
    "instagram": {
     "status": "posted",
@@ -1137,9 +1137,10 @@
     "approval_at_post": "pending"
    },
    "tiktok": {
-    "status": "handed_to_owner",
-    "due": "2026-12-04T23:05-03:00",
-    "handed_at": "2026-12-04"
+    "status": "scheduled",
+    "metricool_id": 456806375,
+    "due": "2026-12-06T18:00-03:00",
+    "note": "catch-up Dec 6: handoff was a mistake, owner never asked for it"
    },
    "instagram": {
     "status": "posted",
@@ -1195,9 +1196,10 @@
     "approval_at_post": "pending"
    },
    "tiktok": {
-    "status": "handed_to_owner",
-    "due": "2026-12-05T23:05-03:00",
-    "handed_at": "2026-12-05"
+    "status": "scheduled",
+    "metricool_id": 456806426,
+    "due": "2026-12-06T20:15-03:00",
+    "note": "catch-up Dec 6: handoff was a mistake, owner never asked for it"
    },
    "instagram": {
     "status": "posted",

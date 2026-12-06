@@ -25,6 +25,10 @@ Evidence: `what-if-channel/top-videos-analysis-dec2.md`. 9 of our 10 most-viewed
    - Each upgrade line = a number + what visibly happens to an everyday thing: "Sneeze three. Faster than sound. Every window on the street… gone." / "Two hundred thirty-three degrees. Your homework? Gone."
    - The number is on screen AND spoken; the consequence is on screen at the same moment.
    - Never invisible upgrades (tilt, tides, "time slows down"): if you can't see it, it doesn't count.
+10. **Each video has its OWN counter** (owner, Dec 6; model: hiccups "Hiccup 5… 8… 11…", sneeze "Sneeze three", gum "Breath 15"). Count the thing the premise is about — hiccups, breaths, haircuts, notifications, scoops, days without sleep — not a generic metre/minute timer. The count is spoken at the start of each upgrade line and shown big.
+11. **The big number is BIG** (owner, Dec 6): the counter + its value sit large at the top centre (like heat's "225 °C" or grow's "18,000 km"), readable on a phone at a glance. Never a small label in a corner.
+12. **Frame 0 must make sense instantly** (owner, Dec 6). Someone pausing on the first frame must understand what is crazy in one second: the thing the video is about must be clearly recognisable (hair must look like flowing hair strands, not brown blobs) and huge next to something everyday. Same for the final shot.
+13. **Every upgrade shows a recognisable consequence on screen** (owner, Dec 6), not just a bigger number or the same shot higher up: the pizza flipping, the church bell, a plane passenger's face at the window, the space station passing. If a frame from that upgrade could belong to any other step, redo it.
 
 ## ★ REWARDING, SIMPLE (owner, Nov 26: this comes first and overrides anything below that disagrees)
 
@@ -251,6 +255,7 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 - [ ] One comment moment: shout, whisper or awkward stare (★.11)
 - [ ] ★★ Frame 0 = the craziest end state + title spoken, then REWIND to the normal moment; first reward by ~5 s; length 30–40 s
 - [ ] ★★ At least 7 clear upgrades (number + visible consequence), first by line 2–3, one every ~4 s
+- [ ] ★★ Own counter for this video, big at the top centre; frame 0 readable in 1 s; every upgrade shows a recognisable consequence
 - [ ] ★★ Personal, physical topic (your body / pet / food / stuff / street)
 - [ ] ★★ Big word-by-word captions in the middle, key word in yellow; no small italic caption line
 - [ ] One trend/meme nod (not war, politics, disasters or tragedy)
