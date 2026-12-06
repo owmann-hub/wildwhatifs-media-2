@@ -1232,6 +1232,50 @@
    ],
    "qa": "PASS: render.mjs qa 0.5 s -> 1 range (6.5-7.0 hero off screen while walking with the pizza tower) fixed by a camera that follows him and a path around the couch; re-run clean by eye. qa.py: 38.6 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok. 3 sheets + ~45 stills viewed incl. 0.1 s (bright forest end state: you + beard + Mittens + deer + title) and ~5-6 s (pizza tower). Fixed before final: couch visible before you dragged it out, Mittens lit up by the lantern glow, day 2 not dark enough, boar seen from behind as a blob, end-shot captions over your face (camera re-aimed, 0-2.6 s and 31.4-38.6 s re-rendered). Mix: voice-over-music 9.0 dB, voice-over-effects 16.1 dB; no-music copy made. 8 upgrades, first at line 3 (5.3 s). Absurd-but-real: eating all the ice cream before it melts; your phone alarm for work still ringing; boars eating your pizza boxes. Comment moment: SHOUT 'SOMEONE'S ALIVE!' (18.0 s, boom zoom) + 1 s silent Mittens stare (20.95 s). Trend nod: going LIVE to 0 viewers. Known soft spots: your face is turned away for ~0.5 s while walking with the pizza (7 s); the deer is simple and thin; captions are the standard size.",
    "version": 1
+  },
+  {
+   "slug": "thoughts",
+   "post_date": "2026-12-06",
+   "type": "rule",
+   "file": "videos/2026-12-06-thoughts.mp4",
+   "file_tiktok": "videos/2026-12-06-thoughts-nomusic.mp4",
+   "title": "WHAT IF everyone could hear your thoughts for one day? 💭",
+   "caption": "For one day, every thought you have is out loud. The waiter hears what you think of his coffee, your boss hears what you think of the meeting… and Mittens? Mittens has been playing chess in his head all day. Send this to the friend whose thoughts are 90% food. What's the one thought you'd hide? 👇",
+   "hashtags": "#whatif #thoughts #funny #animation #shorts",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-06T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-06T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-07T06:35"
+   },
+   "style": "A_explainer",
+   "approval": "pending",
+   "duration_s": 36.4,
+   "opening": "★★ end state + REWIND: frame 0 = midnight on the square, everyone in tinfoil hats staring at Mittens on your café table, his giant thought 'CHECKMATE IN 3.', you shocked; title on screen + spoken from 0 s; 1.4 s hold, ◀◀ REWIND (sound + tag) to 8 AM; first reward 4.55 s (your first thought pops up 'MMM. COFFEE.' and the whole square turns to look)",
+   "place": "town square café terrace BAR LUNA (round table, a fountain, benches) from 8 AM golden morning to a lamp-lit midnight; Mittens on your table with a chessboard all day",
+   "cast": [
+    "THE WAITER (new: white shirt, black apron, moustache; hears 'TASTES LIKE SOCKS', glares 'SOCKS?!' in the whisper)",
+    "THE FIRST DATE (new couple at the next table: both think 'I HOPE THEY PAY')",
+    "THE UNBOTHERED PERSON (bench, keeps eating his sandwich: 'SANDWICH.')"
+   ],
+   "upgrades": [
+    "8 AM: your first thought pops up, the whole café turns",
+    "8 AM: the waiter hears 'TASTES LIKE SOCKS.' and takes your cup",
+    "10 AM: the song in your head - the whole square hums and bobs along (♪ LA LA ♪ over every head)",
+    "noon: the boss on your video call hears 'THIS COULD'VE BEEN AN EMAIL'",
+    "2 PM twist: now you hear everyone - a dozen bubbles at once, you cover your ears",
+    "4 PM: the first date, both think 'I HOPE THEY PAY'",
+    "6 PM: the whole town in tinfoil hats, the bubbles stay ('STILL LOUD.')",
+    "midnight: boom zoom on Mittens 'CHECKMATE IN 3.'; the square applauds ('GG', 'TEACH ME'), counter past 6,200 to the last frame"
+   ],
+   "qa": "PASS: render.mjs qa 0.5 s -> 1 range (22-25.5 s focus off screen = the date shot, focus set to the couple) -> re-run 0 ranges. qa.py first run failed 'ending too still' (0.84 vs 4.13) -> added a slow camera orbit + the crowd applauding Mittens in the last 7 s, re-rendered 0-2.6 s and 29.0-36.4 s; second run clean: 36.4 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok. 3 sheets + ~30 stills viewed incl. 0.1 s (bright end state: you + Mittens + tinfoil crowd + giant bubble + title) and 4.9 s (first thought, café turning). Captions moved lower (CAP_Y 1380) after the first sheet showed them over Mittens' face in the end shot. Mix: voice-over-music 9.0 dB, voice-over-effects 14.7 dB; no-music copy made. 8 upgrades, first at 4.55 s. Absurd-but-real: the whole square humming your earworm; both people on a first date thinking 'I hope they pay'; tinfoil hats that don't work. Comment moment: slow WHISPER '...the waiter... still... hates you...' (18.9 s) with a push-in on the glaring waiter 'SOCKS?!'; boom zoom on Mittens at midnight (29.25 s). Trend/meme nod: tinfoil hats + 'this could've been an email'. Known soft spots: the woman on the date is seen mostly from behind; the waiter's crossed arms look stiff; the midnight square reads as warm evening more than deep night; at 30-31 s you are at the left edge during the orbit.",
+   "version": 1
   }
  ],
  "premise_bank": [
@@ -2106,6 +2150,10 @@
   {
    "slug": "lastperson",
    "place": "your own street: a couch in the middle of the cobbled road by your front door and PIZZERIA NINO, time-lapse from the morning everyone vanished to a forest 20 years later"
+  },
+  {
+   "slug": "thoughts",
+   "place": "town square café terrace BAR LUNA (round table, a fountain, benches) from 8 AM golden morning to a lamp-lit midnight; Mittens on your table with a chessboard all day"
   }
  ],
  "cast_log": [
@@ -2258,6 +2306,14 @@
     "the boars (new, mother + two piglets, eat your pizza boxes)",
     "the deer (new, year 20)"
    ]
+  },
+  {
+   "slug": "thoughts",
+   "cast": [
+    "waiter (new)",
+    "first-date couple (new)",
+    "unbothered (bench, sandwich)"
+   ]
   }
  ],
  "youtube_note": "Nov 25: NEVER post YouTube via Metricool - the ants Short posted that way (with the synthetic-content flag) got 17 views in 11 h vs a 1,000-2,700 floor for Zapier uploads. If Zapier fails: retry, then the 23:31 check asks the owner to upload by hand.",
@@ -2365,7 +2421,9 @@
    "premise": "What if everyone could hear your thoughts for one day?",
    "notes": "TYPE RULE CHANGE: one rule of the world changes for a day; no doubling counter - the counter is the clock (8:00, 9:00...); funny everyday consequences growing through the day (home, street, school/office, city, world). Comedy rule-change: at breakfast, in the bus, at school/office, on a date; escalating awkwardness and honesty; the whole city goes quiet; ends with Mittens' thoughts (he thinks about chess). No science counter: clock counter. Check every number before scripting. Length 30-40 s. Make steps absurd but real (★.10): at least 2 funny unexpected everyday consequences that really follow from the premise. ★★ BASICS: open on the ending + REWIND; big word-by-word captions; make it hit YOU personally.",
    "tiktok": true,
-   "no_narrator_test": false
+   "no_narrator_test": false,
+   "made": "2026-12-06",
+   "note_made": "slug thoughts; title 'WHAT IF everyone could hear your thoughts for one day? 💭'; rule change on one café table on a town square (BAR LUNA), clock + THOUGHTS HEARD counter (6,200/day); twist at 2 PM = you hear everyone; ends with Mittens' thought 'CHECKMATE IN 3.' (meditation step cut to stay under 40 s)"
   },
   {
    "post_date": "2026-12-07",
