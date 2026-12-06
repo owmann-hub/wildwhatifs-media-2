@@ -2560,5 +2560,7 @@
    "vidiq_credits_left": 2
   }
  ],
- "approval_rule": "New items get approval 'pending'. Owner replies ok → 'approved'. Posting at 20:57 posts 'approved' or 'pending'; never 'changes_requested' or hold:true (see PIPELINE.md)."
+ "approval_rule": "New items get approval 'pending'. Owner replies ok → 'approved'. Posting at 20:57 posts 'approved' or 'pending'; never 'changes_requested' or hold:true (see PIPELINE.md).",
+ "music_library": [],
+ "music_rule": "Owner Dec 6: use a real track from music_library (engine/music) for every video, matched to the mood (funny/bouncy, epic build, tense, chill). Never the same track two videos in a row; prefer the least-used one that fits. Start the song where it has energy (offset), never a slow intro. If the library is empty, fall back to the procedural `song` event. Record the date in the track's used_on."
 }

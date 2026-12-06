@@ -256,6 +256,7 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 - [ ] ★★ Frame 0 = the craziest end state + title spoken, then REWIND to the normal moment; first reward by ~5 s; length 30–40 s
 - [ ] ★★ At least 7 clear upgrades (number + visible consequence), first by line 2–3, one every ~4 s
 - [ ] ★★ Own counter for this video, big at the top centre; frame 0 readable in 1 s; every upgrade shows a recognisable consequence
+- [ ] Music: a real track from `music_library` (engine/music) matched to the mood, not the same as yesterday's; starts on an energetic part (state.json `music_rule`)
 - [ ] ★★ Personal, physical topic (your body / pet / food / stuff / street)
 - [ ] ★★ Big word-by-word captions in the middle, key word in yellow; no small italic caption line
 - [ ] One trend/meme nod (not war, politics, disasters or tragedy)

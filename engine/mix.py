@@ -127,6 +127,19 @@ for ev in cue["events"]:
         place(vo, x, t, g)
     elif k == "music": place(mus, music(ev["start"], ev["end"], ev.get("key", 45), ev["ints"], ev.get("bpm", 100)), ev["start"], g)
     elif k == "song": place(mus, music2.song(ev["start"], ev["end"], ev.get("key", 57), ev.get("bpm", 112), ev["ints"]), ev["start"], g)
+    elif k == "track":  # real music file from engine/music (owner, Dec 6). Loops if short, fades in/out.
+        import subprocess, os
+        tmp = "/tmp/_track_%d.wav" % abs(hash(ev["file"]))
+        if not os.path.exists(tmp):
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", ev["file"], "-ac", "2", "-ar", str(SR), tmp], check=True)
+        x, sr = sf.read(tmp)
+        if x.ndim == 1: x = np.stack([x, x], 1)
+        x = x[int(ev.get("offset", 0) * SR):]
+        n = int((ev["end"] - ev["start"]) * SR)
+        while len(x) < n: x = np.concatenate([x, x])
+        x = x[:n] / (np.abs(x[:n]).max() + 1e-9)
+        x *= env(n, ev.get("fade_in", 0.3), ev.get("fade_out", 1.5))[:, None]
+        place(mus, x, ev["start"], g)
     elif k == "amb":
         x = music2.amb(ev["kind"], ev["end"] - ev["start"]); f = int(min(1.0, (ev["end"] - ev["start"]) / 3) * SR)
         x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); place(sfx, x, ev["start"], g)
