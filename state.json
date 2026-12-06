@@ -1200,8 +1200,16 @@
     "handed_at": "2026-12-05"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-06T06:35"
+    "status": "posted",
+    "due": "2026-12-06T06:35",
+    "media_id": "18113548274204734",
+    "container_id": "18043974710691705",
+    "shortcode": "Dgmi__Chfg3",
+    "permalink": "https://www.instagram.com/reel/Dgmi__Chfg3/",
+    "url": "https://www.instagram.com/reel/Dgmi__Chfg3/",
+    "posted_at": "2026-12-06T06:40-03:00",
+    "via": "vidiq",
+    "ai_label": true
    },
    "style": "A_explainer",
    "approval": "pending",
