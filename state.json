@@ -2422,7 +2422,11 @@
       "why": "owner reference Nov 15 (humans disappeared time-lapse)"
     }
   ],
-  "watchlist_last": null,
+  "watchlist_last": {
+    "date": "2026-12-07",
+    "platform": "tiktok",
+    "handle": "man_ia_c"
+  },
   "plan_december": [
     {
       "post_date": "2026-11-30",
@@ -2637,6 +2641,125 @@
         "vidIQ: monthly 150 credits ran out before this report and reset Dec 7 19:10 UTC. Move the weekly report to Tuesday, or skip the 5-credit IG call on other days, so YouTube retention and the trend scan can run."
       ],
       "vidiq_credits_left": 2
+    },
+    {
+      "date": "2026-12-07",
+      "week": "posts of 2026-11-30..2026-12-06 (moongone, nointernet, lionduel, hairgrow, hiccups, lastperson, thoughts)",
+      "instagram": {
+        "source": "vidIQ instagram_my_post_analytics (5 credits)",
+        "total_views": 11489,
+        "prev_week_views": 8910,
+        "per_reel": {
+          "moongone": [
+            135,
+            "49s",
+            23.8
+          ],
+          "nointernet": [
+            1529,
+            "38s",
+            53.4
+          ],
+          "lionduel": [
+            1910,
+            "34s",
+            59.7
+          ],
+          "hairgrow": [
+            2647,
+            "37s",
+            54.8
+          ],
+          "hiccups": [
+            1767,
+            "38s",
+            44.2
+          ],
+          "lastperson": [
+            1742,
+            "38s",
+            49.1
+          ],
+          "thoughts": [
+            1759,
+            "36s",
+            63.8
+          ]
+        },
+        "per_reel_format": "[views, length, avg watched %]",
+        "best": "hairgrow 2,647 (37 s, 54.8%)",
+        "worst": "moongone 135 (49 s, 23.8% watched, 46.5% skip)",
+        "note": "thoughts 1,759 in <12 h with 63.8% watched = best retention yet; every 34-38 s Reel after Dec 1 landed 1.5-2.6K; shares/saves still ~0"
+      },
+      "tiktok": {
+        "source": "vidIQ tiktok_profile_videos (Metricool missed 4 posts)",
+        "total_views": 1459,
+        "avg_per_post": 243,
+        "prev_week_avg_per_post": 160,
+        "per_post": {
+          "moongone": 166,
+          "nointernet": 155,
+          "lionduel": "skipped",
+          "hairgrow": "112 (posted Dec 7, hours old)",
+          "hiccups": 203,
+          "lastperson": 425,
+          "thoughts": 398
+        },
+        "best": "lastperson 425 (5 comments)",
+        "worst": "nointernet 155",
+        "note": "0 shares on every post"
+      },
+      "youtube": {
+        "source": "vidIQ channel_analytics + get_videos_by_ids (10 credits)",
+        "total_views": 6270,
+        "subscribers": "24 (Nov 27) -> 28 (Dec 6)",
+        "per_video": {
+          "moongone": [
+            158,
+            "47.6%"
+          ],
+          "nointernet": [
+            3,
+            "n/a"
+          ],
+          "lionduel": [
+            31,
+            "74%"
+          ],
+          "hairgrow": [
+            1500,
+            "81.3%"
+          ],
+          "hiccups": [
+            1215,
+            "55.0%",
+            "+5 subs"
+          ],
+          "lastperson": [
+            2371,
+            "75.4%"
+          ],
+          "thoughts": [
+            992,
+            "<1 day"
+          ]
+        },
+        "per_video_format": "[views, avg view %]",
+        "best": "lastperson 2,371 (75% viewed, outlier 2.4x)",
+        "worst": "nointernet 3 views / lionduel 31 views: both public but got no Shorts-feed push",
+        "note": "nointernet was the Zapier 503 retry upload; check Studio for a duplicate/limited flag"
+      },
+      "other_channels": {
+        "trending_scan": "what-if Shorts, 7 days by VPH: mostly fandom (Marvel, Fortnite, football). Useful: 'What If English Lost the Letter E?' (64 s, 120-sub channel) 63K views and 1,249 comments - asks viewers to do something in the comments; 'What if your car never stopped accelerating?' 242K - runaway format still works; 'What If You Fell Into Jupiter?' 41 s, 16K in a day.",
+        "watchlist": "tiktok man_ia_c: one recurring named character (pop star Yolelo) in runaway premises, 65-119 s, 270K-2.9M views, 18K shares/31K saves on the best; concrete counts in the caption ('pass Everest at person 6,321'); a series teaser ('EP. 1 coming soon')."
+      },
+      "suggestions": [
+        "YouTube: nointernet (3 views) and lionduel (31) got zero Shorts distribution although public. Owner: open both in Studio and check for a duplicate upload (nointernet came from the 503 retry), 'limited' or copyright flags. If nointernet is a duplicate, delete the extra copy.",
+        "Topics: the everyday-life ones won on all three platforms (last person, hair, thoughts); the space one (Moon) died everywhere and was 49 s. Dec 11 'sky never got dark' is far-away: make it hit YOU from second 0 (your bedtime, your alarm) or swap it.",
+        "Comments are ~0 everywhere. Copy the mechanic, not the content, of the 'letter E' video: end with a task viewers DO in the comments (e.g. 'describe your morning in 5 words without your phone') instead of only a question.",
+        "Mittens as the named star of a mini-series (man_ia_c's Yolelo pattern): 1 video a week where Mittens is the hero, same title start, so people follow the character."
+      ],
+      "vidiq_credits_left": 125
     }
   ],
   "approval_rule": "New items get approval 'pending'. Owner replies ok → 'approved'. Posting at 20:57 posts 'approved' or 'pending'; never 'changes_requested' or hold:true (see PIPELINE.md).",
