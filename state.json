@@ -1267,8 +1267,14 @@
         "posted_at": "2026-12-06T23:05-03:00"
       },
       "instagram": {
-        "status": "pending",
-        "due": "2026-12-07T06:35"
+        "status": "posted",
+        "due": "2026-12-07T06:35",
+        "media_id": "18075444230608781",
+        "container_id": "18044159378691705",
+        "shortcode": "DgpHzgNhUjO",
+        "permalink": "https://www.instagram.com/reel/DgpHzgNhUjO/",
+        "posted_at": "2026-12-07T06:38-03:00",
+        "ai_label": true
       },
       "style": "A_explainer",
       "approval": "pending",
