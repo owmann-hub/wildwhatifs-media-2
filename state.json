@@ -1137,10 +1137,13 @@
         "approval_at_post": "pending"
       },
       "tiktok": {
-        "status": "scheduled",
+        "status": "posted",
         "metricool_id": 456806375,
         "due": "2026-12-06T18:00-03:00",
-        "note": "catch-up Dec 6: handoff was a mistake, owner never asked for it"
+        "note": "catch-up Dec 6: handoff was a mistake, owner never asked for it",
+        "id": "7716300098082295047",
+        "url": "https://www.tiktok.com/@wild.what.if/video/7716300098082295047",
+        "posted_at": "2026-12-06T18:00-03:00"
       },
       "instagram": {
         "status": "posted",
@@ -1196,10 +1199,13 @@
         "approval_at_post": "pending"
       },
       "tiktok": {
-        "status": "scheduled",
+        "status": "posted",
         "metricool_id": 456806426,
         "due": "2026-12-06T20:15-03:00",
-        "note": "catch-up Dec 6: handoff was a mistake, owner never asked for it"
+        "note": "catch-up Dec 6: handoff was a mistake, owner never asked for it",
+        "id": "7716333655186083078",
+        "url": "https://www.tiktok.com/@wild.what.if/video/7716333655186083078",
+        "posted_at": "2026-12-06T20:15-03:00"
       },
       "instagram": {
         "status": "posted",
@@ -1253,9 +1259,12 @@
         "via": "zapier"
       },
       "tiktok": {
-        "status": "scheduled",
+        "status": "posted",
         "due": "2026-12-06T23:05-03:00",
-        "metricool_id": 457000813
+        "metricool_id": 457000813,
+        "id": "7716377428477693185",
+        "url": "https://www.tiktok.com/@wild.what.if/video/7716377428477693185",
+        "posted_at": "2026-12-06T23:05-03:00"
       },
       "instagram": {
         "status": "pending",
