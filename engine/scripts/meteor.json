@@ -1,0 +1,89 @@
+[
+ {
+  "id": "w0",
+  "text": "What if a meteorite hit your street each hour, twice as big?",
+  "key": "twice",
+  "nocap": true,
+  "formula": "Title question word for word (STANDARD 1.3), spoken from 0 s over the END STATE (meteorite 21, 10.5 km wide, filling the sky over your town; you on your driveway still holding the sponge next to your car with a hole in the roof; Mittens on the car; planes swerving around the rock), then REWIND (★★.1). TYPE RACE (plan_december 'meteor-street', Dec 7). Rule: diameter doubles each hour: d(n) = 1 cm x 2^(n-1). Fictional; nobody is hurt on screen."
+ },
+ {
+  "id": "w1",
+  "text": "You just washed your car.",
+  "key": "washed",
+  "formula": "The ONE setup line + stake (STANDARD 0.14), paid off in w11."
+ },
+ {
+  "id": "w2",
+  "text": "Meteorite one. A pebble. Dents your hood.",
+  "key": "pebble",
+  "formula": "UPGRADE 1. d(1) = 1 cm. Small meteorites slow to terminal velocity in the air (a few hundred km/h) and land cool enough to touch (NASA/AMS meteorite FAQ), so a pebble just dents the hood. ABSURD-BUT-REAL #1: Mittens bats the space rock around the hood like a toy."
+ },
+ {
+  "id": "w3",
+  "text": "Meteorite four. Orange-sized. Right into your bucket.",
+  "key": "bucket",
+  "formula": "UPGRADE 2. d(4) = 1 cm x 2^3 = 8 cm; a typical orange is ~7-8 cm across. Splash: the soapy water hits you."
+ },
+ {
+  "id": "w4",
+  "text": "Meteorite seven. Sixty centimetres. Straight through...",
+  "key": "sixty",
+  "formula": "UPGRADE 3. d(7) = 1 cm x 2^6 = 64 cm ('sixty' rounds down). Real precedent: the 12.4 kg Peekskill meteorite went through the trunk of a parked car in New York in 1992 (Meteoritical Bulletin; no one hurt)."
+ },
+ {
+  "id": "w4s",
+  "text": "THE CAR!",
+  "say": "THE CAR!",
+  "key": "car",
+  "shout": true,
+  "formula": "COMMENT MOMENT (★.11): SHOUT, Kokoro speed 1.15, +6 dB, light saturation, with a snap zoom on your face."
+ },
+ {
+  "id": "w5",
+  "text": "Meteorite nine. Two and a half metres. A hole in the road.",
+  "key": "hole",
+  "formula": "UPGRADE 4. d(9) = 1 cm x 2^8 = 256 cm = 2.56 m. Lands down the street: cobbles and a manhole cover fly, a crater in the road."
+ },
+ {
+  "id": "w6",
+  "text": "Your neighbour starts selling the pieces.",
+  "key": "selling",
+  "formula": "HALFWAY TWIST (★.4) + ABSURD-BUT-REAL #2: meteorites really are sold to collectors, common stony ones for roughly $0.5-5 per gram, rare ones for more than gold (e.g. meteorite dealers, Christie's/Heritage meteorite sales). THE SALESMAN: 'SPACE ROCKS €5' table, a queue forms. Pays off in w9."
+ },
+ {
+  "id": "w7",
+  "text": "Meteorite twelve. Twenty metres. Every window... gone.",
+  "key": "gone",
+  "formula": "UPGRADE 5. d(12) = 1 cm x 2^11 = 2,048 cm = 20.5 m. Real: the ~18-20 m Chelyabinsk meteor (2013) shock wave broke windows in about 7,200 buildings (NASA/JPL; Popova et al. 2013, Science)."
+ },
+ {
+  "id": "w8",
+  "text": "Meteorite fourteen. Eighty metres. Downtown? Crater.",
+  "key": "crater",
+  "formula": "UPGRADE 6. d(14) = 1 cm x 2^13 = 8,192 cm = 81.9 m ('eighty' rounds down). Real comparison: a ~50 m iron rock made Arizona's 1.2 km Barringer (Meteor) Crater (crater ~20-25x the impactor), so an 80 m rock makes a crater well over a kilometre: the town centre below your street."
+ },
+ {
+  "id": "w9",
+  "text": "Meteorite seventeen. Six hundred metres. His prices go up.",
+  "key": "prices",
+  "formula": "UPGRADE 7. d(17) = 1 cm x 2^16 = 65,536 cm = 655 m ('six hundred' rounds down). Crater (x~20) ~13 km: the whole valley; the rim reaches the bottom of your street. The Salesman's sign flips €5 -> €500 (callback to w6). Boom zoom on Mittens (deadpan)."
+ },
+ {
+  "id": "w10",
+  "text": "Meteorite twenty-one. Ten kilometres. Planes go around it.",
+  "key": "planes",
+  "formula": "UPGRADE 8 (biggest). d(21) = 1 cm x 2^20 = 1,048,576 cm = 10.5 km: about the size of the Chicxulub impactor that ended the dinosaurs (~10 km, Schulte et al. 2010, Science) and as tall as airliners cruise (~10-12 km), so planes on screen swerve around it. Counter keeps climbing to the last frame (meteorite 22 = 21 km rolls in at the end)."
+ },
+ {
+  "id": "w11",
+  "text": "Well. At least your car is clean.",
+  "key": "clean",
+  "formula": "Pays off the stake (w1: you just washed your car)."
+ },
+ {
+  "id": "w12",
+  "text": "Where would you park?",
+  "key": "park",
+  "formula": "Closing question viewers answer with their own idea (STANDARD 1.9). Send-to-a-friend angle (★★.8) in the caption: 'Send this to the friend who loves his car more than you'."
+ }
+]
