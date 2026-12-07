@@ -10,7 +10,7 @@
     "free_plan_posts_per_month": 20,
     "posts_used": {
       "2026-11": 20,
-      "2026-12": 5
+      "2026-12": 6
     }
   },
   "zapier_youtube_connection_id": "024e8223-8129-8378-ae74-36264dc05b99",
@@ -1309,12 +1309,16 @@
       "caption": "You just washed your car. Then a meteorite lands on your street every hour, each one twice as big: a pebble dents the hood, one lands in your bucket, one goes straight through the roof… and your neighbour starts selling the pieces. Send this to the friend who loves his car more than you. Where would you park? 👇",
       "hashtags": "#whatif #meteorite #funny #animation #shorts",
       "youtube": {
-        "status": "pending",
-        "due": "2026-12-07T20:57-03:00"
+        "status": "posted",
+        "due": "2026-12-07T20:57-03:00",
+        "id": "JIQBCl5MMsU",
+        "url": "https://www.youtube.com/shorts/JIQBCl5MMsU",
+        "posted_at": "2026-12-07T20:57-03:00"
       },
       "tiktok": {
-        "status": "pending",
-        "due": "2026-12-07T23:05-03:00"
+        "status": "scheduled",
+        "due": "2026-12-07T23:05-03:00",
+        "metricool_id": 458627149
       },
       "instagram": {
         "status": "pending",
