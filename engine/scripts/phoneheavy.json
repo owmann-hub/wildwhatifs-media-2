@@ -1,0 +1,85 @@
+[
+ {
+  "id": "w0",
+  "text": "What if your phone got 10% heavier with every notification?",
+  "key": "heavier",
+  "nocap": true,
+  "formula": "Title question word for word (STANDARD 1.3), spoken from 0 s over the END STATE (notification 130, 48 tonnes: your phone sunk into a cracked crater in the road at the bus stop, the bus stopped behind it, the car with a crushed bumper, you kneeling at the kerb, Mittens sitting on the edge of the hole), then REWIND (★★.1). Rule: m(n) = 200 g x 1.1^n. Plan entry plan_december 'phone-heavy' (Dec 8).",
+  "say": "What if your phone got ten percent heavier with every notification?"
+ },
+ {
+  "id": "w1",
+  "text": "Two hundred grams. You're waiting for one text.",
+  "key": "text",
+  "formula": "The ONE setup/reality line + stake (STANDARD 0.14), paid off by w9/w9w. A modern phone weighs ~170-230 g (e.g. iPhone 16 170 g, Galaxy S24 Ultra 232 g) -> 'two hundred grams'. Real context for the caption: the average US smartphone user gets ~46 app push notifications a day (CleverTap via Business of Apps; OneSignal)."
+ },
+ {
+  "id": "w2",
+  "text": "Notification ten. Half a kilo. Your thumb shakes.",
+  "key": "shakes",
+  "formula": "UPGRADE 1. m(10) = 0.2 x 1.1^10 = 0.519 kg ~ half a kilo."
+ },
+ {
+  "id": "w3",
+  "text": "Thirty. Three and a half kilos. Like holding a baby.",
+  "key": "baby",
+  "formula": "UPGRADE 2. m(30) = 0.2 x 1.1^30 = 3.49 kg; an average newborn weighs about 3.3-3.5 kg (WHO growth standards median ~3.3 kg). ABSURD-BUT-REAL #1: you cradle your phone in both arms like a newborn."
+ },
+ {
+  "id": "w4",
+  "text": "Fifty. Twenty-three kilos. Over the airline limit.",
+  "key": "airline",
+  "formula": "UPGRADE 3. m(50) = 0.2 x 1.1^50 = 23.48 kg; the standard economy checked-bag limit on most airlines is 23 kg (50 lb). It drops onto the bench: THUD, the bench sags."
+ },
+ {
+  "id": "w5",
+  "text": "Then the group chat wakes up.",
+  "key": "group",
+  "formula": "HALFWAY TWIST (★.4) + ABSURD-BUT-REAL #2: an active group chat can send dozens of messages a minute, so the counter spins from 50 to 80 in seconds (send-to-a-friend angle: 'the friend who never mutes the group chat')."
+ },
+ {
+  "id": "w6",
+  "text": "Eighty. Four hundred kilos. The bench gives up.",
+  "key": "bench",
+  "formula": "UPGRADE 4. m(80) = 0.2 x 1.1^80 = 409.7 kg; for scale a Steinway Model D concert grand weighs 480 kg (Steinway UK) -> label 'A GRAND PIANO'. A slatted street bench snaps in the middle; the phone drops to the ground and tumbles off the kerb."
+ },
+ {
+  "id": "w7",
+  "text": "Ninety. One tonne. A car bumps it. The car loses.",
+  "key": "loses",
+  "formula": "UPGRADE 5. m(90) = 0.2 x 1.1^90 = 1,063 kg = 1.06 t, about the weight of a small car (~1 t), but packed into a phone: a car rolling slowly into it stops dead and crumples its bumper. ABSURD-BUT-REAL #3."
+ },
+ {
+  "id": "w8",
+  "text": "One hundred sixteen. Twelve tonnes. Same as the bus.",
+  "key": "bus",
+  "formula": "UPGRADE 6. m(116) = 0.2 x 1.1^116 = 12,664 kg = 12.7 t; an empty 12 m city bus weighs about 11-15 t (Engineer Fix: 25,000-33,000 lb). The bus pulls in and stops behind it; the asphalt cracks under the phone."
+ },
+ {
+  "id": "w9",
+  "text": "Then your text arrives.",
+  "key": "arrives",
+  "formula": "Pays off the stake from w1 (the one text you were waiting for)."
+ },
+ {
+  "id": "w9w",
+  "text": "you... up?",
+  "say": "you... up?",
+  "key": "up",
+  "whisper": true,
+  "speed": 0.7,
+  "formula": "COMMENT MOMENT (★.11): the text read as a slow weird WHISPER (Kokoro speed 0.7, -8 dB, high-pass 300 Hz, breath noise) + boom zoom on Mittens' awkward stare. Trend nod: the 'u up?' internet joke."
+ },
+ {
+  "id": "w10",
+  "text": "One hundred twenty-six. Thirty-three tonnes. It sinks.",
+  "key": "sinks",
+  "formula": "UPGRADE 7 (biggest). m(126) = 0.2 x 1.1^126 = 32,848 kg = 32.8 t. Weight on the phone's footprint (7 x 15 cm = 0.0105 m2): 32,848 x 9.81 / 0.0105 = 30.7 MPa, about the crushing strength of ordinary concrete (~25-40 MPa) and far above asphalt, so the road gives way and it sinks. Counter keeps climbing to #130 (48 t) in the last frame."
+ },
+ {
+  "id": "w11",
+  "text": "Who in your group chat would sink your phone first?",
+  "key": "first",
+  "formula": "Closing question viewers answer with a name (STANDARD 1.9) + send-to-a-friend angle (★★.8)."
+ }
+]
