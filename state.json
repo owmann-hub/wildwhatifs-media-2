@@ -1077,10 +1077,13 @@
         "approval_at_post": "pending (no reply)"
       },
       "tiktok": {
-        "status": "scheduled",
+        "status": "posted",
         "metricool_id": 456806468,
         "due": "2026-12-07T13:05-03:00",
-        "note": "catch-up Dec 6: handoff was a mistake, owner never asked for it"
+        "note": "catch-up Dec 6: handoff was a mistake, owner never asked for it",
+        "id": "7716596057454447890",
+        "url": "https://www.tiktok.com/@wild.what.if/video/7716596057454447890",
+        "posted_at": "2026-12-07T13:05-03:00"
       },
       "instagram": {
         "status": "posted",
@@ -1316,9 +1319,12 @@
         "posted_at": "2026-12-07T20:57-03:00"
       },
       "tiktok": {
-        "status": "scheduled",
+        "status": "posted",
         "due": "2026-12-07T23:05-03:00",
-        "metricool_id": 458627149
+        "metricool_id": 458627149,
+        "id": "7716748550826216725",
+        "url": "https://www.tiktok.com/@wild.what.if/video/7716748550826216725",
+        "posted_at": "2026-12-07T23:05-03:00"
       },
       "instagram": {
         "status": "pending",
