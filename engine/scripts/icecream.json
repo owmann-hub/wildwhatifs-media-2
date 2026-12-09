@@ -1,0 +1,84 @@
+[
+ {
+  "id": "w0",
+  "text": "What if your ice cream and the polar ice melted at the same speed?",
+  "key": "melted",
+  "nocap": true,
+  "formula": "Title question word for word (STANDARD 1.3), spoken from 0 s over the END STATE (100% melted, sea +70 m: you on a pink inflatable flamingo holding an empty cone, Mittens on the flamingo's head, only the tip of the hilltop lighthouse above the sea, the floating gelato kiosk and a car around you), then REWIND. Plan entry plan_december 'ice-cream-melt' (Dec 9), type DUEL: YOUR CONE vs THE POLES, tied by the rule. Rule: sea rise S(p) = 70 m x p, p = fraction melted (same for both)."
+ },
+ {
+  "id": "w1",
+  "text": "Thirty degrees. Your cone melts fast. The poles take thousands of years.",
+  "key": "thousands",
+  "formula": "Reality first (STANDARD 2.11) + the wish (it's hot, paid off by w10). An ice cream cone in summer sun drips within minutes (Science Friday 'Total Meltdown: The Rate of Ice Cream Collapse'; Indiana Public Media 'A Moment of Science'). Melting the Greenland and Antarctic ice sheets completely would take millennia even with sustained warming (IPCC AR6 WG1 ch.9; NASA sealevel.nasa.gov 'Ice sheets')."
+ },
+ {
+  "id": "w2",
+  "text": "Now they're tied. One percent. Beach gone.",
+  "key": "beach",
+  "formula": "UPGRADE 1. If ALL glaciers and ice sheets melted, sea level would rise ~70 m (USGS FAQ 'How would sea level change if all glaciers melted?': ~70 m / 230 ft; Antarctica ~58 m, Greenland ~7.4 m, NASA/NSIDC). S(0.01) = 0.7 m: the dry beach (0.2-0.7 m above the waterline) goes under; ABSURD-BUT-REAL: a beach umbrella floats away with its sunbather still holding on (STANDARD ★.10 example)."
+ },
+ {
+  "id": "w3",
+  "text": "Three percent. Two metres. You're afloat.",
+  "key": "afloat",
+  "formula": "UPGRADE 2. S(0.03) = 2.1 m: over the 2 m sea wall, waves on the promenade; your inflatable flamingo (you were sitting on it on the sand) lifts off and floats."
+ },
+ {
+  "id": "w4",
+  "text": "Five percent. Cars float away.",
+  "key": "cars",
+  "formula": "UPGRADE 3. S(0.05) = 3.5 m, i.e. 1.5 m of water on the promenade road (2.0 m). The US National Weather Service: 12 inches (30 cm) of moving water can carry away most cars, 2 ft (60 cm) SUVs and trucks (weather.gov/safety/flood-during). Parked cars lift off and drift."
+ },
+ {
+  "id": "w5",
+  "text": "Ten percent. Seven metres. The gelato shop floats off. Still open.",
+  "key": "open",
+  "formula": "UPGRADE 4. S(0.10) = 7.0 m: the gelato kiosk on the upper street (5.0 m) is under 2 m of water and floats away; ABSURD-BUT-REAL #1: the gelato seller keeps serving from it (OPEN sign)."
+ },
+ {
+  "id": "w6",
+  "text": "You eat faster. Bad idea. It melts in your mouth too.",
+  "key": "mouth",
+  "formula": "HALFWAY TWIST (STANDARD ★.4) + narrator against the hero (2.6): ice cream melts in your mouth (37 C), so eating counts as melting under the rule; the counter spins 10% -> 40% (S 7 m -> 28 m) as you gobble it."
+ },
+ {
+  "id": "w6s",
+  "text": "BRAIN FREEZE!",
+  "say": "Brain freeze!",
+  "key": "freeze",
+  "shout": true,
+  "speed": 1.15,
+  "formula": "COMMENT MOMENT (★.11): SHOUT (Kokoro speed 1.15, +6 dB, saturation) + boom zoom on Mittens' awkward stare at you. Real: 'brain freeze' (sphenopalatine ganglioneuralgia) is the headache from eating something cold fast."
+ },
+ {
+  "id": "w7",
+  "text": "Forty percent. Twenty-eight metres. Hi, church clock.",
+  "key": "clock",
+  "formula": "UPGRADE 5. S(0.40) = 28 m: you float up beside the clock face of the church on the hill (our town: tower base ~16 m, clock centre ~30.6 m, reached as the counter passes 40-44 %). The bell rings underwater: BLONG (bubbles)."
+ },
+ {
+  "id": "w8",
+  "text": "Seventy percent. The hilltop café is beachfront now.",
+  "key": "beachfront",
+  "formula": "UPGRADE 6. S(0.70) = 49 m: the café terrace on the hilltop (48.5 m) is at the waterline; ABSURD-BUT-REAL #2: the customers keep their coffee and dip their feet in."
+ },
+ {
+  "id": "w9",
+  "text": "Ninety. Only the lighthouse is left.",
+  "key": "lighthouse",
+  "formula": "UPGRADE 7. S(0.90) = 63 m: the lighthouse on the hilltop (base 50 m, top 74 m) is the last thing above the sea. Trend nod: Mittens' bubble 'this is fine.' (the evergreen 'this is fine' meme, idea only, no dog, no original art)."
+ },
+ {
+  "id": "w10",
+  "text": "Well. You're not hot anymore.",
+  "key": "hot",
+  "formula": "Pays off the wish from w1 (thirty degrees)."
+ },
+ {
+  "id": "w11",
+  "text": "Which friend would still finish the cone?",
+  "key": "friend",
+  "formula": "Closing question viewers answer with a name (STANDARD 1.9) + send-to-a-friend angle (★★.8). The counter keeps climbing to 100% / +70 m on the last frame = frame 0 (loop)."
+ }
+]
