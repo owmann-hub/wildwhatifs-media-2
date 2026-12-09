@@ -10,7 +10,7 @@
   "free_plan_posts_per_month": 20,
   "posts_used": {
    "2026-11": 20,
-   "2026-12": 7
+   "2026-12": 8
   }
  },
  "zapier_youtube_connection_id": "024e8223-8129-8378-ae74-36264dc05b99",
@@ -1432,12 +1432,17 @@
    "caption": "Your cone and the polar ice melt at the same speed. 1% and the beach is gone, 5% and the cars float away, the gelato shop drifts off still open… then you eat faster. Bad idea. If all the ice melted, the sea would rise about 70 m. Send this to the friend who'd still finish the cone. Which friend would still finish the cone? 👇",
    "hashtags": "#whatif #icecream #sealevel #animation #shorts",
    "youtube": {
-    "status": "pending",
-    "due": "2026-12-09T20:57-03:00"
+    "status": "posted",
+    "due": "2026-12-09T20:57-03:00",
+    "id": "AiXwzODb0Bk",
+    "url": "https://www.youtube.com/shorts/AiXwzODb0Bk",
+    "posted_at": "2026-12-09T20:59-03:00",
+    "via": "zapier"
    },
    "tiktok": {
-    "status": "pending",
-    "due": "2026-12-09T23:05-03:00"
+    "status": "scheduled",
+    "due": "2026-12-09T23:05-03:00",
+    "metricool_id": 461674927
    },
    "instagram": {
     "status": "pending",
