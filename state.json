@@ -1484,6 +1484,50 @@
    ],
    "qa": "PASS: render.mjs qa 0.5 s -> 0 problem ranges. qa.py clean: 37.4 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok (after adding a slow camera orbit + bob, a rocking float and you waving in the last 5 s; 0-2.6 s and 30.4-37.4 s re-rendered). 3 sheets + ~45 stills viewed incl. 0.1 s (bright end state: flamingo on the open sea, lighthouse tip, floating car + kiosk, 100% / +70 m, title) and ~5 s (first drip + sea creeping; first numbered upgrade 8.5 s). Fixed before final: camera too close (no context, beach invisible), 99% on frame 0, church clock out of frame, kiosk blocking the view, captions over your face (moved up to y 880), file >40 MB (crf 22). Mix: voice-over-music 9.0 dB, voice-over-effects 20.3 dB; no-music copy made. 7 upgrades + twist, first numbered at line 3 (8.5 s; the sea starts rising at 5.0 s). Absurd-but-real: umbrella floats off with its sunbather; gelato shop still open while floating; the hilltop café becomes beachfront and they keep their coffee; eating counts as melting. Comment moment: SHOUT 'BRAIN FREEZE!' + boom zoom on Mittens' awkward stare (22.3 s, music cut). Trend nod: 'this is fine.' (idea only). Music: procedural song key 50 / 124 bpm (music_library is empty). Known soft spots: from the front you sometimes read as standing in the ring rather than sitting; the 'NOM NOM' bubble touches the caption at ~21 s; the clock is at the left edge; ambience is the city bed (no sea-specific bed in music2).",
    "version": 1
+  },
+  {
+   "slug": "gravityflip",
+   "post_date": "2026-12-10",
+   "type": "rule",
+   "file": "videos/2026-12-10-gravityflip.mp4",
+   "file_tiktok": "videos/2026-12-10-gravityflip-nomusic.mp4",
+   "title": "WHAT IF gravity flipped every hour at school? 🙃",
+   "caption": "Every hour, gravity flips at school. Flip one: the whole class falls 3 metres onto the ceiling. Mittens lands on his feet, obviously. Flip two: the fish tank lands on the teacher… and by flip seven the school bus falls into the sky. Send this to the friend who'd still finish the test upside down. Which friend would still finish the test upside down? 👇",
+   "hashtags": "#whatif #gravity #school #animation #shorts",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-10T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-10T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-11T06:35"
+   },
+   "style": "A_explainer",
+   "approval": "pending",
+   "duration_s": 35.0,
+   "opening": "★★ end state + REWIND: frame 0 = flip 7, 3 PM, seen from the schoolyard: the yellow SCHOOL BUS, the teacher's red car and the basketball hoop falling into the sky above SCUOLA ROSSI, the class upside down on the ceiling through the windows; title on screen + spoken from 0 s; 1.4 s hold, ◀◀ REWIND to 8 AM in class; school bell + first flip at 6.15 s (everyone falls 3 m up)",
+   "place": "ground-floor classroom of SCUOLA ROSSI (rows of desks, big back windows onto the schoolyard, fish tank on a cabinet, posters) and its schoolyard (bike rack, hoop, yellow school bus, teacher's red car, town houses beyond the fence); sunny midday (new)",
+   "cast": [
+    "THE TEACHER (new: brown cardigan, red tie, glasses, grey moustache; gets the fish tank on his head, 'WHO DID THIS?!', tapes everyone down)",
+    "THE FRIEND (new: over-achiever with pink glasses, keeps writing through every flip, 'DONE!' — the send-to-a-friend angle)",
+    "THE FILMER (classmate filming, 'I'M LIVE!', '6 7!')"
+   ],
+   "upgrades": [
+    "flip 1 (9 AM): the whole class falls 3 m up onto the ceiling",
+    "Mittens lands on his feet (boom zoom)",
+    "flip 2 (10 AM): back down, the fish tank lands on the teacher (fish on his head)",
+    "flip 3 (11 AM): outside there's no ceiling, the bikes fall into the sky",
+    "flip 4 (noon) twist: the teacher tapes everyone down (X tape on chests, desks taped)",
+    "flip 5 (1 PM): it works, but everyone's shoes fall onto the ceiling; whisper 'the test is still on'",
+    "flip 7 (3 PM): '6 7!', the tape gives up, everyone onto the ceiling in slow motion",
+    "the school bus, the teacher's car and the hoop fall into the sky (final + loop frame)"
+   ],
+   "qa": "PASS: render.mjs qa 0.5 s -> 5 ranges, all checked by eye and fixed or false alarms (rewind frame; Mittens' ear in front of you; focus moved to the teacher/bus in those shots). qa.py clean: 35.0 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok (after adding a slow orbit + bob and a bus/car wobble to the last 7.4 s; 0-2.6 s and 27.6-35 s re-rendered). 3 sheets + ~40 stills viewed incl. 0.1 s (bright: bus over the school, class on the ceiling, title, FLIP 7) and ~5-7 s (bell, flip 1 at 6.15 s, class on the ceiling by 7 s). Fixed before final: students facing away, washed-out light, bus blocking the yard, exterior camera too close, counter showing FLIP 0 during the rewind. Mix: voice-over-music 9.0 dB, voice-over-effects 14.3 dB; no-music copy made. Captions at y 1420 (below the faces). Music: procedural song (music_library is empty), key 53 / 118 bpm (yesterday 50 / 124).",
+   "music": "procedural song event (music_library empty)"
   }
  ],
  "premise_bank": [
@@ -2715,7 +2759,10 @@
    "premise": "What if gravity flipped every hour at school?",
    "notes": "TYPE RULE CHANGE: one rule of the world changes for a day; no doubling counter - the counter is the clock (8:00, 9:00...); funny everyday consequences growing through the day (home, street, school/office, city, world). Classroom chaos, backpacks on the ceiling, lunch floating, sports hall, the whole town; clock counter; Mittens unbothered upside down. Check every number before scripting. Length 30-40 s. Make steps absurd but real (★.10): at least 2 funny unexpected everyday consequences that really follow from the premise. ★★ BASICS: open on the ending + REWIND; big word-by-word captions; make it hit YOU personally.",
    "tiktok": true,
-   "no_narrator_test": false
+   "no_narrator_test": false,
+   "made": "2026-12-10",
+   "title": "What if gravity flipped every hour at school?",
+   "note_made": "slug gravityflip; title 'WHAT IF gravity flipped every hour at school? 🙃'; rule change in one ground-floor classroom (SCUOLA ROSSI) + the schoolyard; own counter FLIP n + clock; twist = the teacher tapes everyone down at noon; ends with the school bus falling into the sky (slow motion); comment moment = whispered 'the test... is still... on...'"
   },
   {
    "post_date": "2026-12-11",

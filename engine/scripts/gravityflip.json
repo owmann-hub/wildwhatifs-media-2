@@ -1,0 +1,84 @@
+[
+ {
+  "id": "w0",
+  "text": "What if gravity flipped every hour at school?",
+  "key": "flipped",
+  "nocap": true,
+  "formula": "Title question word for word (STANDARD 1.3), spoken from 0 s over the END STATE (flip 7, 3 PM): seen from the schoolyard, the whole class is on the classroom ceiling through the windows, the school bus, the teacher's car and the bikes are falling into the sky above the school roof. 1.4 s hold, then REWIND to 8 AM. Plan entry plan_december 'gravity-flip-school' (Dec 10), type RULE CHANGE. Rule here: inside the school grounds gravity reverses direction every hour on the hour (same strength, 9.81 m/s^2). Counter = FLIP number + the clock (flip n at 8 + n o'clock)."
+ },
+ {
+  "id": "w1",
+  "text": "Eight AM. Math test. You just want to go home.",
+  "key": "home",
+  "formula": "The one setup line (STANDARD ★★.9) + the wish (paid off by w10: the bus leaves without you)."
+ },
+ {
+  "id": "w2",
+  "text": "Nine. Flip one. Everyone falls three metres. Up.",
+  "key": "up",
+  "formula": "UPGRADE 1 (5.3 s). Classroom ceiling 3.0 m (typical school classroom ceiling 2.7-3.0 m). Fall time t = sqrt(2h/g) = sqrt(2 x 3.0 / 9.81) = 0.78 s; impact speed v = sqrt(2gh) = 7.7 m/s = 28 km/h. Desks, chairs, bags and people land on the ceiling (desks top-first, legs hanging down, as they really would)."
+ },
+ {
+  "id": "w3",
+  "text": "Mittens lands on his feet. Obviously.",
+  "key": "feet",
+  "formula": "ABSURD-BUT-REAL #1: the cat righting reflex: cats rotate mid-air and land feet-first; it works within ~0.3 s / a fall of ~30 cm or more (Kane & Scher 1969; Merck Veterinary Manual on 'high-rise syndrome'); a 3 m fall gives 0.78 s, plenty. Everyone else lands flat on their backs. Boom zoom on Mittens' smug face (★.9)."
+ },
+ {
+  "id": "w4",
+  "text": "Flip two. Back down. The fish tank lands on the teacher.",
+  "key": "teacher",
+  "formula": "UPGRADE 2 + ABSURD-BUT-REAL #2: at flip 1 the tank's water fell onto the ceiling with everything else; at flip 2 everything falls the 3 m back down at the same time (0.78 s), so the water and the goldfish land on whoever is under them: the teacher. Goldfish survive a short time out of water; it goes straight back into the (now upright) tank."
+ },
+ {
+  "id": "w5",
+  "text": "Flip three. Outside, there's no ceiling. Bye, bikes.",
+  "key": "bikes",
+  "formula": "UPGRADE 3. Outdoors nothing stops the upward fall: the bikes in the rack fall into the sky (they pass the 9 m school roof after sqrt(2 x 9 / 9.81) = 1.4 s; a bike's terminal speed is ~20 m/s from v = sqrt(2mg/(rho CdA)) with m 15 kg, CdA ~0.6 m^2, so it keeps climbing at ~70 km/h)."
+ },
+ {
+  "id": "w6",
+  "text": "Flip four. Noon. The teacher tapes everyone down.",
+  "key": "tapes",
+  "formula": "HALFWAY TWIST (★.4) + UPGRADE 4: back down at noon (flip 4), the teacher tapes every desk to the floor and every student to their chair with grey duct tape (X strips across laps, desks, Mittens, the test)."
+ },
+ {
+  "id": "w7",
+  "text": "Flip five. It works. Your shoes don't.",
+  "key": "shoes",
+  "formula": "UPGRADE 5 + ABSURD-BUT-REAL #3: 1 PM, everyone stays in their seat, pulled up against the tape (arms float up, roller-coaster style), but untaped shoes slip off and fall onto the ceiling, with pens, bags and the teacher's coffee."
+ },
+ {
+  "id": "w7w",
+  "text": "The test... is still... on...",
+  "say": "the test. is still. on.",
+  "key": "on",
+  "whisper": true,
+  "speed": 0.72,
+  "formula": "COMMENT MOMENT (★.11): WHISPER (Kokoro speed ~0.7, -8 dB, high-pass 300 Hz, breath noise) on a slow push-in to your face; the test is taped to your desk. The over-achiever (THE FRIEND) keeps writing anyway."
+ },
+ {
+  "id": "w8",
+  "text": "Flip seven. The tape gives up.",
+  "key": "seven",
+  "formula": "UPGRADE 6 (3 PM; the counter rolls 6 -> 7 with the trend nod: a classmate shouts '6 7!' with the palms gesture, the 2025-26 school meme, idea only: Fortune 9 Jan 2026, EdWeek Nov 2025). Duct tape holds a few kg per strip; after hours of being pulled both ways it peels: the whole class lands on the ceiling again."
+ },
+ {
+  "id": "w9",
+  "text": "And the school bus falls into the sky.",
+  "key": "bus",
+  "formula": "UPGRADE 7, the biggest: the parked school bus (about 11-12 t), the teacher's car and the basketball hoop fall up out of the schoolyard. A bus's terminal speed v = sqrt(2mg/(rho CdA)) ~ sqrt(2 x 11500 x 9.81 / (1.2 x 20)) = 97 m/s (350 km/h), so it is almost in free fall for the first seconds: 20 m up after 2 s, 78 m after 4 s. Shown in slow motion for the last seconds."
+ },
+ {
+  "id": "w10",
+  "text": "So. You're walking home.",
+  "key": "walking",
+  "formula": "Pays off the wish from w1 (you just want to go home) + narrator against the hero (2.6)."
+ },
+ {
+  "id": "w11",
+  "text": "Which friend would still finish the test upside down?",
+  "key": "friend",
+  "formula": "Specific answerable question (1.9) + send-to-a-friend angle (★★.8): the over-achiever who keeps writing through every flip."
+ }
+]
