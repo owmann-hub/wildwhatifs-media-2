@@ -1543,6 +1543,49 @@
    ],
    "qa": "PASS: render.mjs qa 0.5 s -> 5 ranges, all checked by eye and fixed or false alarms (rewind frame; Mittens' ear in front of you; focus moved to the teacher/bus in those shots). qa.py clean: 35.0 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok (after adding a slow orbit + bob and a bus/car wobble to the last 7.4 s; 0-2.6 s and 27.6-35 s re-rendered). 3 sheets + ~40 stills viewed incl. 0.1 s (bright: bus over the school, class on the ceiling, title, FLIP 7) and ~5-7 s (bell, flip 1 at 6.15 s, class on the ceiling by 7 s). Fixed before final: students facing away, washed-out light, bus blocking the yard, exterior camera too close, counter showing FLIP 0 during the rewind. Mix: voice-over-music 9.0 dB, voice-over-effects 14.3 dB; no-music copy made. Captions at y 1420 (below the faces). Music: procedural song (music_library is empty), key 53 / 118 bpm (yesterday 50 / 124).",
    "music": "procedural song event (music_library empty)"
+  },
+  {
+   "slug": "nosleep",
+   "post_date": "2026-12-11",
+   "type": "timelapse",
+   "file": "videos/2026-12-11-nosleep.mp4",
+   "file_tiktok": "videos/2026-12-11-nosleep-nomusic.mp4",
+   "title": "WHAT IF you never needed to sleep again? 😴",
+   "caption": "You never get tired again, so you get 8 free hours every night. Night one: homework done by 3 AM. Night seven: you could learn piano… you pick a shovel. By night 365 you've dug an Olympic pool by hand, and Mittens still won't swim. Send this to the friend who'd dig a hole. What would you do with eight extra hours a night? 👇",
+   "hashtags": "#whatif #sleep #mittens #animation #shorts",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-11T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-11T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-12T06:35"
+   },
+   "style": "A_explainer",
+   "approval": "pending",
+   "duration_s": 34.6,
+   "opening": "★★ end state + REWIND: frame 0 = night 365: an Olympic-size pool dug behind your house, the dirt mountain taller than the roof, you on a pink lilo, Mittens on top of the pile + Mittens circle; title on screen + spoken from 0 s; 1.4 s hold, ◀◀ REWIND to night 1, 11 PM in your bedroom; first reward 5.8 s (3 AM time-lapse: homework done, room tidies itself)",
+   "place": "your bedroom at night (desk with homework, bed, moon window) then your back garden at night (house with string lights, shed, fence, neighbour's house); a blue moonlit night with warm lamps (new)",
+   "cast": [
+    "THE SALESMAN (neighbour over the fence: 'HOLE TOURS €2', then 'POOL €20', with a small queue: 'TICKETS!')",
+    "THE SLEEPY NEIGHBOUR (new: in his window with a pink eye mask, 'I'M SLEEPMAXXING!' = the trend nod)"
+   ],
+   "upgrades": [
+    "3 AM: homework done, room spotless (time-lapse)",
+    "Mittens sleeps 15 h a day: awkward stare + boom zoom (comment moment)",
+    "night 7: 56 free hours, 'PIANO?' -> you pick a shovel, first hole",
+    "night 30: 200 m3, the shed tips into the hole",
+    "the neighbour sells HOLE TOURS tickets, queue",
+    "night 60 twist: you hit the water pipe, fountain, the hole fills",
+    "night 200: the dirt pile passes your roof (POOL €20)",
+    "night 365: an Olympic pool dug by hand, you on a lilo (final + loop frame)"
+   ],
+   "qa": "PASS: render.mjs qa 0.5 s -> 1 range (pipe shot camera outside the pit, focus hidden by the lawn) fixed by moving the camera over the pit; re-run clean (0 ranges). qa.py clean: 34.6 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok (after a stronger orbit + lilo spin; first qa.py run flagged a still ending and a grey sky in the last 8 s, both fixed and fully re-rendered). 3 sheets + ~30 stills viewed incl. 0.1 s (pool, dirt mountain over the house, you on the lilo, Mittens circle, title, NIGHT 365) and ~5-8 s (time-lapse to 3 AM, DONE). Fixed before final: blown-out pool glare, floodlight too strong, tree in front of the end shot, shed blocking the pipe shot, hero cut off at the bottom. Mix: voice-over-music 9.0 dB, voice-over-effects 21.2 dB; no-music copy made. Captions size 104 at y 1420. Music: procedural song (music_library is empty), key 48 / 122 bpm (yesterday 53 / 118). Known soft spots: the shed tip is quick and small; you are small in the wide hole shots.",
+   "music": "procedural song event (music_library empty)"
   }
  ],
  "premise_bank": [
@@ -2434,6 +2477,10 @@
   {
    "slug": "icecream",
    "place": "seaside town promenade (BAR MARINA, beach with umbrella below the sea wall, GELATO kiosk on the upper street) and the hill behind it (church clock, CAFÉ BELVEDERE terrace, red-white lighthouse on top); you on a pink inflatable flamingo; hot golden afternoon (new)"
+  },
+  {
+   "slug": "nosleep",
+   "place": "your bedroom at night (desk with homework, bed, moon window) then your back garden at night (house with string lights, shed, fence, neighbour's house); a blue moonlit night with warm lamps (new)"
   }
  ],
  "cast_log": [
@@ -2616,6 +2663,13 @@
     "gelato seller (new)",
     "café couple (new)"
    ]
+  },
+  {
+   "slug": "nosleep",
+   "cast": [
+    "salesman (HOLE TOURS / POOL sign)",
+    "sleepy neighbour (new, window, eye mask)"
+   ]
   }
  ],
  "youtube_note": "Nov 25: NEVER post YouTube via Metricool - the ants Short posted that way (with the synthetic-content flag) got 17 views in 11 h vs a 1,000-2,700 floor for Zapier uploads. If Zapier fails: retry, then the 23:31 check asks the owner to upload by hand.",
@@ -2788,7 +2842,9 @@
    "tiktok": true,
    "no_narrator_test": false,
    "title": "What if you never needed to sleep again?",
-   "note_moved": "swapped with hair-grow (owner moved hair-grow to Dec 3)"
+   "note_moved": "swapped with hair-grow (owner moved hair-grow to Dec 3)",
+   "made": "2026-12-11",
+   "note_made": "slug nosleep; title as planned 'WHAT IF you never needed to sleep again?'; type switched rule -> timelapse (STANDARD TOPICS.1: yesterday was RULE CHANGE); bedroom night 1 -> back garden, you dig an Olympic pool by hand with the 8 free hours a night"
   }
  ],
  "weekly_reports": [
