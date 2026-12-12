@@ -30,6 +30,11 @@ Evidence: `what-if-channel/top-videos-analysis-dec2.md`. 9 of our 10 most-viewed
 12. **Frame 0 must make sense instantly** (owner, Dec 6). Someone pausing on the first frame must understand what is crazy in one second: the thing the video is about must be clearly recognisable (hair must look like flowing hair strands, not brown blobs) and huge next to something everyday. Same for the final shot.
 13. **Every upgrade shows a recognisable consequence on screen** (owner, Dec 6), not just a bigger number or the same shot higher up: the pizza flipping, the church bell, a plane passenger's face at the window, the space station passing. If a frame from that upgrade could belong to any other step, redo it.
 
+14. **Every step must make sense: it follows from the premise** (owner, Dec 12, after the "never sleep" video got the comment "why would I do that?": the hero suddenly dug an Olympic pool with a shovel). Each upgrade must be a DIRECT consequence of the what-if, or what a normal person would really do because of it. A viewer must think "yeah, that's exactly what would happen", never "why would anyone do that?".
+   - Test every line: "Is this caused by the premise?" If the answer is "no, it's just a funny thing to do", cut it.
+   - Bad (never sleep): "You pick a shovel… an Olympic pool, dug by hand." Good: "Night one: homework done. Week one: you finish every show on Netflix. Month one: the shops are closed at 3 AM, so you're alone with Mittens. Year one: 2,900 extra hours, enough to learn a language. Ten years: you've lived 3 extra years."
+   - The absurd part is in how big it gets and how people react, not in random new activities.
+
 ## ★ REWARDING, SIMPLE (owner, Nov 26: this comes first and overrides anything below that disagrees)
 
 Model: polystoriesdaily "What would happen if your speed doubled every minute?" (113 s, and people still watch to the end). The owner: "the whole point is to make a video so good that it doesn't matter how long it is, people still stay."
@@ -62,6 +67,8 @@ Model: polystoriesdaily "What would happen if your speed doubled every minute?" 
 9. **One "boom zoom" per video** (owner, Nov 27): at ONE specific moment that deserves an exaggerated reaction, a sudden zoom onto Mittens' (or the hero's) shocked or deadpan face, with our own deep boom sound (`snapzoom` in mix.py), held about 0.5–0.8 s, then straight back to the action. Never the real "vine boom" file or any downloaded meme sound.
 
 ---
+
+**⚠ ★.10 is limited by ★★.14 (owner, Dec 12):** absurd means a funny but LOGICAL result of the premise, never a random activity.
 
 10. **Absurd situations, real physics** (owner, Dec 1: "make the situations a bit more absurd, but still real"). Each step shows a funny, unexpected everyday consequence that really follows from the premise, not just the obvious one. The physics stays correct; the joke is where it shows up and how people react.
    - Obvious (avoid on its own): "the sea rises". Absurd but real: the sea rises and a guy keeps mowing his lawn while the water reaches his ankles, then his waist; a beach umbrella floats away with someone still holding it.
@@ -257,6 +264,7 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 - [ ] ★★ At least 7 clear upgrades (number + visible consequence), first by line 2–3, one every ~4 s
 - [ ] ★★ Own counter for this video, big at the top centre; frame 0 readable in 1 s; every upgrade shows a recognisable consequence
 - [ ] Music: a real track from `music_library` (engine/music) matched to the mood, not the same as yesterday's; starts on an energetic part (state.json `music_rule`)
+- [ ] ★★.14 Every step is caused by the premise (the "why would I do that?" test)
 - [ ] ★★ Personal, physical topic (your body / pet / food / stuff / street)
 - [ ] ★★ Big word-by-word captions in the middle, key word in yellow; no small italic caption line
 - [ ] One trend/meme nod (not war, politics, disasters or tragedy)
