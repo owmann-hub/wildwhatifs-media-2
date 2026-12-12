@@ -1570,8 +1570,13 @@
     "posted_at": "2026-12-11T23:05-03:00"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-12T06:35"
+    "status": "posted",
+    "due": "2026-12-12T06:35",
+    "id": "18132896524864486",
+    "container_id": "18045213275691705",
+    "url": "https://www.instagram.com/reel/Dg1_x6DOWUG/",
+    "posted_at": "2026-12-12T06:38-03:00",
+    "ai_label": true
    },
    "style": "A_explainer",
    "approval": "pending",
