@@ -1599,6 +1599,36 @@
    ],
    "qa": "PASS: render.mjs qa 0.5 s -> 1 range (pipe shot camera outside the pit, focus hidden by the lawn) fixed by moving the camera over the pit; re-run clean (0 ranges). qa.py clean: 34.6 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok (after a stronger orbit + lilo spin; first qa.py run flagged a still ending and a grey sky in the last 8 s, both fixed and fully re-rendered). 3 sheets + ~30 stills viewed incl. 0.1 s (pool, dirt mountain over the house, you on the lilo, Mittens circle, title, NIGHT 365) and ~5-8 s (time-lapse to 3 AM, DONE). Fixed before final: blown-out pool glare, floodlight too strong, tree in front of the end shot, shed blocking the pipe shot, hero cut off at the bottom. Mix: voice-over-music 9.0 dB, voice-over-effects 21.2 dB; no-music copy made. Captions size 104 at y 1420. Music: procedural song (music_library is empty), key 48 / 122 bpm (yesterday 53 / 118). Known soft spots: the shed tip is quick and small; you are small in the wide hole shots.",
    "music": "procedural song event (music_library empty)"
+  },
+  {
+   "slug": "fridge",
+   "post_date": "2026-12-12",
+   "type": "race",
+   "file": "videos/2026-12-12-fridge.mp4",
+   "file_tiktok": "videos/2026-12-12-fridge-nomusic.mp4",
+   "title": "WHAT IF your fridge got 10 degrees colder each time you opened it? 🥶",
+   "caption": "Every time you open the fridge, it gets 10 degrees colder. Open one: the milk freezes. Open three: the soda cans pop. Then Mittens learns to open it too… and by open 28 your fridge is the coldest place in the universe. Send this to the friend who opens the fridge every 5 minutes. How many times do you open the fridge at night? 👇",
+   "hashtags": "#whatif #fridge #mittens #animation #shorts",
+   "place": "your kitchen at midnight (checker tile floor, mint tiles, a window with a pigeon on the sill, the white fridge with Mittens on top) slowly freezing solid; new opening place",
+   "cast": [
+    "filmer (roommate, 'THIS IS CONTENT!')",
+    "pigeon (window sill, 'COO?!')"
+   ],
+   "qa": "render.mjs qa: 5 focus_hidden flags checked by eye (hero's arm reaching for the handle in front of the shelves; fog over the fish brick) - false alarms; qa.py: no issues (37.9 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok); all 3 sheets viewed; mix voice-over-music 9.0 dB, voice-over-effects 19.1 dB; filmer arm cut-off fixed and re-rendered; music = procedural song (music_library is empty)",
+   "music": "procedural song (music_library empty)",
+   "approval": "pending",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-12T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-12T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-13T06:35-03:00"
+   }
   }
  ],
  "premise_bank": [
@@ -1628,7 +1658,8 @@
   "jumpdouble",
   "searise",
   "zoomout",
-  "icecream"
+  "icecream",
+  "fridge"
  ],
  "plan_november": [
   {
@@ -2494,6 +2525,10 @@
   {
    "slug": "nosleep",
    "place": "your bedroom at night (desk with homework, bed, moon window) then your back garden at night (house with string lights, shed, fence, neighbour's house); a blue moonlit night with warm lamps (new)"
+  },
+  {
+   "slug": "fridge",
+   "place": "your kitchen at midnight, the white fridge with Mittens on top, freezing solid (new)"
   }
  ],
  "cast_log": [
@@ -2683,6 +2718,13 @@
     "salesman (HOLE TOURS / POOL sign)",
     "sleepy neighbour (new, window, eye mask)"
    ]
+  },
+  {
+   "slug": "fridge",
+   "cast": [
+    "filmer (roommate, 'THIS IS CONTENT!')",
+    "pigeon (window sill, 'COO?!')"
+   ]
   }
  ],
  "youtube_note": "Nov 25: NEVER post YouTube via Metricool - the ants Short posted that way (with the synthetic-content flag) got 17 views in 11 h vs a 1,000-2,700 floor for Zapier uploads. If Zapier fails: retry, then the 23:31 check asks the owner to upload by hand.",
@@ -2868,7 +2910,9 @@
    "notes": "TYPE RACE. RACE against the coldest places: freezer, Antarctica's record, Pluto, absolute zero. Counter OPEN n + temperature. Milk freezes, soda cans burst, liquid air, frozen-banana hammer. Twist: Mittens learns to open it. Send-to-a-friend: the friend who opens the fridge every 5 minutes. Personal, physical topic (★★.2). Open on the craziest end state, then REWIND (★★.1). 30-40 s. Big word-by-word captions. At least 7 visible upgrades, its own counter big at the top centre, 2 absurd-but-real moments, one comment moment, Mittens, a send-to-a-friend angle. ★★.14: every step must be caused by the premise. Check every number before scripting.",
    "tiktok": true,
    "no_narrator_test": false,
-   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)"
+   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)",
+   "made": "2026-12-12",
+   "note_made": "slug fridge; title 'WHAT IF your fridge got 10 degrees colder each time you opened it? 🥶'; RACE vs the coldest places (freezer, Antarctica record, liquid oxygen/nitrogen, Pluto, absolute zero) in your own kitchen at midnight; counter OPEN n + T = 4 - 10n °C; twist = Mittens learns to open it; comment moment = Mittens' awkward stare at his frozen fish brick (boom zoom); 37.9 s"
   },
   {
    "post_date": "2026-12-13",

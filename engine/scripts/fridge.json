@@ -1,0 +1,78 @@
+[
+ {
+  "id": "w0",
+  "text": "What if your fridge got 10 degrees colder each time you opened it?",
+  "say": "What if your fridge got ten degrees colder each time you opened it?",
+  "key": "colder",
+  "nocap": true,
+  "formula": "Title question word for word, spoken from 0 s over the END STATE (open 28, absolute zero): the kitchen frozen solid, liquid-air fog pouring out of the open fridge across the floor, snow falling, icicles, you in a ski jacket holding a frozen banana hammer, Mittens beside a fish frozen into an ice brick. ~1.4 s hold, then REWIND to midnight, open 0. Rule: T(n) = 4 - 10 n degrees C (a fridge normally runs at about 3-4 C; US FDA: at or below 4 C / 40 F), capped at absolute zero (-273.15 C)."
+ },
+ {
+  "id": "w2",
+  "text": "Midnight snack. Open one. Minus six. The milk freezes.",
+  "key": "milk",
+  "formula": "The one setup (the midnight-snack wish, paid off by the last line) folded into UPGRADE 1: T(0) = 4 C (a normal fridge, FDA: at or below 4 C / 40 F), T(1) = 4 - 10 = -6 C. Milk freezes at about -0.52 to -0.54 C (Univ. of Guelph Dairy Science and Technology eBook, 'Physical properties of milk'), so at -6 C it is solid; the carton bulges (water expands ~9% when it freezes)."
+ },
+ {
+  "id": "w3",
+  "text": "Open three. Minus twenty-six. The soda cans pop.",
+  "key": "pop",
+  "formula": "UPGRADE 2 + ABSURD-BUT-REAL #1: T(3) = 4 - 30 = -26 C. Soda is mostly water; water expands about 9% as it freezes, so a full sealed can bulges and the lid bursts (a well-known freezer accident)."
+ },
+ {
+  "id": "w4",
+  "text": "Open six. Minus fifty-six. Frost takes the kitchen.",
+  "key": "frost",
+  "formula": "UPGRADE 3: T(6) = 4 - 60 = -56 C. Every open spills air at -56 C into the kitchen; the moisture in the kitchen air freezes onto the floor, the counter and the window as frost (deposition), your breath fogs."
+ },
+ {
+  "id": "w5",
+  "text": "Open ten. Minus ninety-six. Colder than Antarctica's record.",
+  "key": "antarctica",
+  "formula": "UPGRADE 4: T(10) = 4 - 100 = -96 C, colder than the lowest measured air temperature on Earth: -89.2 C at Vostok station, Antarctica, 21 July 1983 (WMO Weather and Climate Extremes Archive). Snow falls inside the kitchen (diamond dust) and you put on a ski jacket and goggles."
+ },
+ {
+  "id": "w6",
+  "text": "Then Mittens learns to open it.",
+  "key": "mittens",
+  "formula": "HALFWAY TWIST (★.4): any opening counts, and Mittens' fish is in there. Cats can learn to open doors and fridges (many filmed cases); from here the counter climbs faster because he opens it too."
+ },
+ {
+  "id": "w7",
+  "text": "Open nineteen. Minus one eighty-six. The air turns liquid.",
+  "say": "Open nineteen. Minus one eighty six. The air turns liquid.",
+  "key": "liquid",
+  "formula": "UPGRADE 5 + ABSURD-BUT-REAL #2: T(19) = 4 - 190 = -186 C, below the boiling point of oxygen (-183 C at 1 atm) so the oxygen in the fridge air condenses into a pale-blue liquid that drips off the shelves (nitrogen still gas until -196 C)."
+ },
+ {
+  "id": "w8",
+  "text": "Mittens' fish? A brick.",
+  "key": "brick",
+  "formula": "COMMENT MOMENT (★.11, awkward stare) + BOOM ZOOM (★.9): the fish is frozen solid in its own ice; Mittens stares at the camera in silence ~1.2 s."
+ },
+ {
+  "id": "w9",
+  "text": "Open twenty-one. Your banana hammers a nail.",
+  "key": "nail",
+  "formula": "UPGRADE 6 + ABSURD-BUT-REAL #3: T(21) = 4 - 210 = -206 C, colder than liquid nitrogen (boils at -196 C); the classic liquid-nitrogen classroom demo freezes a banana hard enough to hammer a nail into wood. Fog of liquid air pours out across the floor."
+ },
+ {
+  "id": "w10",
+  "text": "Open twenty-four. Colder than Pluto.",
+  "key": "pluto",
+  "formula": "UPGRADE 7: T(24) = 4 - 240 = -236 C; Pluto's surface is about -232 C (NASA Pluto facts: about -225 to -240 C, average ~ -232 C / 40 K)."
+ },
+ {
+  "id": "w11",
+  "text": "Open twenty-eight. Absolute zero. The coldest fridge in the universe.",
+  "say": "Open twenty eight. Absolute zero. The coldest fridge in the universe.",
+  "key": "zero",
+  "formula": "UPGRADE 8 (biggest): T(28) = 4 - 280 = -276 C, but nothing can go below absolute zero, -273.15 C (0 K), so it stops there: colder than empty space (cosmic background 2.7 K = -270.45 C) and the Boomerang Nebula (~1 K). The open counter keeps climbing (Mittens keeps opening it)."
+ },
+ {
+  "id": "w12",
+  "text": "How many times do you open the fridge at night?",
+  "key": "night",
+  "formula": "Specific answerable question (1.9), pays off the midnight-snack wish. Send-to-a-friend angle in the caption (★★.8): 'the friend who opens the fridge every 5 minutes'."
+ }
+]
