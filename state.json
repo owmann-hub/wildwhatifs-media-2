@@ -10,7 +10,7 @@
   "free_plan_posts_per_month": 20,
   "posts_used": {
    "2026-11": 20,
-   "2026-12": 11
+   "2026-12": 12
   }
  },
  "zapier_youtube_connection_id": "024e8223-8129-8378-ae74-36264dc05b99",
@@ -1660,12 +1660,17 @@
    "music": "procedural song (music_library empty)",
    "approval": "pending",
    "youtube": {
-    "status": "pending",
-    "due": "2026-12-13T20:57-03:00"
+    "status": "posted",
+    "due": "2026-12-13T20:57-03:00",
+    "id": "JEs1j-Qpmy8",
+    "url": "https://www.youtube.com/shorts/JEs1j-Qpmy8",
+    "posted_at": "2026-12-13T20:58-03:00",
+    "via": "zapier"
    },
    "tiktok": {
-    "status": "pending",
-    "due": "2026-12-13T23:05-03:00"
+    "status": "scheduled",
+    "due": "2026-12-13T23:05-03:00",
+    "metricool_id": 466879853
    },
    "instagram": {
     "status": "pending",
