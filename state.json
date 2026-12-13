@@ -1641,6 +1641,36 @@
     "posted_at": "2026-12-13T06:37-03:00",
     "via": "vidiq"
    }
+  },
+  {
+   "slug": "vacuum",
+   "post_date": "2026-12-13",
+   "type": "duel",
+   "file": "videos/2026-12-13-vacuum.mp4",
+   "file_tiktok": "videos/2026-12-13-vacuum-nomusic.mp4",
+   "title": "WHAT IF Mittens and the robot vacuum both got bigger every round? 🤖",
+   "caption": "Every round, Mittens and the robot vacuum both double in size. Round one: it eats your slippers. Round three: two tonnes of cat. Then it goes for his tail… so Mittens rides it, and by round seven the whole street is spotless. Send this to someone whose cat hates the vacuum. Would your cat ride it, or fight it? 👇",
+   "hashtags": "#whatif #cat #robotvacuum #mittens #shorts",
+   "place": "your living room (wood floor, blue couch, red rug, pink slippers) with a cut-away front, then your street on a golden afternoon (red-roof town houses, lamp posts, trees, parked cars) as Mittens rides the vacuum out through the front wall (new)",
+   "cast": [
+    "THE CAR OWNER (new: washing his red car, 'I JUST WASHED IT!')",
+    "THE UNBOTHERED NEIGHBOUR (sandwich on the sidewalk, 'NICE CAT.')"
+   ],
+   "qa": "render.mjs qa: 3 focus_hidden flags checked by eye (hero in front of the rug before the pull, the boom-zoom transition, the wall chunks at the burst) - false alarms; qa.py: no issues (38.0 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok) for both the music and no-music files; all 3 sheets viewed; captions moved down to y 1540 so they never cover Mittens' face; mix voice-over-music 9.0 dB, voice-over-effects 14.0 dB; music = procedural song (music_library is empty); 36 MB",
+   "music": "procedural song (music_library empty)",
+   "approval": "pending",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-13T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-13T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-14T06:35-03:00"
+   }
   }
  ],
  "premise_bank": [
@@ -1671,7 +1701,8 @@
   "searise",
   "zoomout",
   "icecream",
-  "fridge"
+  "fridge",
+  "vacuum"
  ],
  "plan_november": [
   {
@@ -2541,6 +2572,10 @@
   {
    "slug": "fridge",
    "place": "your kitchen at midnight, the white fridge with Mittens on top, freezing solid (new)"
+  },
+  {
+   "slug": "vacuum",
+   "place": "your living room (wood floor, blue couch, red rug, pink slippers) with a cut-away front, then your street on a golden afternoon (red-roof town houses, lamp posts, trees, parked cars) as Mittens rides the vacuum out through the front wall (new)"
   }
  ],
  "cast_log": [
@@ -2736,6 +2771,13 @@
    "cast": [
     "filmer (roommate, 'THIS IS CONTENT!')",
     "pigeon (window sill, 'COO?!')"
+   ]
+  },
+  {
+   "slug": "vacuum",
+   "cast": [
+    "car owner (new, 'I JUST WASHED IT!')",
+    "unbothered neighbour (sandwich, 'NICE CAT.')"
    ]
   }
  ],
@@ -2935,7 +2977,9 @@
    "notes": "TYPE DUEL. DUEL for the living room, scoreboard of size/weight with real comparisons; the vacuum eats bigger things each round (socks, rug, couch), Mittens rides it in the end. Send-to-a-friend: cat owners. Personal, physical topic (★★.2). Open on the craziest end state, then REWIND (★★.1). 30-40 s. Big word-by-word captions. At least 7 visible upgrades, its own counter big at the top centre, 2 absurd-but-real moments, one comment moment, Mittens, a send-to-a-friend angle. ★★.14: every step must be caused by the premise. Check every number before scripting.",
    "tiktok": true,
    "no_narrator_test": false,
-   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)"
+   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)",
+   "made": "2026-12-13",
+   "note_made": "slug vacuum; title 'WHAT IF Mittens and the robot vacuum both got bigger every round? 🤖'; living room -> street; twist = it goes for his tail, Mittens rides it"
   },
   {
    "post_date": "2026-12-14",

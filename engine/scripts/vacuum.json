@@ -1,0 +1,84 @@
+[
+ {
+  "id": "w0",
+  "text": "What if Mittens and the robot vacuum both got bigger every round?",
+  "key": "bigger",
+  "nocap": true,
+  "formula": "Title question word for word, spoken from 0 s over the END STATE (round 7): a 59 m Mittens sitting on top of a 44 m robot vacuum rolling down the street, the vacuum sucking up cars, lamp posts and trees; ~1.4 s hold, then REWIND to the living room, round 0. Rule: every round both double in length: L(n) = L0 * 2^n, mass m(n) = m0 * 8^n (mass scales with volume, length cubed). Start values: robot vacuum 34 cm wide, ~3 kg (iRobot Roomba 694 spec: 'Robot Dimensions: 13.4 inches width' = 34.0 cm, 'Robot Weight: 6.77 lbs' = 3.07 kg, https://www.irobot.com/en_US/roomba-694/R694020.html). Mittens: a typical domestic cat, ~46 cm head-and-body + ~25 cm tail = ~71 cm, ~4 kg (typical adult cat 3.5-4.5 kg; estimate)."
+ },
+ {
+  "id": "w1",
+  "text": "Every round, both double. Round one: it eats your slippers.",
+  "key": "slippers",
+  "formula": "Rule stated + UPGRADE 1: vacuum 0.34 * 2 = 0.68 m wide, Mittens 0.71 * 2 = 1.42 m long incl. tail, 4 * 8 = 32 kg. A 68 cm robot vacuum's intake easily swallows a pair of slippers (~27 cm long). A robot vacuum picks up whatever lies on its path: that is its job (premise cause)."
+ },
+ {
+  "id": "w2",
+  "text": "Round two. Mittens is bigger than a tiger.",
+  "key": "tiger",
+  "formula": "UPGRADE 2: Mittens 0.71 * 4 = 2.84 m long incl. tail, 4 * 64 = 256 kg. Male Bengal tiger: 275-290 cm incl. tail (WWF-India tiger facts, https://wwfindia.org/about_wwf/priority_species/bengal_tiger/tiger_facts), up to 225 kg (SeaWorld, https://seaworld.org/animals/facts/mammals/bengal-tiger/). 256 kg > 225 kg -> bigger than a tiger. The couch sags under him."
+ },
+ {
+  "id": "w3",
+  "text": "It eats the rug. You were standing on it.",
+  "key": "rug",
+  "formula": "UPGRADE 3 + ABSURD-BUT-REAL #1: vacuum 0.34 * 4 = 1.36 m wide; robot vacuums are known to chew up rug tassels and pull rugs in, so at 1.36 m it drags in the whole 2 m rug and pulls it out from under your feet; you fall over. Narrator against the hero."
+ },
+ {
+  "id": "w4",
+  "text": "Round three. Two tonnes of cat. His ears hit the ceiling.",
+  "key": "ceiling",
+  "formula": "UPGRADE 4: Mittens 4 * 512 = 2,048 kg = two tonnes (heavier than a typical car, ~1.4 t). Sitting height of a cat ~35 cm (estimate) * 8 = 2.8 m > a 2.5 m living-room ceiling, so his ears push into the ceiling and plaster falls; the floor cracks."
+ },
+ {
+  "id": "w5",
+  "text": "It eats the couch.",
+  "key": "couch",
+  "formula": "UPGRADE 5: vacuum 0.34 * 8 = 2.72 m wide, longer than a 2 m three-seat couch, so the couch goes into it (it treats the couch like crumbs on its path)."
+ },
+ {
+  "id": "w6",
+  "text": "Then it goes for his tail. So Mittens rides it.",
+  "key": "rides",
+  "formula": "HALFWAY TWIST (★.4) + BOOM ZOOM (★.9) on Mittens' face: the vacuum bumps into his tail; Mittens jumps on top and rides it (the internet's favourite: a cat riding a robot vacuum = the trend/meme nod). They burst through the front wall onto the street. Riding it keeps his tail out of the intake: a direct consequence."
+ },
+ {
+  "id": "w7",
+  "text": "Round four. It eats a parked car.",
+  "key": "car",
+  "formula": "UPGRADE 6: vacuum 0.34 * 16 = 5.44 m wide, longer than a 4.5 m family car, so it rolls over the neighbour's parked car and sucks it in. Mittens 0.71 * 16 = 11.4 m long, 4 * 4096 = 16.4 t."
+ },
+ {
+  "id": "w8",
+  "text": "It... thinks... cars... are crumbs.",
+  "key": "crumbs",
+  "formula": "COMMENT MOMENT (★.11): slow weird whisper (Kokoro speed ~0.7, -8 dB, high-pass ~300 Hz). Logic: a robot vacuum treats anything small next to it as dirt; next to a 5.4 m vacuum, a car is a crumb.",
+  "whisper": true,
+  "speed": 0.7,
+  "say": "It... thinks... cars... are... crumbs."
+ },
+ {
+  "id": "w9",
+  "text": "Round five. It eats your house.",
+  "key": "house",
+  "formula": "UPGRADE 7 + ABSURD-BUT-REAL #2: vacuum 0.34 * 32 = 10.9 m wide, about as wide as a small two-storey house (~8-10 m), so it cleans up your (already broken) house. It was cleaning your house, after all."
+ },
+ {
+  "id": "w10",
+  "text": "Round six. Mittens outweighs two jumbo jets.",
+  "key": "jets",
+  "formula": "UPGRADE 8: Mittens 4 * 8^6 = 1,048,576 kg = 1,049 t. Boeing 747-8 Intercontinental maximum takeoff weight 447,700 kg (Boeing 747-8I spec deck, https://www.boeing.com/resources/boeingdotcom/company/about_bca/startup/pdf/historical/747-8I_-_passenger.pdf). 1,048,576 / 447,700 = 2.34 -> more than two jumbo jets at full takeoff weight. The road cracks under the vacuum. Vacuum 0.34 * 64 = 21.8 m wide, Mittens 0.71 * 64 = 45 m long."
+ },
+ {
+  "id": "w11",
+  "text": "Round seven. The whole street, spotless. Mittens is still on top.",
+  "key": "spotless",
+  "formula": "UPGRADE 9 (biggest): vacuum 0.34 * 128 = 43.5 m wide, wider than the street, so it sucks up the lamp posts, trees and cars in one pass. Mittens 0.71 * 128 = 91 m long incl. tail, 4 * 8^7 = 8,389 t. Pays off the idea of a clean home with the robot vacuum doing its job too well. The rounds keep coming (counter still climbing at the end)."
+ },
+ {
+  "id": "w12",
+  "text": "Would your cat ride it, or fight it?",
+  "key": "ride",
+  "formula": "Specific answerable question (1.9). Send-to-a-friend angle in the caption (★★.8): 'send this to someone whose cat hates the vacuum'."
+ }
+]
