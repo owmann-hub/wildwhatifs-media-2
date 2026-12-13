@@ -1634,8 +1634,12 @@
     "posted_at": "2026-12-12T23:05-03:00"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-13T06:35-03:00"
+    "status": "posted",
+    "due": "2026-12-13T06:35-03:00",
+    "media_id": "18045169856839386",
+    "permalink": "https://www.instagram.com/reel/Dg4kk5Nh78j/",
+    "posted_at": "2026-12-13T06:37-03:00",
+    "via": "vidiq"
    }
   }
  ],
