@@ -2863,9 +2863,9 @@
   }
  ],
  "watchlist_last": {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "platform": "tiktok",
-  "handle": "man_ia_c"
+  "handle": "polystoriesdaily"
  },
  "plan_december": [
   {
@@ -3370,6 +3370,128 @@
     "Mittens as the named star of a mini-series (man_ia_c's Yolelo pattern): 1 video a week where Mittens is the hero, same title start, so people follow the character."
    ],
    "vidiq_credits_left": 125
+  },
+  {
+   "date": "2026-12-14",
+   "week": "posts of 2026-12-07..2026-12-13 (meteor, phoneheavy, icecream, gravityflip, nosleep, fridge, vacuum)",
+   "instagram": {
+    "source": "vidIQ instagram_my_post_analytics (5 credits)",
+    "total_views": 9342,
+    "prev_week_views": 11489,
+    "per_reel": {
+     "meteor": [
+      1639,
+      "38s",
+      43.7
+     ],
+     "phoneheavy": [
+      1915,
+      "38s",
+      54.7
+     ],
+     "icecream": [
+      1494,
+      "37s",
+      41.7
+     ],
+     "gravityflip": [
+      486,
+      "35s",
+      46.3
+     ],
+     "nosleep": [
+      1712,
+      "34s",
+      60.6
+     ],
+     "fridge": [
+      1915,
+      "37s",
+      45.6
+     ],
+     "vacuum": [
+      181,
+      "38s",
+      36.9,
+      "hours old"
+     ]
+    },
+    "per_reel_format": "[views, length, avg watched %]",
+    "best": "phoneheavy 1,915 (54.7% watched, 21.8% skip, 3 shares, 1 save) / nosleep best retention 60.6%",
+    "worst": "gravityflip 486 (46.3%, 38.7% skip); icecream 41.7% watched",
+    "note": "6 settled Reels avg 1,527 (last week's 34-38 s Reels ~1,890); retention avg 48.8%; comments 0 on every Reel"
+   },
+   "tiktok": {
+    "source": "Metricool (free); fridge and vacuum not in Metricool yet",
+    "total_views_5_posts": 1904,
+    "avg_per_post": 381,
+    "prev_week_avg_per_post": 243,
+    "per_post": {
+     "meteor": 427,
+     "phoneheavy": 475,
+     "icecream": 273,
+     "gravityflip": 338,
+     "nosleep": 391,
+     "fridge": "missing",
+     "vacuum": "missing"
+    },
+    "best": "phoneheavy 475",
+    "worst": "icecream 273",
+    "note": "avg per post +57% vs last week; 0 shares, 0-1 comments"
+   },
+   "youtube": {
+    "source": "vidIQ channel_analytics by video (5 credits); Metricool YouTube video metrics are deprecated",
+    "total_views_6": 6567,
+    "prev_week_views": 6270,
+    "per_video": {
+     "meteor": [
+      1027,
+      "128.9% (loops)"
+     ],
+     "phoneheavy": [
+      1057,
+      "59.5%",
+      "+3 subs"
+     ],
+     "icecream": [
+      994,
+      "63.7%"
+     ],
+     "gravityflip": [
+      1423,
+      "78.6%",
+      "+1 sub"
+     ],
+     "nosleep": [
+      1043,
+      "79.4%",
+      "+6 subs"
+     ],
+     "fridge": [
+      1023,
+      "76.9%",
+      "+1 sub"
+     ],
+     "vacuum": [
+      "n/a",
+      "<1 day"
+     ]
+    },
+    "per_video_format": "[views, avg view %]",
+    "best": "gravityflip 1,423 views; nosleep +6 subs (79% viewed)",
+    "worst": "icecream 994",
+    "note": "every video got a ~1,000-view Shorts push this week (no 3-view flops); untracked video WYdUzH_9TSU had 1,086 views in the window - not in state.json queue"
+   },
+   "other_channels": {
+    "trending_scan": "what-if Shorts since Dec 7 by VPH: 60SecondClub 'What If Every Animal Started To Fight?' (108 s) 2.0M in 3 days with 3.3K comments, plus 'Every Country Started Moving' (73 s) and 'Every Dinosaur Went To WAR' (114 s): mass 'every X' battles where viewers pick a side. Body premises from small channels: 'What If You Had Cyclops's Eyes?' 38 s, 914K on a 5K-sub channel; 'what if your cheeks didn't exist?' 32 s. 'What If Your Backyard Became a New Nation?' 101 s, 82K on a 147-sub channel (personal + huge).",
+    "watchlist": "tiktok polystoriesdaily: no posts since Nov 10; every video stars the same catchphrase character ('bomboclat'), 60-117 s, 'twice as X every time' runaway premises; best 1.8M views with 100K shares (shares ~65% of likes) - the running gag is what gets shared."
+   },
+   "suggestions": [
+    "Keep premises on YOUR phone/body/sleep: phoneheavy and nosleep led on all three platforms; icecream (polar ice / sea level, far-away) was last everywhere. Body-change premises are trending (cyclops eyes, no cheeks) - e.g. one body premise per week.",
+    "Comments are still 0: in DUEL videos end with a pick-a-side question ('Team Mittens or Team Vacuum?') and show both teams' scoreboards, the way 60SecondClub's 'every X fights' gets 3K comments.",
+    "Give Mittens one repeating gag/catchphrase moment in every video (polystoriesdaily's 'bomboclat' pattern drives shares), and consider a one-off 50-60 s test since YouTube watch % stays 77-79% at 35 s - owner's call, STANDARD caps at 40 s."
+   ],
+   "vidiq_credits_left": 95
   }
  ],
  "approval_rule": "New items get approval 'pending'. Owner replies ok → 'approved'. Posting at 20:57 posts 'approved' or 'pending'; never 'changes_requested' or hold:true (see PIPELINE.md).",
