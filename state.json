@@ -1542,7 +1542,8 @@
     "the school bus, the teacher's car and the hoop fall into the sky (final + loop frame)"
    ],
    "qa": "PASS: render.mjs qa 0.5 s -> 5 ranges, all checked by eye and fixed or false alarms (rewind frame; Mittens' ear in front of you; focus moved to the teacher/bus in those shots). qa.py clean: 35.0 s, no black/frozen, loudness ok, first line = title, last line a question, loop ok, ending motion ok (after adding a slow orbit + bob and a bus/car wobble to the last 7.4 s; 0-2.6 s and 27.6-35 s re-rendered). 3 sheets + ~40 stills viewed incl. 0.1 s (bright: bus over the school, class on the ceiling, title, FLIP 7) and ~5-7 s (bell, flip 1 at 6.15 s, class on the ceiling by 7 s). Fixed before final: students facing away, washed-out light, bus blocking the yard, exterior camera too close, counter showing FLIP 0 during the rewind. Mix: voice-over-music 9.0 dB, voice-over-effects 14.3 dB; no-music copy made. Captions at y 1420 (below the faces). Music: procedural song (music_library is empty), key 53 / 118 bpm (yesterday 50 / 124).",
-   "music": "procedural song event (music_library empty)"
+   "music": "procedural song event (music_library empty)",
+   "files_deleted": "2026-12-14 (housekeeping: all platforms posted >3 days)"
   },
   {
    "slug": "nosleep",
@@ -1676,8 +1677,11 @@
     "posted_at": "2026-12-13T23:05-03:00"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-14T06:35-03:00"
+    "status": "posted",
+    "due": "2026-12-14T06:35-03:00",
+    "posted_at": "2026-12-14T06:39-03:00",
+    "permalink": "https://www.instagram.com/reel/Dg7JdRbir6g/",
+    "media_id": "18116765993069633"
    }
   }
  ],
