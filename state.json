@@ -1683,6 +1683,36 @@
     "permalink": "https://www.instagram.com/reel/Dg7JdRbir6g/",
     "media_id": "18116765993069633"
    }
+  },
+  {
+   "slug": "chocolate",
+   "post_date": "2026-12-14",
+   "type": "rule",
+   "file": "videos/2026-12-14-chocolate.mp4",
+   "file_tiktok": "videos/2026-12-14-chocolate-nomusic.mp4",
+   "title": "WHAT IF everything you touched turned to chocolate for one day? 🍫",
+   "caption": "Everything you touch turns to chocolate for one day. Your phone. Your coffee mug melts right through. The door handle snaps off, the bike folds, and at noon the car melts in the sun… then Mittens wants a cuddle. Send this to your chocoholic friend. What's the first thing you'd touch? 👇",
+   "hashtags": "#whatif #chocolate #mittens #animation #shorts",
+   "place": "your front door, front garden and driveway on a hot summer day (white house with blue door and shutters, potted plants, white fence, blue car, teal bike; pastel houses across the street) that turns to chocolate and melts (new)",
+   "cast": [
+    "THE CHOCOHOLIC FRIEND (new: pink shirt, spoon + bowl, 'IS IT DUBAI STYLE?' = trend nod, kneels in the chocolate river, 'BEST. DAY. EVER.')",
+    "THE SALESMAN ('SPOONS €1' stand, 'SPOONS!')"
+   ],
+   "qa": "render.mjs qa: 3 flags checked by eye (11.0-11.5 and 14.5 focus_offscreen during camera moves between steps; 25.5 focus_hidden = Mittens behind your leg as you jump back) - false alarms; 14.5 camera move now follows the hero; qa.py: no issues (36.3 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok); all 3 sheets viewed: frame 0 = melting chocolate house + chocolate river, phone turns to chocolate at 4.9 s, counter matches narration, Mittens in every shot; captions at y 1250 (below faces); mix voice-over-music 9.0 dB, voice-over-effects 21.0 dB; music = procedural song (music_library is empty); 35 MB. Known minor: at ~11 s you walk out of frame holding the snapped knob.",
+   "music": "procedural song (music_library empty)",
+   "approval": "pending",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-14T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-14T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-15T06:35-03:00"
+   }
   }
  ],
  "premise_bank": [
@@ -2588,6 +2618,10 @@
   {
    "slug": "vacuum",
    "place": "your living room (wood floor, blue couch, red rug, pink slippers) with a cut-away front, then your street on a golden afternoon (red-roof town houses, lamp posts, trees, parked cars) as Mittens rides the vacuum out through the front wall (new)"
+  },
+  {
+   "slug": "chocolate",
+   "place": "your front door, front garden and driveway on a hot summer day (white house with blue door and shutters, potted plants, white fence, blue car, teal bike; pastel houses across the street) that turns to chocolate and melts (new)"
   }
  ],
  "cast_log": [
@@ -2790,6 +2824,13 @@
    "cast": [
     "car owner (new, 'I JUST WASHED IT!')",
     "unbothered neighbour (sandwich, 'NICE CAT.')"
+   ]
+  },
+  {
+   "slug": "chocolate",
+   "cast": [
+    "chocoholic friend (new, 'IS IT DUBAI STYLE?')",
+    "salesman (SPOONS €1 stand)"
    ]
   }
  ],
@@ -3002,7 +3043,9 @@
    "notes": "TYPE RULE. RULE CHANGE, clock counter. Breakfast spoon, phone, door handle, bus pole, your friend's hand; chocolate melts at ~34 °C (cocoa butter), so it melts in your hand; Mittens must not eat it (theobromine) - you keep him away. Send-to-a-friend: the chocoholic. Personal, physical topic (★★.2). Open on the craziest end state, then REWIND (★★.1). 30-40 s. Big word-by-word captions. At least 7 visible upgrades, its own counter big at the top centre, 2 absurd-but-real moments, one comment moment, Mittens, a send-to-a-friend angle. ★★.14: every step must be caused by the premise. Check every number before scripting.",
    "tiktok": true,
    "no_narrator_test": false,
-   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)"
+   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)",
+   "made": "2026-12-14",
+   "note_made": "slug chocolate; title 'WHAT IF everything you touched turned to chocolate for one day? 🍫'; RULE CHANGE on your front doorstep/driveway, counter TOUCH n + clock 8 AM -> 4:40 PM; phone, coffee mug melts through, door handle snaps, bike folds, car 1.4 t melts at noon (dash 69 °C), twist = Mittens wants a cuddle ('NOT THE CAT!' shout + awkward stare boom zoom), house 150 t, chocolate river; 36.3 s"
   },
   {
    "post_date": "2026-12-15",
