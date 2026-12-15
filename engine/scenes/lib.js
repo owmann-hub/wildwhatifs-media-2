@@ -238,6 +238,8 @@ const CAT_MOODS = {
   scared:      { lid: 0.0,  lidTilt: -0.4, pupil: 0.5, eye: 1.3, ear: 0.9,  earBack: 0.7, tail: -1.5, puff: 1.8, mouth: 'o' },
   happy:       { lid: 0.3,  lidTilt: -0.2, pupil: 1.25, eye: 1.05, ear: -0.1, earBack: 0, tail: 0.1,  puff: 1,   mouth: 'smile' },
   smug:        { lid: 0.55, lidTilt: -0.35, pupil: 1.0, eye: 1.0, ear: 0,   earBack: 0,   tail: -0.2, puff: 1,   mouth: 'smile' },
+  // STARE (owner, Dec 15): Mittens' own signature reaction — a flat, half-lidded deadpan stare held a beat too long after something absurd. Original design; never a copy of any other cat character.
+  stare:       { lid: 0.47, lidTilt: 0.12, pupil: 1.35, eye: 1.0, ear: 0.55, earBack: 0.05, tail: -1.0, puff: 1, mouth: 'flat' },
   sleepy:      { lid: 0.88, lidTilt: 0,    pupil: 1.0, eye: 1.0, ear: 0.4,  earBack: 0,   tail: -1.4, puff: 1,   mouth: 'flat' },
 };
 export function setCatFace(cat, mood = 'neutral', k = 1) {
