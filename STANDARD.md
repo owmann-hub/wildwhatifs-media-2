@@ -34,6 +34,10 @@ Evidence: `what-if-channel/top-videos-analysis-dec2.md`. 9 of our 10 most-viewed
    - Test every line: "Is this caused by the premise?" If the answer is "no, it's just a funny thing to do", cut it.
    - Bad (never sleep): "You pick a shovel… an Olympic pool, dug by hand." Good: "Night one: homework done. Week one: you finish every show on Netflix. Month one: the shops are closed at 3 AM, so you're alone with Mittens. Year one: 2,900 extra hours, enough to learn a language. Ten years: you've lived 3 extra years."
    - The absurd part is in how big it gets and how people react, not in random new activities.
+15. **One simple rule, title of 8 words or fewer after "What if"** (owner, Dec 15; data Dec 3–14: the 3 best — last person 2,385, hair 1,503, gravity at school 1,417 — are one instant rule; the 2 worst stack two ideas — "your ice cream AND the polar ice at the same speed" 991, "a meteorite each hour, twice as big" 1,027 — and have the most early swipes). No "X and Y", no "each time + twice as big", no comparisons that need explaining.
+16. **Half the topics are classic what-ifs people already search for** (owner, Dec 15): last person on Earth, no gravity, never sleep, invisible for a day, stop time, Moon gravity… always made personal and done our way. The other half can be our own personal ideas (hiccups, hair, phone).
+17. **New place every 2–3 upgrades** (owner, Dec 15): the middle of Hiccups, Phone and Thoughts dropped to 55–64% watched where the same shot repeats. Move the camera to a new recognisable place (kitchen → street → stadium → city → sky) at least every 2–3 upgrades, so no shot repeats.
+18. **Mittens' STARE, once per video** (owner, Dec 15): our own signature reaction — `setCatFace(cat, 'stare')`, a flat half-lidded deadpan held ~1.5 s with a slow push-in on his face while the narrator goes silent and the music dips, right after the most absurd moment. Preview: engine/scenes/stare.js. Original design only; never imitate another brand's cat character. It can be the video's comment moment (★.11).
 
 ## ★ REWARDING, SIMPLE (owner, Nov 26: this comes first and overrides anything below that disagrees)
 
@@ -264,6 +268,9 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 - [ ] ★★ At least 7 clear upgrades (number + visible consequence), first by line 2–3, one every ~4 s
 - [ ] ★★ Own counter for this video, big at the top centre; frame 0 readable in 1 s; every upgrade shows a recognisable consequence
 - [ ] Music: a real track from `music_library` (engine/music) matched to the mood, not the same as yesterday's; starts on an energetic part (state.json `music_rule`)
+- [ ] ★★.15 Title ≤8 words after "What if", one rule
+- [ ] ★★.17 New place every 2–3 upgrades, no repeated shot
+- [ ] ★★.18 Mittens' stare once, right after the most absurd moment (silence + push-in)
 - [ ] ★★.14 Every step is caused by the premise (the "why would I do that?" test)
 - [ ] ★★ Personal, physical topic (your body / pet / food / stuff / street)
 - [ ] ★★ Big word-by-word captions in the middle, key word in yellow; no small italic caption line
