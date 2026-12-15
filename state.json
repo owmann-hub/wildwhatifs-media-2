@@ -1718,8 +1718,17 @@
         "posted_at": "2026-12-14T23:05-03:00"
       },
       "instagram": {
-        "status": "pending",
-        "due": "2026-12-15T06:35-03:00"
+        "status": "posted",
+        "due": "2026-12-15T06:35-03:00",
+        "id": "17980440312167439",
+        "media_id": "17980440312167439",
+        "container_id": "18045809174691705",
+        "shortcode": "Dg9uLTKsWu1",
+        "url": "https://www.instagram.com/reel/Dg9uLTKsWu1/",
+        "permalink": "https://www.instagram.com/reel/Dg9uLTKsWu1/",
+        "posted_at": "2026-12-15T06:38-03:00",
+        "ai_label": true,
+        "via": "vidiq"
       }
     }
   ],
