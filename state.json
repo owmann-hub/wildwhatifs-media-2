@@ -1780,6 +1780,37 @@
         "vidiq_post_id": "e52997f5-292e-49f4-8b8d-1c20a037abda",
         "note": "vidiq_instagram_publish_reel no longer offered; used vidiq_social_post_draft_create + vidiq_social_post_publish"
       }
+    },
+    {
+      "slug": "burp",
+      "post_date": "2026-12-16",
+      "type": "race",
+      "file": "videos/2026-12-16-burp.mp4",
+      "file_tiktok": "videos/2026-12-16-burp-nomusic.mp4",
+      "title": "WHAT IF every burp got twice as loud? 🥤",
+      "caption": "You open one soda. Burp one: 60 decibels, like talking. Burp four: your watch says LOUD. Burp seven: a new world record. Burp nine: as loud as a jet. Burp thirteen: the windows give up. Burp fifteen: too loud for air. Send this to the friend who burps after every soda. How many burps before you'd stop drinking soda? 👇",
+      "hashtags": "#whatif #burp #mittens #animation #shorts",
+      "place": "your 3rd-floor balcony (little table, soda, Christmas lights on the railing) over a warm European town street (PIZZERIA LUNA below, LAVANDERIA, GELATERIA, parked cars), the balconies opposite, the sky over the roofs (an airliner) and the whole town from above; golden afternoon (new)",
+      "cast": [
+        "BAD TIMING (new: a man proposing on the balcony opposite under Christmas lights, 'MARRY ME?' -> she: 'WHAT?!' = season nod / send-to-a-friend)",
+        "THE UNBOTHERED NEIGHBOUR (balcony below them, keeps eating his sandwich as the windows shatter, 'NICE ONE.')",
+        "THE PILOT (new, pilot cam: looks around for the other jet)"
+      ],
+      "qa": "render.mjs qa: 15 flagged ranges checked by eye - all 'SphereGeometry' flags are the translucent burp/shockwave shells (additive glass-like shells around you, intended), 1.5 s rewind, 18.0 and 21.5 camera moving into the next shot (focus arrives 0.3 s later): no real problems; qa.py: no issues (38.1 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok); all 3 sheets viewed: frame 0 = BURP 20 / 250 dB, you mid-burp on the balcony inside blue sound rings, windows blown out with glass in the air, title on screen + spoken, then REWIND; burp 1 at 3.4 s with visible rings, Mittens bolts at burp 2 (6 s); counter BURP n + dB big at top centre matches narration; new place every 2-3 upgrades (balcony -> watch close-up -> street with car alarms -> proposal balcony opposite -> sky with airliner + pilot cam -> street facades shattering -> Mittens' stare 29.5-30.8 s with silence + push-in -> town from above with the shockwave -> back to the frame-0 shot); captions at y 1430 below every face; watch alert moved off your face (re-rendered the first half); Mittens in every balcony shot or the Mittens cam (2 times); mix voice-over-music 9.0 dB, voice-over-effects 18.7 dB; music = procedural song key 50 / 118 bpm (music_library is empty); 36 MB. Known minors: during the window-shatter shot (25-29 s) you and Mittens are off screen (the facades are the subject); the airliner is a simple toy model; in the watch shot Mittens peeks from behind the railing.",
+      "music": "procedural song key 50 bpm 118 (music_library empty)",
+      "approval": "pending",
+      "youtube": {
+        "status": "pending",
+        "due": "2026-12-16T20:57-03:00"
+      },
+      "tiktok": {
+        "status": "pending",
+        "due": "2026-12-16T23:05-03:00"
+      },
+      "instagram": {
+        "status": "pending",
+        "due": "2026-12-17T06:35-03:00"
+      }
     }
   ],
   "premise_bank": [
@@ -2694,6 +2725,10 @@
     {
       "slug": "nails",
       "place": "your front steps (stoop) on a town street, nail salon across the road, seasons changing (new)"
+    },
+    {
+      "slug": "burp",
+      "place": "your 3rd-floor balcony (little table, soda, Christmas lights on the railing) over a warm European town street (PIZZERIA LUNA below, LAVANDERIA, GELATERIA, parked cars), the balconies opposite, the sky over the roofs (an airliner) and the whole town from above; golden afternoon (new)"
     }
   ],
   "cast_log": [
@@ -2911,6 +2946,14 @@
         "neighbour (new, 'SAY AAH.')",
         "teen filmer (new, '+1000 AURA')",
         "pigeon"
+      ]
+    },
+    {
+      "slug": "burp",
+      "cast": [
+        "bad timing proposal (new)",
+        "unbothered neighbour (sandwich, 'NICE ONE.')",
+        "pilot (new, pilot cam)"
       ]
     }
   ],
@@ -3149,7 +3192,9 @@
       "notes": "TYPE RACE. RACE against real sounds in dB (+3 dB per doubling of power or +6 per doubling of pressure: decide and store the formula): whisper, vacuum, lawnmower, concert, jet, the 194 dB limit in air. Glasses rattle, car alarms, windows. The only doubling video of these 4 days. Personal, physical topic (★★.2). Open on the craziest end state, then REWIND (★★.1). 30-40 s. Big word-by-word captions. At least 7 visible upgrades, its own counter big at the top centre, 2 absurd-but-real moments, one comment moment, Mittens, a send-to-a-friend angle. ★★.14: every step must be caused by the premise. Check every number before scripting. ★★.15–18: ≤8-word one-rule title; new place every 2–3 upgrades; Mittens' stare once.",
       "tiktok": true,
       "no_narrator_test": false,
-      "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)"
+      "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)",
+      "made": "2026-12-16",
+      "note_made": "slug burp; title 'WHAT IF every burp got twice as loud? 🥤' (shortened from the 9-word plan title per ★★.15); RACE vs real sounds, dB(n)=50+10n (+10 dB = heard twice as loud); your 3rd-floor balcony over a town street with Christmas lights; burp 1 60 dB -> 2 Mittens runs -> 4 90 dB watch says LOUD -> 6 car alarms -> 7 120 dB > 112.4 dB record, the proposal opposite: 'WHAT?!' -> 9 140 dB jet, pilot looks around -> 13 180 dB windows shatter -> Mittens' stare -> another soda -> 15 too loud for air (>194 dB) = shockwave over the town; 38.1 s"
     },
     {
       "post_date": "2026-12-17",

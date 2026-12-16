@@ -1,0 +1,81 @@
+[
+ {
+  "id": "b0",
+  "text": "What if every burp got twice as loud?",
+  "key": "burp",
+  "nocap": true,
+  "formula": "Title question word for word (★★.15: 6 words after 'What if', one rule), spoken from 0 s over the END STATE (BURP 15, 200 dB): you on your 3rd-floor balcony mid-burp, a visible shockwave ring blasting down the street, every window across the street shattered, glass and Christmas lights flying, car alarms flashing, Mittens flattened against the railing. ~1.4 s hold, then REWIND to the calm moment (you open one soda). RULE: dB(n) = 50 + 10 n (each burp +10 dB). Psychoacoustics: +10 dB is heard as about twice as loud (loudness in sones doubles every 10 phon; e.g. HyperPhysics 'Loudness' https://hyperphysics.phy-astr.gsu.edu/hbase/Sound/loud.html). Earlier plan title 'What if every burp was twice as loud as the last?' was 9 words -> shortened per ★★.15."
+ },
+ {
+  "id": "b1",
+  "text": "One soda.",
+  "key": "soda",
+  "formula": "Setup / opening wish (★0.14): you open one can of soda on your balcony (the burp comes from the soda's CO2). Thread paid off in b9 and b11."
+ },
+ {
+  "id": "b1b",
+  "text": "Burp one: sixty decibels.",
+  "key": "sixty",
+  "formula": "dB(1) = 50 + 10 = 60 dB = normal conversation (MSD Manual sound-level table, https://www.msdmanuals.com/professional/multimedia/table/sound-levels: '60 dB normal conversation')."
+ },
+ {
+  "id": "b2",
+  "text": "Burp two. Seventy. Twice as loud. Mittens runs.",
+  "key": "twice",
+  "formula": "UPGRADE 1: dB(2) = 70 dB = +10 dB = heard as twice as loud (rule above). Mittens, sitting on the balcony railing, puffs up and bolts into the flat (cats startle at sudden loud noises)."
+ },
+ {
+  "id": "b3",
+  "text": "Burp four. Ninety, like a lawnmower. Your watch says: loud.",
+  "key": "loud",
+  "formula": "UPGRADE 2: dB(4) = 50 + 40 = 90 dB = lawnmower (MSD Manual: '90 dB lawnmower, shop tools, truck traffic'). Apple Watch Noise app shows sounds above 80 dB as 'Loud' (Apple Support https://support.apple.com/en-in/HT209593: 'above 80 dB will appear as Loud'). ABSURD-BUT-REAL #1: the watch on your wrist flags the noise you're making."
+ },
+ {
+  "id": "b4",
+  "text": "You are the noise.",
+  "key": "noise",
+  "formula": "Narrator against the hero, set up by the watch warning in b3."
+ },
+ {
+  "id": "b5",
+  "text": "Burp six. A hundred ten. Every car alarm goes off.",
+  "key": "alarm",
+  "formula": "UPGRADE 3 (new place: the street below): dB(6) = 110 dB, close to a car horn / loud concert (MSD: '115 dB loud concert, automobile horn'). Car alarms with shock/vibration sensors are set off by very loud bangs (thunder, fireworks) -> parked cars down the street flash and wail. ABSURD-BUT-REAL #2."
+ },
+ {
+  "id": "b6",
+  "text": "Burp seven. A hundred twenty. New world record.",
+  "key": "record",
+  "formula": "UPGRADE 4 + HALFWAY TWIST: dB(7) = 120 dB > 112.4 dB, the loudest burp ever recorded (Neville Sharp, Darwin, Australia, 29 July 2021; Guinness World Records https://www.guinnessworldrecords.com/news/2021/11/loudest-burp-record-broken-for-first-time-in-over-a-decade-683953). Across the street a man proposing on his balcony under Christmas lights (BAD TIMING, seasonal nod) is drowned out: she shouts 'WHAT?!'. Send-to-a-friend angle."
+ },
+ {
+  "id": "b7",
+  "text": "Burp nine. A hundred forty. A jet. The pilot looks around.",
+  "key": "jet",
+  "formula": "UPGRADE 5 (new place: the sky over the roofs): dB(9) = 50 + 90 = 140 dB = jet engine (MSD: '140 dB gun muzzle blast, jet engine'). A passing airliner's pilot looks out of the cockpit window for the other jet (absurd but caused by the premise)."
+ },
+ {
+  "id": "b8",
+  "text": "Burp thirteen. A hundred eighty, like a rocket. The windows give up.",
+  "key": "windows",
+  "formula": "UPGRADE 6: dB(13) = 50 + 130 = 180 dB = rocket launching pad (MSD: '180 dB rocket launching pad'). Overpressure: p = 20 uPa x 10^(180/20) = 20,000 Pa = 0.2 atm, far more than ordinary window glass withstands (pressure waves of a few kPa already break windows) -> the windows across the street shatter. MITTENS' STARE right after (★★.18, comment moment ★.11): silence, music dips, slow push-in ~1.5 s."
+ },
+ {
+  "id": "b9",
+  "text": "And you open another soda.",
+  "key": "another",
+  "formula": "Narrator blames the hero; callback to the one soda in b1 (more soda = more burps)."
+ },
+ {
+  "id": "b10",
+  "text": "Burp fifteen. Too loud for air. A shockwave.",
+  "key": "shockwave",
+  "formula": "UPGRADE 7 (biggest, new place: the whole town from above): dB(15) = 50 + 150 = 200 dB > 194 dB. Guinness 'Loudest possible sustained sound in air' https://www.guinnessworldrecords.com/world-records/102095-loudest-possible-sustained-sound-in-air: 'A sound wave with amplitude range of 2 atmospheres corresponds to 194 dB ... Any event louder than 194 dB is considered a shock wave.' Counter keeps climbing (BURP 16, 17...) to the last frame."
+ },
+ {
+  "id": "b11",
+  "text": "How many burps before you'd stop drinking soda?",
+  "key": "soda",
+  "formula": "Specific answerable question (1.9). Caption: 'Send this to the friend who burps after every soda.'"
+ }
+]
