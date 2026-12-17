@@ -1,0 +1,77 @@
+[
+ {
+  "id": "l0",
+  "text": "What if your Christmas lights got 10x brighter every night?",
+  "say": "What if your Christmas lights got ten times brighter every night?",
+  "key": "brighter",
+  "nocap": true,
+  "formula": "Title question word for word (★★.15: 8 words after 'What if', one rule). Spoken from 0 s over the END STATE (night 8+, 100 million lux): your house blazing white like a small sun on a snowy night street, snow melted to green grass around it, Gary's inflatable Santa melted flat, Mittens in tiny sunglasses. ~1.4 s hold, then REWIND to night 1. RULE: illuminance on your front yard E(n) = 10 x 10^(n-1) lux (night 1 = 10 lux, x10 every night). Night 1 = Dec 17 (today) -> night 8 = Dec 24, Christmas Eve."
+ },
+ {
+  "id": "l1",
+  "text": "Night one. Gary always wins the light contest.",
+  "key": "gary",
+  "formula": "Setup / opening wish (★0.14): the street's light contest, judged on Christmas Eve; Gary always wins. Scoreboard: YOU 10 lux vs GARY 50 lux (E(1)=10 lux, about a streetlit pavement; Wikipedia 'Lux' table: 20-50 lux = public areas with dark surroundings). Paid off in l9 ('You win')."
+ },
+ {
+  "id": "l2",
+  "text": "Night two. A hundred lux. You beat Gary.",
+  "key": "beat",
+  "formula": "UPGRADE 1: E(2) = 10 x 10 = 100 lux (Wikipedia Lux table: 50 lux family living room, 100 lux very dark overcast day). Gary (50 lux) is beaten; he climbs his ladder with more boxes of lights (a sore loser does exactly that)."
+ },
+ {
+  "id": "l3",
+  "text": "Night three. A thousand lux. The birds think it's morning.",
+  "key": "birds",
+  "formula": "UPGRADE 2 (new place: the tree in your yard): E(3) = 1,000 lux = overcast day (Wikipedia Lux table: 1,000 lux overcast day; typical TV studio). ABSURD-BUT-REAL #1: artificial light at night makes songbirds start singing earlier, in the dark (Kempenaers et al. 2010, Current Biology 20:1735, 'Artificial night lighting affects dawn song...'); at daylight levels the robins in your tree sing at midnight."
+ },
+ {
+  "id": "l4",
+  "text": "Night four. Ten thousand: daylight. Gary's lights vanish.",
+  "say": "Night four. Ten thousand. Daylight. Gary's lights vanish.",
+  "key": "vanish",
+  "formula": "UPGRADE 3 (new place: Gary's house): E(4) = 10,000 lux = full daylight, not direct sun (Wikipedia Lux table: 10,000-25,000 lux). Christmas lights are invisible in daylight (small bulbs can't stand out against a lit background), so Gary's display disappears in your glare. Duel twist: his 50,000 bulbs no longer count."
+ },
+ {
+  "id": "l5",
+  "text": "Your neighbour goes sunbathing. In December.",
+  "key": "sunbathing",
+  "formula": "ABSURD-BUT-REAL #2 (new place: across the street): with daylight at midnight, the neighbour opposite puts a deckchair in the snow with sunglasses. Caused by the premise. (LED light has almost no UV, so no tan: not claimed.)"
+ },
+ {
+  "id": "l6",
+  "text": "Night five. A hundred thousand. Brighter than noon. The snowman melts.",
+  "key": "snowman",
+  "formula": "UPGRADE 4: E(5) = 100,000 lux = direct summer sunlight (Wikipedia Lux table: 32,000-100,000 lux direct sunlight). Light energy: white LED light ~300 lm per optical watt -> 1e5 / 300 = 333 W/m2 hitting the snowman; snow absorbs ~20-30% -> ~70-100 W/m2 -> melts ~1 kg of snow per m2 per hour (latent heat 334 kJ/kg: 100 W x 3600 s / 334,000 = 1.1 kg). Snow in the yard melts to grass."
+ },
+ {
+  "id": "l7",
+  "text": "Night six. A million. Astronauts can see your house.",
+  "key": "astronauts",
+  "formula": "UPGRADE 5 (new place: space station, inset): E(6) = 1,000,000 lux (10x direct sunlight). Seen from the ISS (~400 km): lit yard ~900 m2, albedo ~0.5 -> reflected flux 1e6 x 900 x 0.5 = 4.5e8 lm; Lambertian intensity I = 4.5e8/pi = 1.4e8 cd; illuminance at 400 km E = I/d^2 = 1.4e8 / 1.6e11 = 9e-4 lux = magnitude -2.5 log10(9e-4 / 2.54e-6) = -6.4, brighter than Venus at its brightest (mag -4.9). Astronauts photograph city lights from the ISS every night (NASA Earth Observatory)."
+ },
+ {
+  "id": "l8",
+  "text": "Night seven. Ten million. Gary's Santa melts.",
+  "key": "santa",
+  "formula": "UPGRADE 6: E(7) = 10,000,000 lux = 100x direct sunlight. Radiant flux ~1e7 / 300 = 33 kW/m2 (sunlight is ~1 kW/m2). Gary's inflatable Santa (nylon/PVC) absorbing ~50% = 16.7 kW/m2, radiating from both sides: 2 sigma T^4 = 16,700 -> T = (16,700 / (2 x 5.67e-8))^0.25 = 620 K = ~345 C, above PVC softening (~80 C) and nylon melting (~220 C) -> it sags and melts flat. MITTENS' STARE right after (★★.18 / comment moment ★.11): silence, music dips, slow push-in ~1.5 s."
+ },
+ {
+  "id": "l9",
+  "text": "Christmas Eve. A hundred million. You win.",
+  "key": "win",
+  "formula": "UPGRADE 7 (biggest): night 8 = Dec 24: E(8) = 10 x 10^7 = 100,000,000 lux = 1,000x direct sunlight. Pays off the opening wish (the contest)."
+ },
+ {
+  "id": "l10",
+  "text": "From the Moon, your street looks like a star.",
+  "key": "star",
+  "formula": "Final fact (new place: the town from high above, your street a white star): lit street ~3,000 m2 at 1e8 lux, albedo 0.5 -> 1.5e11 lm; I = 1.5e11/pi = 4.8e10 cd; at the Moon (384,400 km) E = 4.8e10 / 1.48e17 = 3.2e-7 lux -> magnitude -2.5 log10(3.2e-7 / 2.54e-6) = +2.2, about as bright as the Pole Star (mag ~2.0) seen from the Moon's night sky. Counter keeps climbing (nights 9, 10...) to the last frame."
+ },
+ {
+  "id": "l11",
+  "text": "How many nights before you'd unplug them?",
+  "key": "unplug",
+  "formula": "Specific answerable question (1.9). Caption: 'Send this to the neighbour who always overdoes the lights 🎄'."
+ }
+]
