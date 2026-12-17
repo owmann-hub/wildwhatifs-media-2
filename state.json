@@ -1641,7 +1641,8 @@
         "permalink": "https://www.instagram.com/reel/Dg4kk5Nh78j/",
         "posted_at": "2026-12-13T06:37-03:00",
         "via": "vidiq"
-      }
+      },
+      "files_deleted": "2026-12-17"
     },
     {
       "slug": "vacuum",
@@ -1816,8 +1817,17 @@
         "posted_at": "2026-12-16T23:05-03:00"
       },
       "instagram": {
-        "status": "pending",
-        "due": "2026-12-17T06:35-03:00"
+        "status": "posted",
+        "due": "2026-12-17T06:35-03:00",
+        "id": "18214259731372392",
+        "media_id": "18214259731372392",
+        "shortcode": "DhC3u3Du0gf",
+        "url": "https://www.instagram.com/reel/DhC3u3Du0gf/",
+        "permalink": "https://www.instagram.com/reel/DhC3u3Du0gf/",
+        "posted_at": "2026-12-17T06:37-03:00",
+        "via": "vidiq",
+        "ai_label": true,
+        "vidiq_post_id": "ca659530-fc5e-4d63-b1e4-1d2def9bbdeb"
       }
     }
   ],
