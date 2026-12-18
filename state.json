@@ -10,7 +10,7 @@
   "free_plan_posts_per_month": 20,
   "posts_used": {
    "2026-11": 20,
-   "2026-12": 16
+   "2026-12": 17
   }
  },
  "zapier_youtube_connection_id": "024e8223-8129-8378-ae74-36264dc05b99",
@@ -1902,12 +1902,17 @@
    "music": "procedural song key 55 bpm 112 (music_library empty)",
    "approval": "pending",
    "youtube": {
-    "status": "pending",
-    "due": "2026-12-18T20:57-03:00"
+    "status": "posted",
+    "due": "2026-12-18T20:57-03:00",
+    "id": "7awp2VGVduc",
+    "url": "https://www.youtube.com/shorts/7awp2VGVduc",
+    "posted_at": "2026-12-18T20:57-03:00",
+    "via": "zapier"
    },
    "tiktok": {
-    "status": "pending",
-    "due": "2026-12-18T23:05-03:00"
+    "status": "scheduled",
+    "due": "2026-12-18T23:05-03:00",
+    "metricool_id": 475304181
    },
    "instagram": {
     "status": "pending",
