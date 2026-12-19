@@ -1930,6 +1930,40 @@
     "ai_label": true,
     "vidiq_post_id": "a67637da-565a-4ffe-905d-d141739aea37"
    }
+  },
+  {
+   "slug": "stoptime",
+   "post_date": "2026-12-19",
+   "type": "rule",
+   "file": "videos/2026-12-19-stoptime.mp4",
+   "file_tiktok": "videos/2026-12-19-stoptime-nomusic.mp4",
+   "title": "WHAT IF you could stop time? ⏸️",
+   "caption": "8:59 AM, you're late, so you press pause. 10 minutes: you leave a tunnel in the rain. One week: 21 pizzas, still hot. One month: you walk on the sea. Year 30: your beard is 4 metres long and the barber is still on pause. (Rule: light and air keep working around you, or you couldn't see or breathe.) Send this to the friend who's always late. What would you do first? 👇",
+   "hashtags": "#whatif #stoptime #mittens #animation #shorts",
+   "place": "rainy town street outside your OFFICE (round clock, red bus in a puddle), PIZZERIA LUNA, the stopped open sea with a breaching whale, a night harbour with fireworks, a mint-green barber shop (new)",
+   "cast": [
+    "THE BOSS (new: bald, grey moustache, 'YOU'RE LA—' … '—TE!' … 'WHO ARE YOU?!', cake on his head)",
+    "BAD TIMING (woman tripping with a birthday cake)",
+    "THE WAITER (new, bill €252)",
+    "THE PIZZA CHEF (new)",
+    "THE SURFER (new)",
+    "THE BARBER (new, stopped mid-yawn)"
+   ],
+   "qa": "render.mjs qa: 6 flags checked by eye, all false alarms (the see-through pause wave passing, the splash and your own beard/barber cape in front of the focus point). qa.py: no issues (35.6 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok). All sheets + 2 fps sheets viewed. Fixed before queueing: white rain that hid the faces, tunnels made clearly person- and cat-shaped, cat tunnel now hidden until the whisper, beard no longer covers your face at frame 0, lamp post blocking Mittens. Native 1080x1920. Mix: voice-over-music 9.0 dB, voice-over-effects 22.4 dB; no-music copy made. 8 upgrades, first at 4.3 s. Known minors: type is 'rule' two days in a row (plan order); the fireworks and barber shots hold for ~2 s with little movement.",
+   "music": "procedural song key 57 bpm 120 (music_library empty)",
+   "approval": "pending",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-19T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-19T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-20T06:35-03:00"
+   }
   }
  ],
  "premise_bank": [
@@ -1964,7 +1998,8 @@
   "vacuum",
   "What if you never cut your nails again?",
   "lights",
-  "moonstreet"
+  "moonstreet",
+  "stoptime"
  ],
  "plan_november": [
   {
@@ -2858,6 +2893,10 @@
   {
    "slug": "moonstreet",
    "place": "your own street of narrow gabled town houses (yellow house with blue shutters = yours): stoop and upstairs window, garage basketball hoop, grandma's pink house with outside stairs and balcony, bus stop + FRUTTA fruit stall, road with a speed bump, the chimney, then the air above the street on a full-moon night (new)"
+  },
+  {
+   "slug": "stoptime",
+   "place": "rainy town street outside your OFFICE (round clock, red bus in a puddle), PIZZERIA LUNA, the stopped open sea with a breaching whale, a night harbour with fireworks, a mint-green barber shop (new)"
   }
  ],
  "cast_log": [
@@ -3103,6 +3142,17 @@
     "fruit seller (new)",
     "bin man (new, 'WOOOO!')",
     "pigeons ('SINCE WHEN?!')"
+   ]
+  },
+  {
+   "slug": "stoptime",
+   "cast": [
+    "THE BOSS (new: bald, grey moustache, 'YOU'RE LA—' … '—TE!' … 'WHO ARE YOU?!', cake on his head)",
+    "BAD TIMING (woman tripping with a birthday cake)",
+    "THE WAITER (new, bill €252)",
+    "THE PIZZA CHEF (new)",
+    "THE SURFER (new)",
+    "THE BARBER (new, stopped mid-yawn)"
    ]
   }
  ],
@@ -3380,7 +3430,9 @@
    "notes": "CLASSIC searched what-if (★★.16), made personal. ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, 30–40 s. ★★.15–18: ≤8-word one-rule title; new place every 2–3 upgrades; Mittens' stare once.",
    "tiktok": true,
    "no_narrator_test": false,
-   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)"
+   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)",
+   "made": "2026-12-19",
+   "note_made": "slug stoptime; title 'WHAT IF you could stop time? ⏸️'; RULE CHANGE told with time jumps, counter = time inside the pause vs. world clock stuck at 8:59:57: rain stops -> your tunnel -> a 2nd, cat-shaped tunnel (stare) -> 21 pizzas -> walking on the sea + whale -> fireworks, year 2 -> year 30, 4 m beard, barber on pause -> 9:00:00 on time, nobody knows you; 35.6 s"
   },
   {
    "post_date": "2026-12-20",

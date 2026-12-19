@@ -1,0 +1,80 @@
+[
+ {
+  "id": "l0",
+  "text": "What if you could stop time?",
+  "key": "stop",
+  "nocap": true,
+  "formula": "Title question word for word (8-word rule: 5 words after 'What if'), spoken from 0 s over the END STATE (you, 30 years older, 4 m beard in the air, stopped puddle wave, cake on the boss), then REWIND. RULE: everything stops except you (and whatever you touch); light and air keep working near you - otherwise you would be blind and could not breathe or move. Mittens turns out to be immune."
+ },
+ {
+  "id": "l1",
+  "text": "You're late for work. So... click.",
+  "key": "click",
+  "speed": 1.15,
+  "formula": "Setup + UPGRADE 1 (4.3 s): the click stops the rain, the bus's puddle wave, the cake and the boss mid-word ('YOU'RE LA-')."
+ },
+ {
+  "id": "l2",
+  "text": "The rain just hangs there. Walk through it, and you leave a tunnel.",
+  "key": "tunnel",
+  "speed": 1.15,
+  "formula": "UPGRADE 2: stopped drops do not fall back behind you, so the drops you push aside leave a hole your shape."
+ },
+ {
+  "id": "l3",
+  "text": "Wait... there's a second tunnel.",
+  "key": "second",
+  "speed": 0.85,
+  "whisper": true,
+  "formula": "UPGRADE 3 + WHISPER (comment moment) + Mittens' STARE (10.4-11.8 s): a cat-shaped tunnel, so Mittens is not paused either."
+ },
+ {
+  "id": "l4",
+  "text": "One week. Twenty-one pizzas. All still hot. The bill never comes.",
+  "key": "pizzas",
+  "speed": 1.15,
+  "formula": "UPGRADE 4 (new place: pizzeria): 3 meals x 7 days = 21 pizzas. Bill 21 x 12 euro = 252 euro, stuck in the waiter's hand. Still hot: heat needs time to leave the pizza. ABSURD-BUT-REAL #1."
+ },
+ {
+  "id": "l5",
+  "text": "One month. No bus, so you walk to the sea. It stopped too. So you walk on it.",
+  "key": "sea",
+  "speed": 1.17,
+  "formula": "UPGRADE 5 (new place: sea): buses are stopped, so you walk 30 km a day (6 h at 5 km/h) x 30 days = 900 km. Water that cannot move cannot flow out from under your feet, so it holds you. Humpback 'up to about 40 tons', 'up to about 60 feet' (NOAA Fisheries, fisheries.noaa.gov/species/humpback-whale). ABSURD-BUT-REAL #2."
+ },
+ {
+  "id": "l6",
+  "text": "Year two. Other side of the planet. The fireworks are still up.",
+  "key": "fireworks",
+  "speed": 1.15,
+  "formula": "UPGRADE 6 (new place: night harbour): 18,000 km / 30 km per day = 600 days = 1.64 years -> year two. Farthest possible point = 40,030/2 = 20,015 km. When it is 9 AM here it is evening on the other side, so a fireworks show can be running. Beard at 2 years about 27 cm."
+ },
+ {
+  "id": "l7",
+  "text": "Year thirty. Only you got older. Your beard is four metres long. The barber? Still on pause.",
+  "key": "four",
+  "speed": 1.13,
+  "formula": "TWIST + UPGRADE 7 (new place: barber): time only stopped for them. 30 x 365.25 days x 0.37 mm = 4.05 m. Rates: 0.35 mm/day for hair (livescience.com/42868) to 0.47 mm/day for beard (biologyinsights.com, citing a 1995 British Journal of Dermatology study) = 3.8 to 5.1 m if it keeps growing and is never cut. Mittens is about 33: the oldest cat ever, Creme Puff, lived 38 years 3 days (Guinness World Records)."
+ },
+ {
+  "id": "l8",
+  "text": "You go home. Click. You're on time!",
+  "key": "time",
+  "speed": 1.12,
+  "formula": "UPGRADE 8 (back on the street): world clock 8:59:57 -> 9:00:00; everything lands at once: rain, wave, cake on the boss, '-TE!'."
+ },
+ {
+  "id": "l9",
+  "text": "And nobody knows who you are.",
+  "key": "nobody",
+  "speed": 1.12,
+  "formula": "Payoff of the opening stake (being late)."
+ },
+ {
+  "id": "l10",
+  "text": "Click. What would you do first?",
+  "key": "first",
+  "speed": 1.15,
+  "formula": "Second click on the bus's rear-wheel wave = the opening frame (loop). Specific answerable question."
+ }
+]
