@@ -1910,9 +1910,12 @@
     "via": "zapier"
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "posted",
     "due": "2026-12-18T23:05-03:00",
-    "metricool_id": 475304181
+    "metricool_id": 475304181,
+    "id": "7720830473437498630",
+    "url": "https://www.tiktok.com/@wild.what.if/video/7720830473437498630",
+    "posted_at": "2026-12-18T23:05-03:00"
    },
    "instagram": {
     "status": "pending",
