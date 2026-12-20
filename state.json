@@ -1969,8 +1969,17 @@
     "posted_at": "2026-12-19T23:05-03:00"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-20T06:35-03:00"
+    "status": "posted",
+    "due": "2026-12-20T06:35-03:00",
+    "id": "18184799932434371",
+    "media_id": "18184799932434371",
+    "shortcode": "DhKmTeDBOF6",
+    "url": "https://www.instagram.com/reel/DhKmTeDBOF6/",
+    "permalink": "https://www.instagram.com/reel/DhKmTeDBOF6/",
+    "posted_at": "2026-12-20T06:38-03:00",
+    "via": "vidiq",
+    "ai_label": true,
+    "vidiq_post_id": "6bd2a1f5-f265-493e-8c84-e68a6d94a179"
    }
   }
  ],
