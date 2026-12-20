@@ -1,0 +1,110 @@
+[
+ {
+  "id": "l0",
+  "text": "What if your skateboard got 10 km/h faster every push?",
+  "say": "What if your skateboard got ten kilometers an hour faster every push?",
+  "key": "push",
+  "nocap": true,
+  "speed": 1.2,
+  "formula": "Title question word for word (8 words after 'What if'), from 0 s over the END STATE (you, Mittens and the popcorn on the board next to the space station), then REWIND. RULE: speed = 10 km/h x number of pushes; every touch of the foot on something counts as a push. You, Mittens and the board are unbreakable (said in the caption)."
+ },
+ {
+  "id": "l1",
+  "text": "Movie night. You're bringing the popcorn.",
+  "key": "popcorn",
+  "speed": 1.15,
+  "formula": "Stake: you bring the popcorn to movie night. Push 1 = 10 km/h = jogging speed.",
+  "y": 1110
+ },
+ {
+  "id": "l2",
+  "text": "Push five. You pass a whole bike race.",
+  "key": "bike",
+  "speed": 1.15,
+  "formula": "UPGRADE 1 (5.3 s): 5 x 10 = 50 km/h. Tour de France average speed about 43 km/h (2025: 42.849; 2026 record 43.3, cyclinguptodate.com / domestiquecycling.com).",
+  "y": 1110
+ },
+ {
+  "id": "l3",
+  "text": "Push sixteen. New world record. And a speeding ticket.",
+  "key": "ticket",
+  "speed": 1.15,
+  "formula": "UPGRADE 2+3: 16 x 10 = 160 km/h > 151.83 km/h, fastest skateboard speed downhill standing, Diego Poncelet, 22 Sep 2026 (guinnessworldrecords.com, 15 Oct 2026; old record 146.73). Speed limit 130 km/h = common motorway limit (Italy, France, Argentina) -> ticket.",
+  "y": 1110
+ },
+ {
+  "id": "l4",
+  "text": "Push twenty. Skydiving speed. So you skydive. Sideways.",
+  "key": "sideways",
+  "speed": 1.12,
+  "formula": "UPGRADE 4: 200 km/h = about belly-to-earth skydiver terminal velocity. Drag on you = 0.5 x 1.2 x 55.6^2 x CdA 0.5-0.7 = 930-1,300 N vs weight 70 x 9.81 = 687 N, so you can lie on the wind: lean = atan(drag/weight) = 53-62 deg (on screen 53). ABSURD-BUT-REAL #1.",
+  "y": 1600
+ },
+ {
+  "id": "l5",
+  "text": "You put a foot down to brake.",
+  "key": "brake",
+  "speed": 1.12,
+  "formula": "TWIST: braking with the foot...",
+  "y": 1640
+ },
+ {
+  "id": "l5b",
+  "text": "THAT'S A PUSH!",
+  "say": "That's a push!",
+  "key": "push",
+  "speed": 1.15,
+  "shout": true,
+  "formula": "UPGRADE 5 + SHOUT (comment moment) + boom zoom: the foot touched the road, so it counts as push 21 = 210 km/h; the panicked taps make 33.",
+  "y": 1500
+ },
+ {
+  "id": "l6",
+  "text": "Push thirty-three. Bye, bullet train.",
+  "key": "bullet",
+  "speed": 1.12,
+  "formula": "UPGRADE 6 (new place): 330 km/h > 320 km/h, top speed of the Hayabusa (E5) bullet train (Japan Times 17 Mar 2013; JR East).",
+  "y": 1170
+ },
+ {
+  "id": "l7",
+  "text": "Push one twenty-four. You break the sound barrier. And every sandcastle.",
+  "key": "sandcastle",
+  "speed": 1.15,
+  "formula": "UPGRADE 7 (new place: beach): 1,240 km/h > 1,235 km/h = 343.2 m/s x 3.6, speed of sound at 20 C. Nothing is heard until you have passed, then the boom. Strong low sonic booms break windows; a loose sandcastle goes first. ABSURD-BUT-REAL #2.",
+  "y": 1170
+ },
+ {
+  "id": "l8",
+  "text": "Push two-oh-five. The air hits 180 degrees. Popcorn's ready.",
+  "say": "Push two oh five. The air hits one hundred eighty degrees. Popcorn's ready.",
+  "key": "180",
+  "speed": 1.15,
+  "formula": "UPGRADE 8 (new place: desert): stagnation temperature T = T0(1+0.2 M^2); T0 = 293 K, M = 2050/1235.5 = 1.659 -> 454 K = 181 C. Popcorn pops at about 180 C (Virot & Ponomarenko 2015, J. R. Soc. Interface, PMC4345489). ABSURD-BUT-REAL #3 -> Mittens' STARE.",
+  "y": 1090
+ },
+ {
+  "id": "l9",
+  "text": "Push twenty-nine hundred. The ground curves away. Now you're in orbit.",
+  "key": "orbit",
+  "speed": 1.15,
+  "formula": "UPGRADE 9: circular orbit speed at ground level = sqrt(398,600/6,371) = 7.91 km/s = 28,475 km/h, about push 2,848. At 29,000 km/h (8.06 km/s) the path rises to about 490 km (vis-viva: a = 6,618 km), past the station's ~400 km. Air ignored.",
+  "y": 1600
+ },
+ {
+  "id": "l10",
+  "text": "Your foot taps the space station. That's a push.",
+  "key": "push",
+  "speed": 1.12,
+  "formula": "UPGRADE 10: callback to the twist, the foot touches the station = push 2,901. Station height about 400 km.",
+  "y": 1600
+ },
+ {
+  "id": "l11",
+  "text": "How many pushes would you do?",
+  "key": "many",
+  "speed": 1.12,
+  "formula": "Specific answerable question; the foot keeps tapping, so the counter climbs to the last frame (2,907).",
+  "y": 1600
+ }
+]

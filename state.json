@@ -1981,6 +1981,41 @@
     "ai_label": true,
     "vidiq_post_id": "6bd2a1f5-f265-493e-8c84-e68a6d94a179"
    }
+  },
+  {
+   "slug": "skateboard",
+   "post_date": "2026-12-20",
+   "type": "race",
+   "file": "videos/2026-12-20-skateboard.mp4",
+   "file_tiktok": "videos/2026-12-20-skateboard-nomusic.mp4",
+   "title": "WHAT IF your skateboard got 10 km/h faster every push? 🛹",
+   "caption": "Push 5: you pass a bike race. Push 16: world record, and a speeding ticket. Push 20: you try to brake with your foot. That's a push. Push 205: the air cooks your popcorn. Push 2,900: you're in orbit. (Rule: you, Mittens and the board are unbreakable.) Send this to the friend who never wears a helmet. How many pushes would you do? 👇",
+   "hashtags": "#whatif #skateboard #mittens #animation #shorts",
+   "place": "your town's main street during a bike race, a motorway, a red suspension bridge over the sea, a railway through green fields, a beach with a sandcastle contest, an orange desert at sunset, orbit next to the space station (new)",
+   "cast": [
+    "THE BIKE RACERS (new, 'HEY! NO FAIR!')",
+    "THE TRAFFIC COP (new, speed-camera photo)",
+    "TRAIN FILMER (new, 'THIS IS CONTENT!')",
+    "SANDCASTLE CHAMPION (new, 'MY CASTLE!!')",
+    "ASTRONAUT (doing the Scuba Dance, 'IS THAT POPCORN?!')"
+   ],
+   "duration_s": 37.6,
+   "upgrades": 10,
+   "qa": "render.mjs qa: 3 focus_hidden flags checked by eye, no real problems (your arm in front of your head, the see-through heat shield and shock cone). qa.py: no issues (37.6 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok). All sheets viewed, plus a 2.5 fps draft sheet. Fixed before rendering: black frames from the heat-shield shader, empty spot where the cop stands, popcorn covering your face, white speed lines crossing the lens, Earth all white. Native 1080x1920. Mix: voice-over-music 9.0 dB, voice-over-effects 16.1 dB; no-music copy made. Known minors: Mittens is only in the round cam (not in the scene) during the sandcastle shot; about 0.3 s of white cloud hides the cut to space; air is ignored in the orbit step.",
+   "music": "procedural song key 60 bpm 126 (music_library empty)",
+   "approval": "pending",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-20T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-20T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-21T06:35-03:00"
+   }
   }
  ],
  "premise_bank": [
@@ -2016,7 +2051,8 @@
   "What if you never cut your nails again?",
   "lights",
   "moonstreet",
-  "stoptime"
+  "stoptime",
+  "skateboard"
  ],
  "plan_november": [
   {
@@ -2914,6 +2950,10 @@
   {
    "slug": "stoptime",
    "place": "rainy town street outside your OFFICE (round clock, red bus in a puddle), PIZZERIA LUNA, the stopped open sea with a breaching whale, a night harbour with fireworks, a mint-green barber shop (new)"
+  },
+  {
+   "slug": "skateboard",
+   "place": "your town's main street during a bike race, a motorway, a red suspension bridge over the sea, a railway through green fields, a beach with a sandcastle contest, an orange desert at sunset, orbit next to the space station (new)"
   }
  ],
  "cast_log": [
@@ -3170,6 +3210,16 @@
     "THE PIZZA CHEF (new)",
     "THE SURFER (new)",
     "THE BARBER (new, stopped mid-yawn)"
+   ]
+  },
+  {
+   "slug": "skateboard",
+   "cast": [
+    "THE BIKE RACERS (new, 'HEY! NO FAIR!')",
+    "THE TRAFFIC COP (new, speed-camera photo)",
+    "TRAIN FILMER (new, 'THIS IS CONTENT!')",
+    "SANDCASTLE CHAMPION (new, 'MY CASTLE!!')",
+    "ASTRONAUT (doing the Scuba Dance, 'IS THAT POPCORN?!')"
    ]
   }
  ],
@@ -3460,7 +3510,9 @@
    "notes": "TYPE RACE. RACE: bike, car, cheetah, bullet train, plane; wheels and wind effects real; the helmet joke. Not a doubling. Personal, physical topic (★★.2). Open on the craziest end state, then REWIND (★★.1). 30-40 s. Big word-by-word captions. At least 7 visible upgrades, its own counter big at the top centre, 2 absurd-but-real moments, one comment moment, Mittens, a send-to-a-friend angle. ★★.14: every step must be caused by the premise. Check every number before scripting. ★★.15–18: ≤8-word one-rule title; new place every 2–3 upgrades; Mittens' stare once.",
    "tiktok": true,
    "no_narrator_test": false,
-   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)"
+   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)",
+   "made": "2026-12-20",
+   "note_made": "slug skateboard; RACE, counter PUSH n / 10n km/h; popcorn for movie night: bike race (5) -> world record + speeding ticket (16) -> lying on the wind (20) -> braking foot counts as a push (21, shout) -> bullet train (33) -> sonic boom vs sandcastles (124) -> air pops the popcorn, Mittens' stare (205) -> orbit (2,900) -> foot taps the space station (2,901); 37.6 s"
   },
   {
    "post_date": "2026-12-21",

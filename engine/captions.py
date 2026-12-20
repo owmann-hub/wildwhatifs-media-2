@@ -6,6 +6,7 @@ _L = json.load(open(f'scripts/{name}.json'))
 lines = {L['id']: L['text'] for L in _L}
 keys = {L['id']: re.sub(r'[^a-z0-9-]', '', L.get('key', '').lower()) for L in _L}
 nocap = {L['id'] for L in _L if L.get('nocap')}
+ypos = {L['id']: L['y'] for L in _L if 'y' in L}  # optional per-line caption height, so captions never cover a face
 if name == 'sneeze': lines['pay'] = 'And somewhere, very far away, someone whispers...'
 cue = json.load(open(f'scripts/{name}_cue.json'))
 def ts(t): h=int(t//3600); m=int(t%3600//60); s=t%60; return f"{h}:{m:02d}:{s:05.2f}"
@@ -52,7 +53,7 @@ for e in cue['events']:
             iskey = re.sub(r'[^a-z0-9-]', '', wd.lower()) == keys[lid]; color = '&H003FD2FF&' if iskey else '&H00FFFFFF&'; big = 130 if iskey else 100
         else:
             color = '&H003FD2FF&' if i % 3 == 0 else '&H00FFFFFF&'; big = 100
-        ev.append(f"Dialogue: 0,{ts(st)},{ts(en)},W,,0,0,0,,{{\\pos(540,{Y})\\c{color}\\fscx{int(big*0.7)}\\fscy{int(big*0.7)}\\t(0,90,\\fscx{int(big*1.08)}\\fscy{int(big*1.08)})\\t(90,160,\\fscx{big}\\fscy{big})}}{clean}")
+        ev.append(f"Dialogue: 0,{ts(st)},{ts(en)},W,,0,0,0,,{{\\pos(540,{ypos.get(lid, Y)})\\c{color}\\fscx{int(big*0.7)}\\fscy{int(big*0.7)}\\t(0,90,\\fscx{int(big*1.08)}\\fscy{int(big*1.08)})\\t(90,160,\\fscx{big}\\fscy{big})}}{clean}")
         t += d_word + d_pause
 open(f'out/{name}.ass', 'w').write(hdr + '\n'.join(ev) + '\n')
 print(name, len(ev), 'words')
