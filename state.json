@@ -3319,9 +3319,9 @@
   }
  ],
  "watchlist_last": {
-  "date": "2026-12-14",
-  "platform": "tiktok",
-  "handle": "polystoriesdaily"
+  "date": "2026-12-21",
+  "platform": "instagram",
+  "handle": "whatifpov"
  },
  "plan_december": [
   {
@@ -3962,6 +3962,140 @@
     "Give Mittens one repeating gag/catchphrase moment in every video (polystoriesdaily's 'bomboclat' pattern drives shares), and consider a one-off 50-60 s test since YouTube watch % stays 77-79% at 35 s - owner's call, STANDARD caps at 40 s."
    ],
    "vidiq_credits_left": 95
+  },
+  {
+   "date": "2026-12-21",
+   "week": "posts of 2026-12-14..2026-12-20 (chocolate, nails, burp, lights, moonstreet, stoptime, skateboard; vacuum finals noted)",
+   "instagram": {
+    "source": "vidIQ instagram_my_post_analytics (5 credits)",
+    "total_views_7": 7886,
+    "prev_week_views": 9342,
+    "per_reel": {
+     "chocolate": [
+      1612,
+      "36s",
+      53.4
+     ],
+     "nails": [
+      1932,
+      "37s",
+      59.5
+     ],
+     "burp": [
+      188,
+      "38s",
+      30.1
+     ],
+     "lights": [
+      193,
+      "37s",
+      43.5
+     ],
+     "moonstreet": [
+      1641,
+      "37s",
+      40.2
+     ],
+     "stoptime": [
+      479,
+      "35s",
+      50.2
+     ],
+     "skateboard": [
+      1841,
+      "37s",
+      51.1,
+      "<1 day old"
+     ]
+    },
+    "per_reel_format": "[views, length, avg watched %]",
+    "vacuum_final": [
+     182,
+     "38s",
+     36.7
+    ],
+    "best": "nails 1,932 (59.5% watched, 29.7% skip, 2 shares); skateboard 1,841 in under a day",
+    "worst": "burp 188 (30.1% watched, lowest ever) and lights 193 - neither got a push; stoptime 479",
+    "note": "3 of 7 Reels stuck under 500 (last week 2 of 7); comments 0 on every Reel again; moonstreet 43% skip"
+   },
+   "tiktok": {
+    "source": "Metricool (free); stoptime and skateboard not in Metricool yet",
+    "total_views_5_posts": 1867,
+    "avg_per_post": 373,
+    "prev_week_avg_per_post": 381,
+    "per_post": {
+     "chocolate": 391,
+     "nails": 427,
+     "burp": 384,
+     "lights": 273,
+     "moonstreet": 392,
+     "stoptime": "missing",
+     "skateboard": "missing"
+    },
+    "vacuum_final": 395,
+    "best": "nails 427",
+    "worst": "lights 273",
+    "note": "flat vs last week; 0 shares, 0 comments on all"
+   },
+   "youtube": {
+    "source": "vidIQ channel_analytics by video (5 credits), window Dec 7-21",
+    "total_views_6": 6996,
+    "prev_week_views": 6567,
+    "per_video": {
+     "chocolate": [
+      1059,
+      "108.5%",
+      "+1 sub"
+     ],
+     "nails": [
+      1544,
+      "76.3%",
+      "+3 subs"
+     ],
+     "burp": [
+      1264,
+      "60.6%",
+      "+3 subs"
+     ],
+     "lights": [
+      1100,
+      "124.5% (loops)",
+      "+2 subs"
+     ],
+     "moonstreet": [
+      1156,
+      "76.6%"
+     ],
+     "stoptime": [
+      873,
+      "80.3%",
+      "+3 subs",
+      "2 days old"
+     ],
+     "skateboard": [
+      "n/a",
+      "<1 day"
+     ]
+    },
+    "per_video_format": "[views, avg view %]",
+    "vacuum_final": [
+     1063,
+     "60.6%"
+    ],
+    "best": "nails 1,544 views, +3 subs",
+    "worst": "stoptime 873 (young); among settled ones chocolate 1,059",
+    "note": "+7% views; 12 subs from 6 videos; 0 shares on every video"
+   },
+   "other_channels": {
+    "trending_scan": "what-if Shorts since Dec 14 by VPH are mostly fandom (JJK, Marvel, cars) and very short: 'What If He FARTED?!' 14 s 3.2M; 'What If You Broke Thor's Hammer?' 22 s 828K; 'what if your ears didn't exist?' 24 s (Josvi, body premise again); 'What If Australia's Kangaroos Invaded Jamaica?' 15 s (vt.physics). Winners this week are 14-30 s.",
+    "watchlist": "instagram whatifpov: stopped 45-56 s 'What if...' explainers (2-7K plays) and switched to 21-27 s 3D dark-comedy 'When...' skits about everyday annoyances; 'When A Kid Kicks Your Seat On An 11-Hour Flight' (24 s) hit 548K plays / 25K likes, other skits 1.5-4.7K."
+   },
+   "suggestions": [
+    "Lean harder into body/'you never...' premises: nails won on all three platforms (and chocolate/nosleep/phoneheavy before it). Sound/brightness escalations (burp in dB, lights in lux) flopped on Instagram and TikTok - the numbers are abstract and nothing visibly changes on YOU.",
+    "Try one relatable-annoyance what-if (e.g. a seat-kicker or a loud phone-talker getting 2x stronger every time) - whatifpov's 548K hit is that annoyance, and trending what-ifs are 14-30 s; keep ours at the 30 s floor of the standard and cut the slowest step.",
+    "Comments are still 0 everywhere and shares near 0: make the last line a pick-a-side or 'how long would YOU last?' question shown on screen, and check that the comment moment (stare/shout) lands in the first half, not only at the end."
+   ],
+   "vidiq_credits_left": 60
   }
  ],
  "approval_rule": "New items get approval 'pending'. Owner replies ok → 'approved'. Posting at 20:57 posts 'approved' or 'pending'; never 'changes_requested' or hold:true (see PIPELINE.md).",
