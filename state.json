@@ -2073,8 +2073,10 @@
     "posted_at": "2026-12-21T23:05-03:00"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-22T06:35-03:00"
+    "status": "manual_requested",
+    "due": "2026-12-22T06:35-03:00",
+    "error": "error: vidiq_instagram_publish_reel is no longer offered by the vidIQ connector (not in its tool list after refresh, 2026-12-22 06:36 -03)",
+    "manual_requested_at": "2026-12-22T06:40-03:00"
    }
   }
  ],
