@@ -1,0 +1,95 @@
+[
+ {
+  "id": "l0",
+  "text": "What if your voice was as loud as a jet?",
+  "key": "jet",
+  "nocap": true,
+  "speed": 1.15,
+  "formula": "Title question word for word (8 words after 'What if', one rule), spoken from 0 s over the END STATE: karaoke night on the town square, you sing one note, sound rings roll over the whole town and people on every balcony sing back; Mittens on the speaker in ear defenders. Then REWIND. Counter = WORD n (words you've said today); sub line = the clock (RULE CHANGE for one day)."
+ },
+ {
+  "id": "l1",
+  "text": "Talking: sixty decibels. You: a hundred forty.",
+  "key": "forty",
+  "speed": 1.2,
+  "formula": "Reality first. MSD Manual sound-level table (https://www.msdmanuals.com/professional/multimedia/table/sound-levels): 60 dB 'Normal conversation'; 140 dB 'Gun muzzle blast, jet engine (noise causes pain...)'. So your voice = normal talking + 80 dB (10^8 = 100 million times the sound power).",
+  "y": 1600
+ },
+ {
+  "id": "l2",
+  "text": "Word one. Morning! The whole building wakes up.",
+  "key": "building",
+  "speed": 1.15,
+  "formula": "UPGRADE 1: 140 dB at 1 m; level falls 6 dB per doubling of distance (inverse square: L(r) = 140 - 20 log10(r)). Across a 4-storey block (~15 m) every flat gets 140 - 20log10(15) = 116 dB, minus ~30 dB for walls/windows = ~86 dB inside: louder than an alarm clock (~80 dB). Lights go on in every window, neighbours lean out.",
+  "y": 1123
+ },
+ {
+  "id": "l3",
+  "text": "Word four. Your flatmate eats breakfast in ear defenders.",
+  "key": "defenders",
+  "speed": 1.12,
+  "formula": "UPGRADE 2 (absurd-but-real #1): at 10 m your voice is still 140 - 20 = 120 dB; at the breakfast table (1 m) 140 dB, which the MSD table says 'causes pain and even brief exposure injures unprotected ears'. CDC: noise above 120 dB can cause immediate harm to the ears. So anyone near you needs ear protection; your flatmate wears orange airport-style ear muffs, Mittens' ears go flat.",
+  "y": 1640
+ },
+ {
+  "id": "l4",
+  "text": "Word thirty. You call your mum. She hears you twice.",
+  "key": "twice",
+  "speed": 1.12,
+  "formula": "UPGRADE 3 (new place: the street + mum's house, absurd-but-real #2): mum lives 2 km away. Phone audio arrives in well under 1 s; your real voice through the air takes 2000 m / 343 m/s = 5.8 s. Its level there: 140 - 20log10(2000) = 74 dB, minus air absorption (~3-5 dB/km at 0.5-1 kHz, ISO 9613-1) = ~64-68 dB = normal conversation (60 dB). So she hears 'Hi Mum!' on the phone, then ~6 s later through her window."
+ },
+ {
+  "id": "l5",
+  "text": "Word nine hundred. The library.",
+  "key": "library",
+  "speed": 1.12,
+  "formula": "UPGRADE 4 setup (new place: the library). Word count: Mehl et al. 2007, Science 317:82, 'Are women really more talkative than men?': ~16,000 words a day on average (women 16,215, men 15,669). 900 words by late morning."
+ },
+ {
+  "id": "l5w",
+  "text": "You... whisper...",
+  "say": "You... whisper...",
+  "key": "whisper",
+  "speed": 0.72,
+  "whisper": true,
+  "formula": "COMMENT MOMENT (★.11 whisper): narrator line slow, -8 dB, high-passed, breathy.",
+  "y": 1560
+ },
+ {
+  "id": "l5c",
+  "text": "Still louder than a chainsaw.",
+  "key": "chainsaw",
+  "speed": 1.12,
+  "formula": "UPGRADE 4: whisper 30 dB (MSD 'Whisper, quiet library') + 80 dB = 110 dB > 100 dB chain saw (MSD '100 Chain saw, pneumatic drill'). Every reader jumps, a book tower falls, the librarian raises a QUIET sign."
+ },
+ {
+  "id": "l6",
+  "text": "Word two thousand. Every dog in town answers.",
+  "key": "dog",
+  "speed": 1.12,
+  "formula": "UPGRADE 5 + HALFWAY TWIST (new place: the park): your normal voice stays at normal-conversation level (60 dB) out to ~3 km: 140 - 20log10(3000) = 70 dB, minus ~10 dB air absorption = ~60 dB. Dogs commonly howl back at loud far sounds like sirens, so every dog within 3 km howls and runs to the park."
+ },
+ {
+  "id": "l7",
+  "text": "Word six thousand. Taxi! Every taxi in town stops.",
+  "key": "taxi",
+  "speed": 1.12,
+  "formula": "UPGRADE 6 (new place: the main street): a shouted 'Taxi!' (shouting is louder than talking, so it carries even further than the 3 km above) reaches every taxi driver in town; they all stop for you: a jam of taxis. -> Mittens' STARE."
+ },
+ {
+  "id": "l8",
+  "text": "Word sixteen thousand. Karaoke. The whole town sings back.",
+  "key": "town",
+  "speed": 1.12,
+  "formula": "UPGRADE 7 (biggest, new place: night, the town square then the town from above): 16,000 = an average day's words (Mehl et al. 2007). Singing at karaoke is louder than talking, so the whole town (3 km+) hears every note; people on every balcony sing along.",
+  "y": 1580
+ },
+ {
+  "id": "l9",
+  "text": "Who's the loudest friend you know?",
+  "key": "loudest",
+  "speed": 1.12,
+  "formula": "Specific answerable question + send-to-a-friend angle (caption: send this to your loudest friend). Rings keep rolling over the town and the counter keeps climbing to the last frame (loop to frame 0).",
+  "y": 1123
+ }
+]

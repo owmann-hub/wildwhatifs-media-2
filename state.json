@@ -2078,6 +2078,44 @@
     "error": "error: vidiq_instagram_publish_reel is no longer offered by the vidIQ connector (not in its tool list after refresh, 2026-12-22 06:36 -03)",
     "manual_requested_at": "2026-12-22T06:40-03:00"
    }
+  },
+  {
+   "slug": "voice",
+   "post_date": "2026-12-22",
+   "type": "rule",
+   "file": "videos/2026-12-22-voice.mp4",
+   "file_tiktok": "videos/2026-12-22-voice-nomusic.mp4",
+   "title": "WHAT IF your voice was as loud as a jet? ✈️",
+   "caption": "Word 1: 'Morning!' and the whole building wakes up. Word 4: your flatmate eats breakfast in ear defenders. Word 30: mum hears you twice, once on the phone and once 6 seconds later through her window. Your whisper? Louder than a chainsaw. Send this to your loudest friend. Who's the loudest friend you know? 👇",
+   "hashtags": "#whatif #loud #mittens #animation #shorts",
+   "place": "your kitchen at breakfast (mint walls, KARAOKE 8 PM flyer), your yellow 4-storey block from the street, mum's pink house with a balcony across town, the town library (SILENCE PLEASE), the park with a fountain, the main street full of taxis, and karaoke on the town square at sunset with the whole town on its balconies (new)",
+   "cast": [
+    "THE FLATMATE (new: eats breakfast in orange airport ear defenders)",
+    "THE NEIGHBOURS (new: 'WHAT?!' / 'IT'S 7 AM!')",
+    "MUM (new: 'HELLO, DEAR!' ... '...AND AGAIN?!')",
+    "THE LIBRARIAN (new: 'SHHH!', QUIET! sign)",
+    "THE TEEN READER (new: 'IT'S GIVING JET ENGINE' = trend nod)",
+    "THE DOGS OF THE TOWN (new, howling)",
+    "THE TAXI DRIVERS (new)",
+    "THE TOWN CHOIR (new, sings back from every balcony)"
+   ],
+   "duration_s": 37.0,
+   "upgrades": 7,
+   "qa": "render.mjs qa: 2 ranges, both checked: 6.5 s focus 'hidden' by a transparent sound ring (false alarm); 20-21.5 s hero off-screen in the library wide shot -> fixed (camera moved, re-probed). qa.py: no issues (37.0 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok) for both files. All 3 sheets viewed plus ~60 draft stills incl. frame 0.1 s (karaoke stage at sunset, sound rings rolling over the square, crowd + balcony singers, title + WORD 16,6xx) and the first reward (MORNING! at 6.0 s, neighbours out of the windows by 7 s). Fixed before/after rendering: invisible sound rings (now cartoon rings facing the camera), mum shot looking at the wall, mirrored QUIET sign, giant dogs, frame 0 too far away, captions covering the flatmate's and Mittens' faces (moved down). Mix: voice-over-music 9.0 dB, voice-over-effects 15.5 dB; no-music copy made. 7 upgrades (building wakes, ear defenders, mum hears twice, whisper > chainsaw, every dog howls, every taxi stops, the whole town sings back), whisper comment moment + boom (books fall), Mittens' stare after the taxis. Known minors: first reward at ~6 s (not 5 s); the hero is small in the taxi and aerial shots; the sound ring reaching mum is subtle (huge, passes the camera); karaoke sign text is cut at the edges in the close stage shot.",
+   "music": "procedural song key 55 bpm 118 (music_library empty)",
+   "approval": "pending",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-22T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-22T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-23T06:35-03:00"
+   }
   }
  ],
  "premise_bank": [
@@ -2115,7 +2153,8 @@
   "moonstreet",
   "stoptime",
   "skateboard",
-  "snowfight"
+  "snowfight",
+  "voice"
  ],
  "plan_november": [
   {
@@ -3021,6 +3060,10 @@
   {
    "slug": "snowfight",
    "place": "your snowy front yard and half-shovelled driveway facing the neighbours' kids across the street, the whole street with a city snowplow, the rooftops of your row, the same yards at night with frozen ice forts, and the whole town from above with all its snow in two 40 m snow forts (new)"
+  },
+  {
+   "slug": "voice",
+   "place": "your kitchen at breakfast (mint walls, KARAOKE 8 PM flyer), your yellow 4-storey block from the street, mum's pink house with a balcony across town, the town library (SILENCE PLEASE), the park with a fountain, the main street full of taxis, and karaoke on the town square at sunset with the whole town on its balconies (new)"
   }
  ],
  "cast_log": [
@@ -3297,6 +3340,19 @@
     "THE STREET TEAMS (new: 'TEAM YOU!' / 'TEAM KIDS!' / 'WE'RE OUT!')",
     "ROOF GRANDMA (new: shovels her roof for ammo, 'FOR THE KIDS!')",
     "THE TEEN FILMER (new, on a roof: 'CHAT, IS THIS REAL?' = trend nod)"
+   ]
+  },
+  {
+   "slug": "voice",
+   "cast": [
+    "THE FLATMATE (new: eats breakfast in orange airport ear defenders)",
+    "THE NEIGHBOURS (new: 'WHAT?!' / 'IT'S 7 AM!')",
+    "MUM (new: 'HELLO, DEAR!' ... '...AND AGAIN?!')",
+    "THE LIBRARIAN (new: 'SHHH!', QUIET! sign)",
+    "THE TEEN READER (new: 'IT'S GIVING JET ENGINE' = trend nod)",
+    "THE DOGS OF THE TOWN (new, howling)",
+    "THE TAXI DRIVERS (new)",
+    "THE TOWN CHOIR (new, sings back from every balcony)"
    ]
   }
  ],
@@ -3613,7 +3669,9 @@
    "notes": "TYPE RULE. RULE CHANGE, clock counter; ~140 dB at close range (check); whispering at breakfast, phone calls, the library, the singing contest. Mittens' ears flat all day. Personal, physical topic (★★.2). Open on the craziest end state, then REWIND (★★.1). 30-40 s. Big word-by-word captions. At least 7 visible upgrades, its own counter big at the top centre, 2 absurd-but-real moments, one comment moment, Mittens, a send-to-a-friend angle. ★★.14: every step must be caused by the premise. Check every number before scripting. ★★.15–18: ≤8-word one-rule title; new place every 2–3 upgrades; Mittens' stare once.",
    "tiktok": true,
    "no_narrator_test": false,
-   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)"
+   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)",
+   "made": "2026-12-22",
+   "note_made": "slug voice; title 'WHAT IF your voice was as loud as a jet? ✈️'; RULE CHANGE for one day, counter WORD n (words said today, avg day 16,000) + clock; your voice = 140 dB (normal talking 60 dB). Kitchen MORNING! -> the block wakes -> flatmate in ear defenders -> mum hears you twice (phone, then 6 s later through the air) -> library whisper (comment moment) = louder than a chainsaw -> every dog howls -> TAXI! every taxi stops (Mittens' stare) -> karaoke, the whole town sings back. Different from the Dec 16 burp video: no dB ladder, the level stays the same and the story is distance + people's reactions."
   },
   {
    "post_date": "2026-12-23",
