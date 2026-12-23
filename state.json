@@ -2119,8 +2119,11 @@
         "manual_requested_at": "2026-12-22T23:36-03:00"
       },
       "instagram": {
-        "status": "pending",
-        "due": "2026-12-23T06:35-03:00"
+        "status": "manual_requested",
+        "due": "2026-12-23T06:35-03:00",
+        "error": "error: vidiq_instagram_publish_reel still not offered by the vidIQ connector (2026-12-23 06:36 -03). Fallback vidIQ draft created (postId 718e36dd-f185-42e1-8f27-970b16b1f4df, revision 7eea15a9, AI label on, uploadId 8b9f3b88-a1ac-4570-9861-111c20b70430) but vidiq_social_post_publish requires the owner's live approval of the draft, so not published",
+        "vidiq_draft_postId": "718e36dd-f185-42e1-8f27-970b16b1f4df",
+        "manual_requested_at": "2026-12-23T06:40-03:00"
       }
     }
   ],
