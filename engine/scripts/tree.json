@@ -1,0 +1,90 @@
+[
+ {
+  "id": "l0",
+  "text": "What if a tree grew in your bedroom?",
+  "key": "tree",
+  "nocap": true,
+  "speed": 1.15,
+  "formula": "Title question word for word (6 words after 'What if', one rule), spoken from 0 s over the END STATE: year 10, a 15 m princess tree bursting out of your bedroom window above the roof, violet flowers, its seeds blowing over the street and little trees sprouting in every garden; Mittens on a branch, you at the window. Then REWIND. Counter = TREE AGE (the thing the premise is about) + its height."
+ },
+ {
+  "id": "l1",
+  "text": "The fastest kind grows almost five metres a year.",
+  "key": "five",
+  "speed": 1.15,
+  "formula": "Reality first. Princess tree / royal paulownia (Paulownia tomentosa): 'grows very rapidly (up to 15 ft. a year)' - University of Tennessee AgResearch, https://taes.tennessee.edu/recs/forestry/plants-princesstree.htm ; NC State Extension: 'It grows rapidly, adding 15 feet each year to reach a mature height of 50 feet ... in just 10 years', https://plants.ces.ncsu.edu/plants/all/paulownia-tomentosa/ . 15 ft = 4.57 m = 'almost five metres'.",
+  "y": 1300
+ },
+ {
+  "id": "l2",
+  "text": "Day one. A seed blows into your plant pot.",
+  "key": "seed",
+  "speed": 1.12,
+  "formula": "USDA Forest Service Silvics of North America, royal paulownia (https://research.fs.usda.gov/silvics/royal-paulownia): seeds are 'tiny, flat, winged' (~0.17 mg) and spread by wind ('wind dissemination occurs easily'); 'light is required for germination' -> it sprouts in the pot on your sunny windowsill.",
+  "y": 1300
+ },
+ {
+  "id": "l3",
+  "text": "Month four. One leaf is as big as your pillow.",
+  "key": "pillow",
+  "speed": 1.12,
+  "formula": "UPGRADE 1 (absurd-but-real #1): UT AgResearch: 'The large leaves (5 to 26 inches long)'. 26 in = 66 cm; a standard pillow is 51 x 66 cm (20 x 26 in). Height at 4.57 m/yr x 4/12 = 1.5 m (taller than your bed); the leaf lies over your pillow while you sleep.",
+  "y": 1300
+ },
+ {
+  "id": "l4",
+  "text": "Month seven. It wants sunlight, so it grows out your window.",
+  "key": "window",
+  "speed": 1.12,
+  "formula": "UPGRADE 2 (new place: your house from the street): 4.57 x 7/12 = 2.7 m > a 2.5 m ceiling; USDA Silvics: 'Seedlings are very intolerant of shade', so it bends toward the light (phototropism) and out of the open window. The pot cracks.",
+  "y": 1100
+ },
+ {
+  "id": "l5",
+  "text": "Month nine. Mittens moves out of your bed, into the tree.",
+  "key": "tree",
+  "speed": 1.12,
+  "formula": "UPGRADE 3: 4.57 x 9/12 = 3.4 m; cats climb trees and sleep up high. Mittens' bed in the branches; your window can't close any more.",
+  "y": 1100
+ },
+ {
+  "id": "l6",
+  "text": "Year one. Autumn. You rake... your bedroom.",
+  "key": "bedroom",
+  "speed": 1.1,
+  "formula": "UPGRADE 4 + HALFWAY TWIST (new place: the bedroom in autumn; absurd-but-real #2): royal paulownia is deciduous, so in autumn every giant leaf (up to 66 cm) drops, most of the crown that is inside / over the window falls into your room. Height 4.57 m. The tree is bare, then a second, bigger climb in spring. Trend nod: the kid at the window: 'FINALLY TOUCHING GRASS'.",
+  "y": 1300
+ },
+ {
+  "id": "l7",
+  "text": "Year two. It's taller than your house.",
+  "key": "house",
+  "speed": 1.12,
+  "formula": "UPGRADE 5 (new place: the street, wide): 2 x 4.57 = 9.1 m above your ground-floor bedroom; a two-storey house to the ridge is ~8 m. Leaves back, bigger crown.",
+  "y": 1300
+ },
+ {
+  "id": "l8",
+  "text": "Year six. Its roots pop up new trees next door.",
+  "key": "next",
+  "speed": 1.12,
+  "formula": "UPGRADE 6 (new place: the neighbour's garden): the roots broke out of the pot into the ground under the floor (year 1). NC State: 'it will send up shoots from along the roots, many feet out from the original tree'; USDA: 'Royal paulownia roots sprout easily' and 'it generally has a shallow root system'. Height: growth slows; NC State gives 50 ft (15 m) by year 10, so ~12 m at year 6 (used on the counter).",
+  "y": 1300
+ },
+ {
+  "id": "l9",
+  "text": "Year ten. Twenty million seeds. The whole town sprouts.",
+  "key": "sprouts",
+  "speed": 1.12,
+  "formula": "UPGRADE 7 (biggest, new place: the town from above): USDA Silvics: 'Royal paulownia trees start bearing seed after 8 to 10 years' and 'a large tree may produce as many as 20 million seeds a year'; flowers 'violet or blue' in April-May; seeds spread by wind. Height 15 m at 10 years (NC State: 50 ft in 10 years). Seedlings come up in gardens all over town -> Mittens' STARE.",
+  "y": 1300
+ },
+ {
+  "id": "l10",
+  "text": "Would you cut it down, or move into it?",
+  "key": "move",
+  "speed": 1.12,
+  "formula": "Specific answerable question (cut it down or move in) + send-to-a-friend angle (caption: send this to the friend whose room is already a jungle). Seeds keep blowing, sprouts keep growing and the age counter keeps ticking to the last frame (loop to frame 0).",
+  "y": 1300
+ }
+]

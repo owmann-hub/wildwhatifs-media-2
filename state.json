@@ -2125,6 +2125,40 @@
         "vidiq_draft_postId": "718e36dd-f185-42e1-8f27-970b16b1f4df",
         "manual_requested_at": "2026-12-23T06:40-03:00"
       }
+    },
+    {
+      "slug": "tree",
+      "post_date": "2026-12-23",
+      "type": "timelapse",
+      "file": "videos/2026-12-23-tree.mp4",
+      "file_tiktok": "videos/2026-12-23-tree-nomusic.mp4",
+      "title": "WHAT IF a tree grew in your bedroom? 🌳",
+      "caption": "Day 1: one seed blows in through the window. Month 4: one leaf is as big as your pillow. Month 7: it grows out the window and it will never close again. Year 1: you rake your bedroom. Year 10: 20 million seeds and the whole street sprouts. Send this to the friend whose room is already a jungle. Would you cut it down, or move into it? 👇",
+      "hashtags": "#whatif #tree #mittens #animation #shorts",
+      "place": "your ground-floor bedroom (blue walls, GALAXY poster, terracotta pot under the open window), your yellow house from the street with the tree coming out of the bedroom window, the same bedroom in autumn knee-deep in giant leaves, the street wide (tree taller than the house), the neighbour's front garden with tulips, and the whole street from above in spring with violet flowers and seeds blowing over the town (new)",
+      "cast": [
+        "THE NEIGHBOUR (new: white hair, pink cardigan, watering can, 'MY TULIPS!' then 'NOT AGAIN!')",
+        "THE KID AT THE WINDOW (new: films you raking your bedroom, 'FINALLY TOUCHING GRASS' = trend nod)",
+        "THE PASSERS-BY (new, stare up at the tree)"
+      ],
+      "duration_s": 33.6,
+      "upgrades": 7,
+      "qa": "render.mjs qa (0.5 s): 7 ranges, all checked by eye: 2.5-6 s focus = the flying seed (tiny, highlighted by a ring; framing fixed so it comes in through the window); 20-30 s 'camera behind a wall/roof' = the double-sided leaf instances (false alarms). qa.py: no issues for both files (33.6 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok). All 3 sheets viewed plus ~40 draft stills incl. frame 0.1 s (year-10 tree with violet flowers bursting out of your bedroom window over the house, seeds and sprouts over the street, title + TREE AGE 10 YEARS 15.2 m) and the first reward (seed ringed from 3 s, sprout pops at 6.3 s). Fixed before rendering: tree heights measured from the pot (sprout was hidden in the soil), bedroom camera (hero/Mittens blocked, pot cropped), wardrobe in the camera path, leaf-over-pillow unreadable (now lies on the pillow, same size), autumn camera (hero's back filled the frame), purple cone 'party-hat' flowers (now small violet clusters), seeds looked like snowballs. Mix: voice-over-music 9.0 dB, voice-over-effects 16.1 dB; no-music copy made. 7 upgrades (leaf = pillow, out the window, Mittens moves in, raking the bedroom, taller than the house, root sprouts next door, 20 million seeds -> the whole town sprouts), comment moment = Mittens' stare (silence + push-in) after the town sprouts, boom zoom on the neighbour ('MY TULIPS!'), Mittens circle twice. Known minors: first sprout at 6.3 s (seed visible from 3 s); Mittens hidden behind you in the autumn shot and small in the year-2 shot; flowers read as violet blobs in the close stare shot; word captions at y 1300 touch the neighbour's head for one word at 22 s.",
+      "music": "procedural song key 58 bpm 124 (music_library empty)",
+      "approval": "pending",
+      "youtube": {
+        "status": "pending",
+        "due": "2026-12-23T20:57-03:00"
+      },
+      "tiktok": {
+        "status": "skipped_quota",
+        "due": "2026-12-23T23:05-03:00",
+        "note": "Metricool December free-plan limit reached (posts_used 2026-12 = 21 >= 20; yesterday's post failed with 'account limit'); post manually with file_tiktok"
+      },
+      "instagram": {
+        "status": "pending",
+        "due": "2026-12-24T06:35-03:00"
+      }
     }
   ],
   "premise_bank": [
@@ -2163,7 +2197,8 @@
     "stoptime",
     "skateboard",
     "snowfight",
-    "voice"
+    "voice",
+    "tree"
   ],
   "plan_november": [
     {
@@ -3073,6 +3108,10 @@
     {
       "slug": "voice",
       "place": "your kitchen at breakfast (mint walls, KARAOKE 8 PM flyer), your yellow 4-storey block from the street, mum's pink house with a balcony across town, the town library (SILENCE PLEASE), the park with a fountain, the main street full of taxis, and karaoke on the town square at sunset with the whole town on its balconies (new)"
+    },
+    {
+      "slug": "tree",
+      "place": "your ground-floor bedroom (blue walls, GALAXY poster, terracotta pot under the open window), your yellow house from the street with the tree coming out of the bedroom window, the same bedroom in autumn knee-deep in giant leaves, the street wide (tree taller than the house), the neighbour's front garden with tulips, and the whole street from above in spring with violet flowers and seeds blowing over the town (new)"
     }
   ],
   "cast_log": [
@@ -3362,6 +3401,14 @@
         "THE DOGS OF THE TOWN (new, howling)",
         "THE TAXI DRIVERS (new)",
         "THE TOWN CHOIR (new, sings back from every balcony)"
+      ]
+    },
+    {
+      "slug": "tree",
+      "cast": [
+        "THE NEIGHBOUR (new: white hair, pink cardigan, watering can, 'MY TULIPS!' then 'NOT AGAIN!')",
+        "THE KID AT THE WINDOW (new: films you raking your bedroom, 'FINALLY TOUCHING GRASS' = trend nod)",
+        "THE PASSERS-BY (new, stare up at the tree)"
       ]
     }
   ],
@@ -3691,7 +3738,8 @@
       "notes": "TYPE TIMELAPSE. TIME-LAPSE, counter YEAR n + height (oak ~0.6 m/year, check); through the bed, the ceiling, the roof; Mittens' new home. Personal, physical topic (★★.2). Open on the craziest end state, then REWIND (★★.1). 30-40 s. Big word-by-word captions. At least 7 visible upgrades, its own counter big at the top centre, 2 absurd-but-real moments, one comment moment, Mittens, a send-to-a-friend angle. ★★.14: every step must be caused by the premise. Check every number before scripting. ★★.15–18: ≤8-word one-rule title; new place every 2–3 upgrades; Mittens' stare once.",
       "tiktok": true,
       "no_narrator_test": false,
-      "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)"
+      "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)",
+      "made": "2026-12-23"
     },
     {
       "post_date": "2026-12-24",
