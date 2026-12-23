@@ -10,7 +10,7 @@
   "free_plan_posts_per_month": 20,
   "posts_used": {
    "2026-11": 20,
-   "2026-12": 20
+   "2026-12": 21
   }
  },
  "zapier_youtube_connection_id": "024e8223-8129-8378-ae74-36264dc05b99",
@@ -2105,12 +2105,15 @@
    "music": "procedural song key 55 bpm 118 (music_library empty)",
    "approval": "pending",
    "youtube": {
-    "status": "pending",
-    "due": "2026-12-22T20:57-03:00"
+    "status": "retry_later",
+    "due": "2026-12-22T20:57-03:00",
+    "error": "Zapier youtube_upload_video returned 429 (Too Many Requests) at 21:01 and again at 21:06 -03",
+    "last_try": "2026-12-22T21:06-03:00"
    },
    "tiktok": {
-    "status": "pending",
-    "due": "2026-12-22T23:05-03:00"
+    "status": "scheduled",
+    "due": "2026-12-22T23:05-03:00",
+    "metricool_id": 481490535
    },
    "instagram": {
     "status": "pending",
