@@ -2147,8 +2147,10 @@
       "music": "procedural song key 58 bpm 124 (music_library empty)",
       "approval": "pending",
       "youtube": {
-        "status": "pending",
-        "due": "2026-12-23T20:57-03:00"
+        "status": "retry_later",
+        "due": "2026-12-23T20:57-03:00",
+        "error": "Zapier youtube_upload_video: 429 Too Many Requests (retry-after 60) at ~20:58 and again ~21:04 -03",
+        "last_attempt": "2026-12-23T21:04-03:00"
       },
       "tiktok": {
         "status": "skipped_quota",
