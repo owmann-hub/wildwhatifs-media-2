@@ -2168,6 +2168,40 @@
     "error": "error: vidiq_instagram_publish_reel still not offered by the vidIQ connector (checked 2026-12-24 06:36 -03, third day running); draft fallback not retried since vidiq_social_post_publish needs the owner's live approval",
     "manual_requested_at": "2026-12-24T06:40-03:00"
    }
+  },
+  {
+   "slug": "invisible",
+   "post_date": "2026-12-24",
+   "type": "rule",
+   "file": "videos/2026-12-24-invisible.mp4",
+   "file_tiktok": "videos/2026-12-24-invisible-nomusic.mp4",
+   "title": "WHAT IF you were invisible for one day? 👻",
+   "caption": "7 AM: your toothbrush brushes by itself. 7:30: you can watch your cereal go down. 9 AM: someone sits on you at the bus stop. Noon: the rain outlines your body. 5 PM: your umbrella is on the news. Send this to the friend who always takes your seat. What would you do first if you were invisible? 👇",
+   "hashtags": "#whatif #invisible #mittens #animation #shorts",
+   "place": "your mint-tiled bathroom (mirror POV at the sink), your blue kitchen at breakfast, the BUS 7 stop on your street, the same street in the noon rain, CAFÉ NUBE's terrace (2 PM and 5 PM with the TV 9 NEWS van), and the town square at dusk with a big BREAKING screen, torches, a drone spotlight and 80 people searching (new)",
+   "cast": [
+    "THE SITTER (new: green coat, flat cap, sits on your lap at the bus stop, 'AAAAH!' = boom zoom)",
+    "THE FILMERS (new: phones up, 'IT'S AI!' = trend nod)",
+    "THE REPORTER + CAMERAMAN (new: TV 9 NEWS, 'A FLOATING UMBRELLA!')",
+    "THE TOWN CROWD (new: 'WHERE IS IT?!')"
+   ],
+   "duration_s": 35.6,
+   "upgrades": 7,
+   "qa": "render.mjs qa (0.5 s): 2 ranges checked by eye - 3.0-4.5 s head 'hidden' by the brushing arm (fixed: focus = the toothbrush, the joke object), 13.5-14.0 s sitter off screen before he walks in (fixed: focus on you until he enters). qa.py: no issues for both files (35.6 s, loudness ok, first line = title, ends on a question, loop ok). All 3 sheets viewed plus ~45 draft stills incl. frame 0.1 s (8 PM square, floating red umbrella over your wet glass outline, crowd with phones, BREAKING screen, Mittens, title + clock 8:21 PM) and the first reward (you fade to glass at 4.2-4.9 s with sparkles, Mittens '?!'). Fixed before rendering: Mittens blocking the bathroom and kitchen cameras, invisible body unreadable (glass made 30% + rim glow, kitchen walls darkened), drone spotlight cone over the camera washing out frame 0, crowd standing in front of the lens, filmers blocking the umbrella shot. Mix: voice-over-music 9.0 dB, voice-over-effects 16.0 dB; no-music copy made. 7 upgrades (toothbrush brushing by itself, cereal sliding into your stomach, someone sits on you, rain outlines your body, floating umbrella 'IT'S AI!', on the news, the whole town searching), absurd-but-real: cereal visible in the stomach + the bus-stop sit; comment moment = Mittens' stare (silence + push-in) after the town search; boom zoom on the sitter's 'AAAAH!'; Mittens circle 3 times (kitchen, news, end). Known minors: the clock visibly rolls (e.g. '3:00 PM' for a few frames between 2 PM and 5 PM); hero's glass body is faint in the bathroom after vanishing; sitting poses have straight toy legs.",
+   "music": "procedural song key 62 bpm 114 (music_library empty)",
+   "approval": "pending",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-24T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "pending",
+    "due": "2026-12-24T23:05-03:00"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-25T06:35-03:00"
+   }
   }
  ],
  "premise_bank": [
@@ -3121,6 +3155,10 @@
   {
    "slug": "tree",
    "place": "your ground-floor bedroom (blue walls, GALAXY poster, terracotta pot under the open window), your yellow house from the street with the tree coming out of the bedroom window, the same bedroom in autumn knee-deep in giant leaves, the street wide (tree taller than the house), the neighbour's front garden with tulips, and the whole street from above in spring with violet flowers and seeds blowing over the town (new)"
+  },
+  {
+   "slug": "invisible",
+   "place": "your mint-tiled bathroom (mirror POV at the sink), your blue kitchen at breakfast, the BUS 7 stop on your street, the same street in the noon rain, CAFÉ NUBE's terrace (2 PM and 5 PM with the TV 9 NEWS van), and the town square at dusk with a big BREAKING screen, torches, a drone spotlight and 80 people searching (new)"
   }
  ],
  "cast_log": [
@@ -3759,7 +3797,9 @@
    "notes": "CLASSIC searched what-if (★★.16), made personal. ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, 30–40 s. ★★.15–18: ≤8-word one-rule title; new place every 2–3 upgrades; Mittens' stare once.",
    "tiktok": true,
    "no_narrator_test": false,
-   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)"
+   "added": "2026-12-12 (new 14-day plan: plan_december had no entries left)",
+   "made": "2026-12-24",
+   "note_made": "slug invisible; title 'WHAT IF you were invisible for one day?' as planned (the entry's leftover 'premise' text about presents was ignored; title + CLASSIC notes followed)"
   },
   {
    "post_date": "2026-12-25",

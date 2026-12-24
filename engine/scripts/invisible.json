@@ -1,0 +1,22 @@
+[
+ {"id": "l0", "text": "What if you were invisible for one day?", "key": "invisible", "nocap": true, "speed": 1.15,
+  "formula": "Title question word for word (6 words after 'What if', one rule, a classic searched what-if made personal: your own body), spoken from 0 s over the END STATE: 8 PM, the town square at dusk, the whole town out with torches and phones looking for you, the news van and the big screen showing BREAKING: FLOATING UMBRELLA, your rain-soaked glassy outline under the floating umbrella in the middle, Mittens at your feet. Then REWIND to 7 AM at your bathroom sink. Counter = the CLOCK of your invisible day (rule-change type)."},
+ {"id": "l1", "text": "Real invisibility cloaks only hide things a few centimetres wide.", "key": "centimetres", "speed": 1.15, "y": 1300,
+  "formula": "Reality first. Duke University 2006 (Schurig et al., Science 314, 977): the first metamaterial cloak hid a copper cylinder about 5 cm across, and only from microwaves. University of Rochester 2014 (Choi & Howell, 'Paraxial ray optics cloaking', Optics Express 22, 29465): a 4-lens cloak that hides objects a few centimetres across in visible light. Nothing person-sized exists -> 'a few centimetres wide'."},
+ {"id": "l2", "text": "Seven AM. Your toothbrush is brushing by itself.", "key": "toothbrush", "speed": 1.12, "y": 1300,
+  "formula": "UPGRADE 1 (place: your bathroom). The rule: your body and the clothes you wear are invisible; anything you pick up is not. So a floating toothbrush + foam moves in front of the mirror with no one there. Clock 7:00."},
+ {"id": "l3", "text": "Seven thirty. You can watch your cereal slide into your stomach.", "key": "cereal", "speed": 1.12, "y": 1300,
+  "formula": "UPGRADE 2 + absurd-but-real #1 (place: your kitchen). Food is not part of your body until it is digested and absorbed, so it stays visible: swallowed food reaches the stomach in about 5-10 s (oesophagus transit) and the stomach takes about 2-4 hours to empty (NIH / Cleveland Clinic gastric emptying ranges). Mittens on the counter, shocked. Clock 7:30."},
+ {"id": "l4", "text": "Nine. Nobody can see you at the bus stop. So someone sits on you.", "key": "sits", "speed": 1.12, "y": 1300,
+  "formula": "UPGRADE 3 + absurd-but-real #2 (place: the bus stop on your street). People sit where a seat looks empty; a man sits on your lap and jumps up ('AAAH!'). Mittens follows you outside: cats track people by smell (a cat's nose has about 200 million scent receptors vs about 5 million in humans; commonly cited veterinary figure) - shown as a label only. Clock 9:00. Send-to-a-friend: the friend who always takes your seat."},
+ {"id": "l5", "text": "Noon. It starts to rain. Every drop outlines your body.", "key": "outlines", "speed": 1.12, "y": 1300,
+  "formula": "UPGRADE 4 + HALFWAY TWIST (place: the street, wide). The rain on your skin is not part of you, so it stays visible: a film of water reflects and bends light in your exact shape -> a shiny water-shaped person. People stop and stare. Clock 12:00."},
+ {"id": "l6", "text": "Two PM. A floating umbrella? Everyone thinks it's AI.", "key": "AI", "speed": 1.12, "y": 1300,
+  "formula": "UPGRADE 5 (place: the cafe terrace / shopping street). Logical: it rains, so you open an umbrella; the umbrella is not you, so it floats. Trend nod: people online calling every strange video 'AI' (the 2025-26 'is this AI?' comment trend). Passers-by film it: 'IT'S AI!'. Clock 14:00."},
+ {"id": "l7", "text": "Five PM. The floating umbrella is on the news.", "key": "news", "speed": 1.12, "y": 1300,
+  "formula": "UPGRADE 6 (same terrace, the news van arrives): a reporter with a camera, the TV in the cafe window shows 'BREAKING: FLOATING UMBRELLA'. Clock 17:00."},
+ {"id": "l8", "text": "Eight PM. The whole town is out looking for you.", "key": "town", "speed": 1.12, "y": 1300,
+  "formula": "UPGRADE 7, the biggest (place: the town square at dusk): crowds with torches and phone lights, the big screen with the news, a drone with a spotlight; you stand in the middle under the umbrella and nobody sees you. Then Mittens' stare (silence + push-in, ★★.18 + comment moment ★.11): he is the only one who knows where you are. Clock 20:00, still ticking."},
+ {"id": "l9", "text": "What would you do first if you were invisible?", "key": "first", "speed": 1.12, "y": 1300,
+  "formula": "Specific answerable closing question over the last shot, which matches frame 0 (loop)."}
+]
