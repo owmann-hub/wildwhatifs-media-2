@@ -2209,8 +2209,10 @@
         "manual_requested_at": "2026-12-24T23:38-03:00"
       },
       "instagram": {
-        "status": "pending",
-        "due": "2026-12-25T06:35-03:00"
+        "status": "manual_requested",
+        "due": "2026-12-25T06:35-03:00",
+        "error": "error: vidiq_instagram_publish_reel still not offered by the vidIQ connector (checked 2026-12-25 06:36 -03, fourth day running); draft fallback not tried since vidiq_social_post_publish needs the owner's live approval",
+        "manual_requested_at": "2026-12-25T06:40-03:00"
       }
     }
   ],
