@@ -2075,10 +2075,8 @@
     "posted_at": "2026-12-21T23:05-03:00"
    },
    "instagram": {
-    "status": "manual_requested",
-    "due": "2026-12-22T06:35-03:00",
-    "error": "error: vidiq_instagram_publish_reel is no longer offered by the vidIQ connector (not in its tool list after refresh, 2026-12-22 06:36 -03)",
-    "manual_requested_at": "2026-12-22T06:40-03:00"
+    "status": "vidiq_draft",
+    "vidiq_post": "9d625fdb-2b6b-49c4-a55c-5edc498f60c3"
    }
   },
   {
@@ -2107,12 +2105,9 @@
    "music": "procedural song key 55 bpm 118 (music_library empty)",
    "approval": "pending",
    "youtube": {
-    "status": "manual_requested",
-    "due": "2026-12-22T20:57-03:00",
-    "error": "Zapier youtube_upload_video 429 Too Many Requests at 23:3x -03 Dec 24 nightly check (Dec 22 + 24 tried; Dec 23 not retried, same cause); not on channel per vidIQ check",
-    "last_try": "2026-12-23T23:33-03:00",
-    "manual_requested_at": "2026-12-24T23:38-03:00",
-    "last_attempt": "2026-12-24T23:38-03:00"
+    "status": "vidiq_draft",
+    "vidiq_post": "1a94d1fa-7ab3-4654-a61a-d1c2f0b6842d",
+    "note": "Dec 25: Zapier YouTube 429 for 3 days; drafted in vidIQ, waiting for owner OK"
    },
    "tiktok": {
     "status": "manual_requested",
@@ -2123,11 +2118,8 @@
     "last_check": "2026-12-24T23:38-03:00"
    },
    "instagram": {
-    "status": "manual_requested",
-    "due": "2026-12-23T06:35-03:00",
-    "error": "error: vidiq_instagram_publish_reel still not offered by the vidIQ connector (2026-12-23 06:36 -03). Fallback vidIQ draft created (postId 718e36dd-f185-42e1-8f27-970b16b1f4df, revision 7eea15a9, AI label on, uploadId 8b9f3b88-a1ac-4570-9861-111c20b70430) but vidiq_social_post_publish requires the owner's live approval of the draft, so not published",
-    "vidiq_draft_postId": "718e36dd-f185-42e1-8f27-970b16b1f4df",
-    "manual_requested_at": "2026-12-23T06:40-03:00"
+    "status": "vidiq_draft",
+    "vidiq_post": "1a94d1fa-7ab3-4654-a61a-d1c2f0b6842d"
    }
   },
   {
@@ -2151,11 +2143,9 @@
    "music": "procedural song key 58 bpm 124 (music_library empty)",
    "approval": "pending",
    "youtube": {
-    "status": "manual_requested",
-    "due": "2026-12-23T20:57-03:00",
-    "error": "Zapier youtube_upload_video 429 Too Many Requests at 23:3x -03 Dec 24 nightly check (Dec 22 + 24 tried; Dec 23 not retried, same cause); not on channel per vidIQ check",
-    "last_attempt": "2026-12-24T23:38-03:00",
-    "manual_requested_at": "2026-12-24T23:38-03:00"
+    "status": "vidiq_draft",
+    "vidiq_post": "7520f1d6-f813-4e27-aa15-1c12cb5e6e6a",
+    "note": "Dec 25: Zapier YouTube 429 for 3 days; drafted in vidIQ, waiting for owner OK"
    },
    "tiktok": {
     "status": "manual_requested",
@@ -2166,10 +2156,8 @@
     "last_check": "2026-12-24T23:38-03:00"
    },
    "instagram": {
-    "status": "manual_requested",
-    "due": "2026-12-24T06:35-03:00",
-    "error": "error: vidiq_instagram_publish_reel still not offered by the vidIQ connector (checked 2026-12-24 06:36 -03, third day running); draft fallback not retried since vidiq_social_post_publish needs the owner's live approval",
-    "manual_requested_at": "2026-12-24T06:40-03:00"
+    "status": "vidiq_draft",
+    "vidiq_post": "7520f1d6-f813-4e27-aa15-1c12cb5e6e6a"
    }
   },
   {
@@ -2194,11 +2182,9 @@
    "music": "procedural song key 62 bpm 114 (music_library empty)",
    "approval": "pending",
    "youtube": {
-    "status": "manual_requested",
-    "due": "2026-12-24T20:57-03:00",
-    "error": "Zapier youtube_upload_video 429 Too Many Requests at 23:3x -03 Dec 24 nightly check (Dec 22 + 24 tried; Dec 23 not retried, same cause); not on channel per vidIQ check",
-    "last_attempt": "2026-12-24T23:38-03:00",
-    "manual_requested_at": "2026-12-24T23:38-03:00"
+    "status": "vidiq_draft",
+    "vidiq_post": "bd772e19-24e5-4850-8baf-7ff602530c6c",
+    "note": "Dec 25: Zapier YouTube 429 for 3 days; drafted in vidIQ, waiting for owner OK"
    },
    "tiktok": {
     "status": "manual_requested",
@@ -2209,10 +2195,8 @@
     "manual_requested_at": "2026-12-24T23:38-03:00"
    },
    "instagram": {
-    "status": "manual_requested",
-    "due": "2026-12-25T06:35-03:00",
-    "error": "error: vidiq_instagram_publish_reel still not offered by the vidIQ connector (checked 2026-12-25 06:36 -03, fourth day running); draft fallback not tried since vidiq_social_post_publish needs the owner's live approval",
-    "manual_requested_at": "2026-12-25T06:40-03:00"
+    "status": "vidiq_draft",
+    "vidiq_post": "bd772e19-24e5-4850-8baf-7ff602530c6c"
    }
   },
   {
@@ -2235,16 +2219,17 @@
    "music": "procedural song key 55 bpm 124 (music_library empty)",
    "approval": "pending",
    "youtube": {
-    "status": "pending",
-    "due": "2026-12-25T20:57-03:00"
+    "status": "vidiq_draft",
+    "vidiq_post": "3b64abfe-ae3e-4f96-a3c9-081f02b11152",
+    "note": "Dec 25: Zapier YouTube 429 for 3 days; drafted in vidIQ, waiting for owner OK"
    },
    "tiktok": {
     "status": "pending",
     "due": "2026-12-25T23:05-03:00"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-26T06:35-03:00"
+    "status": "vidiq_draft",
+    "vidiq_post": "3b64abfe-ae3e-4f96-a3c9-081f02b11152"
    }
   }
  ],
@@ -4432,5 +4417,6 @@
    "title": "What if a volcano opened in your backyard?",
    "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
   }
- ]
+ ],
+ "upload_issues_dec25": "Zapier YouTube upload 429 since Dec 22 (quota); vidiq_instagram_publish_reel removed (use vidiq_social_post_*); Metricool free plan 20 posts/month used up for December (TikTok fails until Jan 1)."
 }
