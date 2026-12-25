@@ -12,7 +12,8 @@ Before rendering, go through the checklist at the bottom.
 Evidence: `what-if-channel/top-videos-analysis-dec2.md`. 9 of our 10 most-viewed videos open on the ending; every one of the worst opens calmly. Retention: calm openings lose ~40% in the first 10 s.
 
 1. **Open on the ending, then REWIND.** Frame 0 is the craziest, most absurd end state of THIS video (the Earth covered in rain, the bubble bigger than the Sun, the man standing on the planet), with the title on screen and the narrator saying the title question from second 0. Hold ~1–1.5 s, then a fast rewind (our `rewind` sound + a small "◀◀ REWIND" tag) back to the normal everyday moment. First visible reward by ~5 s. No calm opening, no explaining before the first reward.
-2. **Personal, physical topics only:** your body, your pet, your food, your stuff, your street, your house, something everyone has done (sneezing, tripping, rain, a snowball, gum). No abstract or far-away topics (zooming out, the Earth's spin, the Moon, the sea level, space facts) unless they hit YOU personally from the first second.
+2. **Start with YOU, end WORLD-SCALE, with real stakes** (owner, Dec 25; replaces the Dec 2 "personal topics only" rule, which pushed us to small home topics — burp, fridge, phone, vacuum, chocolate, ice cream all stuck at ~1K). Our two clear winners are world-sized: rain that never stops (3,441, the planet floods) and last person on Earth (2,387); the owner's reference channels do the same (Earth stops spinning, black hole in your room, "X disappeared for 5 seconds", tsunami hits your cruise ship). So: the first shot is you in an everyday place, and by the end the whole city / planet / solar system is affected and in danger. Small home-only premises (a burp, a fridge, nails) are not allowed unless they escalate to the whole world. Keep it hypothetical and fun: no real disasters, wars or real people, no gore, nobody shown dying.
+   - **Series "…disappeared for 5 seconds"** once a week (oxygen, all metal, friction, Earth's spin…): same title pattern, same look, so people recognise it and binge.
 3. **30–40 s.** Never longer than 40 s.
 4. **Big word-by-word captions in the middle of the screen** (like sneeze, body temperature, grew 10x): bold white words popping in as they are spoken, the key word bigger and highlighted in yellow. No small italic caption line at the top. Never cover faces.
 5. **At least 2 absurd-but-real moments** (★.10).
@@ -272,7 +273,7 @@ Model: the viral "folds to cross the universe" reel (30 s, 175K likes, 14.7K sha
 - [ ] ★★.17 New place every 2–3 upgrades, no repeated shot
 - [ ] ★★.18 Mittens' stare once, right after the most absurd moment (silence + push-in)
 - [ ] ★★.14 Every step is caused by the premise (the "why would I do that?" test)
-- [ ] ★★ Personal, physical topic (your body / pet / food / stuff / street)
+- [ ] ★★.2 Starts with you, ends world-scale with real stakes
 - [ ] ★★ Big word-by-word captions in the middle, key word in yellow; no small italic caption line
 - [ ] One trend/meme nod (not war, politics, disasters or tragedy)
 - [ ] Every step is a visible reward: everyday things visibly affected (flying, floating, breaking), each bigger than the last; ~4–5 s per step; twist halfway

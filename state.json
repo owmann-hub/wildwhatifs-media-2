@@ -4332,5 +4332,105 @@
  "approval_rule": "New items get approval 'pending'. Owner replies ok → 'approved'. Posting at 20:57 posts 'approved' or 'pending'; never 'changes_requested' or hold:true (see PIPELINE.md).",
  "music_library": [],
  "music_rule": "Owner Dec 6: use a real track from music_library (engine/music) for every video, matched to the mood (funny/bouncy, epic build, tense, chill). Never the same track two videos in a row; prefer the least-used one that fits. Start the song where it has energy (offset), never a slow intro. If the library is empty, fall back to the procedural `song` event. Record the date in the track's used_on.",
- "topic_rule": "★★.16: at least half the plan = classic searched what-ifs made personal."
+ "topic_rule": "Dec 25: ★★.2 start with you, end world-scale with stakes; weekly '…disappeared for 5 seconds' series.",
+ "plan_late_december": [
+  {
+   "date": "2026-12-26",
+   "slug": "blackhole-room",
+   "type": "rule",
+   "title": "What if a black hole appeared in your room?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "earth-stops",
+   "type": "rule",
+   "title": "What if the Earth stopped spinning?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  },
+  {
+   "date": "2026-12-28",
+   "slug": "oxygen-5s",
+   "type": "series",
+   "title": "What if oxygen disappeared for 5 seconds?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying. SERIES '…for 5 seconds': fixed title pattern, same countdown style every week."
+  },
+  {
+   "date": "2026-12-29",
+   "slug": "tsunami-beach",
+   "type": "race",
+   "title": "What if a tsunami hit your beach?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "saturn-rings",
+   "type": "rule",
+   "title": "What if Earth had rings like Saturn?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "only-you",
+   "type": "timelapse",
+   "title": "What if every human disappeared except you?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "ice-melt",
+   "type": "timelapse",
+   "title": "What if all the ice melted overnight?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  },
+  {
+   "date": "2027-01-02",
+   "slug": "speed-light",
+   "type": "race",
+   "title": "What if you ran at the speed of light?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  },
+  {
+   "date": "2027-01-03",
+   "slug": "moon-falls",
+   "type": "race",
+   "title": "What if the Moon fell toward Earth?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  },
+  {
+   "date": "2027-01-04",
+   "slug": "metal-5s",
+   "type": "series",
+   "title": "What if all metal disappeared for 5 seconds?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying. SERIES '…for 5 seconds': fixed title pattern, same countdown style every week."
+  },
+  {
+   "date": "2027-01-05",
+   "slug": "everyone-scream",
+   "type": "rule",
+   "title": "What if everyone on Earth screamed at once?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  },
+  {
+   "date": "2027-01-06",
+   "slug": "fall-sun",
+   "type": "race",
+   "title": "What if you fell into the Sun?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  },
+  {
+   "date": "2027-01-07",
+   "slug": "jump-100x",
+   "type": "race",
+   "title": "What if you could jump 100× higher?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  },
+  {
+   "date": "2027-01-08",
+   "slug": "volcano-yard",
+   "type": "race",
+   "title": "What if a volcano opened in your backyard?",
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+  }
+ ]
 }
