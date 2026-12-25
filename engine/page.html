@@ -9,6 +9,7 @@ import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const params = new URLSearchParams(location.search);
@@ -36,6 +37,32 @@ const AA = +(new URLSearchParams(location.search).get('aa') ?? 4);
 const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: AA }));
 composer.setSize(W, H);
 const rp = new RenderPass(S.scene, S.camera); composer.addPass(rp);
+// ---- POLISH mode (owner Dec 25, test): &polish=1 -> soft contact shadows (GTAO), surface detail, motion blur ----
+const POLISH = params.get('polish') === '1';
+const MB = +(params.get('mb') || (POLISH ? 4 : 1)), FPS = +(params.get('fps') || 30);
+let gtao = null;
+if (POLISH) { gtao = new GTAOPass(S.scene, S.camera, W, H); gtao.output = GTAOPass.OUTPUT.Default;
+  gtao.updateGtaoMaterial({ radius: 0.6, distanceExponent: 1.4, thickness: 1.2, scale: 1.2, samples: 16 });
+  gtao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 16 });
+  gtao.blendIntensity = 1.0; composer.addPass(gtao); }
+// surface detail: subtle colour/roughness/bump noise on every plain standard material (plaster/snow/paint look)
+function makeNoiseTex(seed, scale) { const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d'); const d = g.createImageData(512, 512);
+  let x = seed; const rnd = () => (x = (x * 16807) % 2147483647) / 2147483647; const base = new Float32Array(64 * 64).map(() => rnd());
+  const at = (i, j) => base[((j & 63) * 64) + (i & 63)];
+  for (let j = 0; j < 512; j++) for (let i = 0; i < 512; i++) { let v = 0, a = 0.5, f = scale;
+    for (let o = 0; o < 4; o++) { const u = i * f / 512 * 64, w = j * f / 512 * 64, i0 = Math.floor(u), j0 = Math.floor(w), fu = u - i0, fw = w - j0, su = fu * fu * (3 - 2 * fu), sw = fw * fw * (3 - 2 * fw);
+      const n = at(i0, j0) * (1 - su) * (1 - sw) + at(i0 + 1, j0) * su * (1 - sw) + at(i0, j0 + 1) * (1 - su) * sw + at(i0 + 1, j0 + 1) * su * sw; v += n * a; a *= 0.5; f *= 2; }
+    v += (rnd() - 0.5) * 0.06; const k = (i + j * 512) * 4; const b = Math.max(0, Math.min(255, v * 255)); d.data[k] = d.data[k + 1] = d.data[k + 2] = b; d.data[k + 3] = 255; }
+  g.putImageData(d, 0, 0); const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; }
+if (POLISH) { const nCol = makeNoiseTex(7, 0.25), nBump = makeNoiseTex(13, 1.0); nCol.colorSpace = THREE.SRGBColorSpace;
+  const tint = document.createElement('canvas'); tint.width = tint.height = 512; { const g = tint.getContext('2d'); g.drawImage(nCol.image, 0, 0); g.globalCompositeOperation = 'source-over'; g.fillStyle = 'rgba(255,255,255,0.92)'; g.fillRect(0, 0, 512, 512); }
+  const tintTex = new THREE.CanvasTexture(tint); tintTex.wrapS = tintTex.wrapT = THREE.RepeatWrapping; tintTex.colorSpace = THREE.SRGBColorSpace; tintTex.repeat.set(2, 2);
+  nBump.repeat.set(3, 3);
+  const done = new WeakSet(); const up = (scn) => scn.traverse(o => { if (!o.isMesh || o.isSkinnedMesh) return; if (!o.geometry.boundingSphere) o.geometry.computeBoundingSphere(); const sc = o.getWorldScale(new THREE.Vector3()); if (o.geometry.boundingSphere.radius * Math.max(sc.x, sc.y, sc.z) < 1.4) return; const ms = Array.isArray(o.material) ? o.material : [o.material];
+    for (const m of ms) { if (!m || done.has(m) || !m.isMeshStandardMaterial || m.map || (m.emissiveIntensity > 0.2 && m.emissive && m.emissive.getHex())) continue; done.add(m);
+      m.map = tintTex; m.bumpMap = nBump; m.bumpScale = 0.25; m.roughness = Math.min(1, (m.roughness ?? 0.7) * 0.9 + 0.05); m.envMapIntensity = 1.2; m.needsUpdate = true; } });
+  window.__polishUp = up; up(S.scene); }
+
 const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.6, 0.5, 0.85);
 composer.addPass(bloom);
 composer.addPass(new OutputPass());
@@ -96,9 +123,20 @@ window.qaProbe = (t) => {
   return { t, cam: o.toArray().map(v => +v.toFixed(2)), issues };
 };
 
+const accC = document.createElement('canvas'); accC.width = W; accC.height = H; const actx = accC.getContext('2d');
 window.renderFrame = (t, quality = 0.9) => {
+  if (MB > 1) { // motion blur: average MB sub-frames over half a frame (180° shutter)
+    actx.globalCompositeOperation = 'source-over'; actx.globalAlpha = 1; actx.clearRect(0, 0, W, H);
+    for (let k = 0; k < MB; k++) { const tk = t + (k / MB - 0.5) * 0.5 / FPS; const stk = S.update(tk) || {}; if (stk.scene) { rp.scene = stk.scene; rp.camera = stk.camera; if (gtao) { gtao.scene = stk.scene; gtao.camera = stk.camera; } }
+      if (window.__polishUp && stk.scene) window.__polishUp(stk.scene);
+      const cmk = stk.camera || S.camera; cmk.setViewOffset(W, H, 0, (stk.voff ?? 1) * VOFF, W, H); renderer.toneMappingExposure = stk.exposure ?? 1.0;
+      bloom.strength = stk.bloom ?? 0.6; bloom.threshold = stk.bloomThreshold ?? 0.85; bloom.radius = stk.bloomRadius ?? 0.5;
+      { const scn = stk.scene || S.scene; if (!envOK.has(scn)) { let h = false; scn.traverse(o => { if (o.isHemisphereLight) h = true; }); envOK.set(scn, h); if (h && !scn.environment) scn.environment = envTex; } if (envOK.get(scn)) scn.environmentIntensity = stk.env ?? 0.4; }
+      composer.render(); actx.globalAlpha = 1 / (k + 1); actx.drawImage(renderer.domElement, 0, 0); }
+    actx.globalAlpha = 1; window.__acc = true; }
   const st = S.update(t) || {};
-  if (st.scene) { rp.scene = st.scene; rp.camera = st.camera; }
+  if (st.scene) { rp.scene = st.scene; rp.camera = st.camera; if (gtao) { gtao.scene = st.scene; gtao.camera = st.camera; } }
+  if (window.__polishUp && st.scene) window.__polishUp(st.scene);
   const cm = st.camera || S.camera; cm.setViewOffset(W, H, 0, (st.voff ?? 1) * VOFF, W, H);
   bloom.strength = st.bloom ?? 0.6;
   bloom.threshold = st.bloomThreshold ?? 0.85;
@@ -106,7 +144,8 @@ window.renderFrame = (t, quality = 0.9) => {
   renderer.toneMappingExposure = st.exposure ?? 1.0;
   { const scn = st.scene || S.scene; if (!envOK.has(scn)) { let h = false; scn.traverse(o => { if (o.isHemisphereLight) h = true; }); envOK.set(scn, h); if (h && !scn.environment) scn.environment = envTex; }
     if (envOK.get(scn)) scn.environmentIntensity = st.env ?? 0.4; }
-  composer.render();
+  if (!window.__acc) composer.render();
+  const SRC = window.__acc ? accC : renderer.domElement; window.__acc = false;
   ctx.setTransform(1,0,0,1,0,0);
   // camera shake applied in 2D as small offset + scale
   const sh = st.shake || 0;
@@ -114,7 +153,7 @@ window.renderFrame = (t, quality = 0.9) => {
   const oy = sh ? (Math.cos(t*81.7)+Math.sin(t*43.9))*sh*12 : 0;
   const sc = 1 + sh*0.03;
   ctx.filter = `saturate(${st.sat ?? 1.26}) contrast(${st.contrast ?? 1.04})`;
-  ctx.drawImage(renderer.domElement, -W*(sc-1)/2+ox, -H*(sc-1)/2+oy, W*sc, H*sc);
+  ctx.drawImage(SRC, -W*(sc-1)/2+ox, -H*(sc-1)/2+oy, W*sc, H*sc);
   ctx.filter = 'none';
   // tilt-shift depth-of-field: sharp band around st.focusY (0..1 of height), soft above and below. st.dof = 0 turns it off.
   const dof = st.dof ?? 0.32;
