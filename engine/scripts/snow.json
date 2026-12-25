@@ -1,0 +1,99 @@
+[
+ {
+  "id": "l0",
+  "text": "What if it snowed inside your house for one day?",
+  "key": "snowed",
+  "nocap": true,
+  "speed": 1.15,
+  "formula": "Title question word for word (8 words after 'What if', one rule, personal: your own house, Christmas day). Spoken from 0 s over the END STATE: 7 AM the next morning, your living room filled with 192 cm of snow under a little indoor cloud, only your head, the Christmas-tree star and the ceiling lamp above the snow, Mittens sitting on top. Then REWIND to 6:59 AM at the kitchen table. Counter = the CLOCK of the snowy day (rule-change type) + the snow depth label."
+ },
+ {
+  "id": "l1",
+  "text": "The record is almost two metres of snow in one day.",
+  "key": "two",
+  "speed": 1.15,
+  "y": 1300,
+  "formula": "Reality first. Silver Lake, Colorado, 14-15 April 1921: 75.8 in = 192.5 cm in 24 hours, the official US 24-hour snowfall record (NOAA NCEI state climate extremes; Wunderground weather historian). We let it snow indoors at that record's average rate: 192.5 cm / 24 h = 8.0 cm per hour, from 7 AM to 7 AM. depth(h) = 8 cm x hours since 7 AM."
+ },
+ {
+  "id": "l2",
+  "text": "Seven AM. Snow starts falling into your cereal.",
+  "key": "cereal",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 1 (place: your kitchen). The first flakes fall from a little cloud under the ceiling and land in the cereal bowl. 0 cm."
+ },
+ {
+  "id": "l3",
+  "text": "Nine. Sixteen centimetres. Mittens can't find his food.",
+  "key": "food",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 2. 2 h x 8 cm/h = 16 cm; a cat food bowl is about 5 cm tall, so it is buried; Mittens digs for it. Clock 9:00, SNOW 16 cm."
+ },
+ {
+  "id": "l4",
+  "text": "Eleven. There's enough snow for a snowman in the kitchen.",
+  "key": "snowman",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 3 + absurd-but-real #1. 4 h x 8 = 32 cm over a ~12 m2 kitchen floor = ~3.8 m3 of snow, plenty for a 1 m snowman (three balls of 0.5, 0.35, 0.25 m diameter = ~0.1 m3). Clock 11:00, SNOW 32 cm."
+ },
+ {
+  "id": "l5",
+  "text": "Noon. The stairs are now a sledge run.",
+  "key": "sledge",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 4 (place: the hallway stairs). 5 h x 8 = 40 cm; a stair step is ~18 cm high, so the snow fills the steps into a smooth slope; you ride down on a sledge. Clock 12:00, SNOW 40 cm."
+ },
+ {
+  "id": "l6",
+  "text": "Three PM. The presents are buried. Dad says it's fine.",
+  "key": "fine",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 5 + absurd-but-real #2 + send-to-a-friend (place: the living room with the Christmas tree). 8 h x 8 = 64 cm: higher than the presents under the tree (~20-40 cm) and than a couch seat (~45 cm), so Dad sits in snow up to his belly, still watching TV with his mug: 'IT'S FINE.' (the friend who'd still say it's fine). Clock 15:00, SNOW 64 cm."
+ },
+ {
+  "id": "l7",
+  "text": "Six PM. You open the front door.",
+  "key": "door",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 6 + HALFWAY TWIST + comment moment (SHOUT on 'AVALANCHE'). 11 h x 8 = 88 cm, higher than the door step, so opening the door lets the snow pour out onto the street, and you ride out with it. The neighbour's kid films: 'POV: YOUR HOUSE IS A SNOW GLOBE' (trend nod: the 'POV:' video caption format). Clock 18:00, SNOW 88 cm."
+ },
+ {
+  "id": "l7b",
+  "text": "AVALANCHE!",
+  "key": "avalanche",
+  "shout": true,
+  "speed": 1.15,
+  "y": 1300,
+  "formula": "Comment moment (STANDARD 2.11 SHOUT): one word, Kokoro speed 1.15, saturated and ~+6 dB in the mix. 88 cm of snow (11 h x 8 cm/h) is above the door step, so it pours out onto the street."
+ },
+ {
+  "id": "l8",
+  "text": "Midnight. You dig a tunnel to the fridge.",
+  "key": "fridge",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 7 (place: the kitchen at night). It keeps snowing: 17 h x 8 = 136 cm, chest height, so the only way to the fridge is to dig. Clock 00:00, SNOW 136 cm."
+ },
+ {
+  "id": "l9",
+  "text": "Seven AM. Two metres. Only Mittens is on top.",
+  "key": "top",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 8, the biggest (place: the living room, end state = frame 0): 24 h x 8 = 192 cm ('two metres', the record's 192.5 cm). A 1.75 m person is buried to the chin; Mittens (4 kg) sits on top of the snow by the tree's star. Then Mittens' STARE (silence + push-in, STANDARD 2.18). Clock 7:00 AM, SNOW 192 cm, still falling."
+ },
+ {
+  "id": "l10",
+  "text": "What would you build first with all that snow?",
+  "key": "build",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "Specific answerable closing question over the last shot, which matches frame 0 (loop)."
+ }
+]
