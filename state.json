@@ -2109,16 +2109,18 @@
       "youtube": {
         "status": "manual_requested",
         "due": "2026-12-22T20:57-03:00",
-        "error": "Zapier youtube_upload_video 429 again at 23:33 -03 Dec 23 (nightly catch-up); not on channel per vidIQ check",
+        "error": "Zapier youtube_upload_video 429 Too Many Requests at 23:3x -03 Dec 24 nightly check (Dec 22 + 24 tried; Dec 23 not retried, same cause); not on channel per vidIQ check",
         "last_try": "2026-12-23T23:33-03:00",
-        "manual_requested_at": "2026-12-23T23:36-03:00"
+        "manual_requested_at": "2026-12-24T23:38-03:00",
+        "last_attempt": "2026-12-24T23:38-03:00"
       },
       "tiktok": {
         "status": "manual_requested",
         "due": "2026-12-22T23:05-03:00",
         "metricool_id": 481490535,
         "error": "Metricool post 481490535 still ERROR (account limit) at Dec 23 check; not rescheduled (Dec quota 21/20)",
-        "manual_requested_at": "2026-12-23T23:36-03:00"
+        "manual_requested_at": "2026-12-23T23:36-03:00",
+        "last_check": "2026-12-24T23:38-03:00"
       },
       "instagram": {
         "status": "manual_requested",
@@ -2151,16 +2153,17 @@
       "youtube": {
         "status": "manual_requested",
         "due": "2026-12-23T20:57-03:00",
-        "error": "Zapier youtube_upload_video 429 Too Many Requests at 23:34 -03 (after 20:58/21:04); not on channel per vidIQ check",
-        "last_attempt": "2026-12-23T23:34-03:00",
-        "manual_requested_at": "2026-12-23T23:36-03:00"
+        "error": "Zapier youtube_upload_video 429 Too Many Requests at 23:3x -03 Dec 24 nightly check (Dec 22 + 24 tried; Dec 23 not retried, same cause); not on channel per vidIQ check",
+        "last_attempt": "2026-12-24T23:38-03:00",
+        "manual_requested_at": "2026-12-24T23:38-03:00"
       },
       "tiktok": {
         "status": "manual_requested",
         "due": "2026-12-23T23:05-03:00",
         "note": "Metricool December free-plan limit reached (posts_used 2026-12 = 21 >= 20; yesterday's post failed with 'account limit'); post manually with file_tiktok",
         "reason": "Metricool December free-plan limit reached (21/20); post manually with file_tiktok",
-        "manual_requested_at": "2026-12-23T23:36-03:00"
+        "manual_requested_at": "2026-12-23T23:36-03:00",
+        "last_check": "2026-12-24T23:38-03:00"
       },
       "instagram": {
         "status": "manual_requested",
@@ -2191,16 +2194,19 @@
       "music": "procedural song key 62 bpm 114 (music_library empty)",
       "approval": "pending",
       "youtube": {
-        "status": "retry_later",
+        "status": "manual_requested",
         "due": "2026-12-24T20:57-03:00",
-        "error": "Zapier youtube_upload_video 429 Too Many Requests at 20:58 and 21:04 -03 (third day running)",
-        "last_attempt": "2026-12-24T21:04-03:00"
+        "error": "Zapier youtube_upload_video 429 Too Many Requests at 23:3x -03 Dec 24 nightly check (Dec 22 + 24 tried; Dec 23 not retried, same cause); not on channel per vidIQ check",
+        "last_attempt": "2026-12-24T23:38-03:00",
+        "manual_requested_at": "2026-12-24T23:38-03:00"
       },
       "tiktok": {
-        "status": "scheduled",
+        "status": "manual_requested",
         "due": "2026-12-24T23:05-03:00",
         "metricool_id": 484960280,
-        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7970179&openWithPostUuid=2264572069597169380"
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7970179&openWithPostUuid=2264572069597169380",
+        "error": "Metricool post 484960280 ERROR: 'You have reached your Metricool account limit.' (Dec quota 22/20)",
+        "manual_requested_at": "2026-12-24T23:38-03:00"
       },
       "instagram": {
         "status": "pending",
