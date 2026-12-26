@@ -30,7 +30,7 @@ run(f'ffmpeg -y -loglevel error -ss 0.05 -i "{vid}" -frames:v 1 -vf scale=90:160
 try:
     from PIL import Image; import numpy as np
     a = np.asarray(Image.open(f'{out}/_first.png').convert('RGB'), float); b = np.asarray(Image.open(f'{out}/_last.png').convert('RGB'), float)
-    if np.abs(a - b).mean() > 40: issues.append(f'last frame does not match the first frame (loop) - mean difference {np.abs(a - b).mean():.0f}')
+    if np.abs(a - b).mean() > 25: issues.append(f'last frame does not match the first frame (loop) - mean difference {np.abs(a - b).mean():.0f}')
 except Exception as e: issues.append(f'loop check failed: {e}')
 # ending energy: the last 5 s must change as much as the middle of the video
 def motion(a, b):
