@@ -2217,12 +2217,14 @@
    "upgrades": 8,
    "qa": "render.mjs qa (0.5 s): 5 ranges checked by eye, all false alarms (hero's own arm counted as hiding his head at 2.0 s rewind and 15.0-15.5 s, snowflakes at 19.0 and 31.5 s, focus off screen during the boom zoom on the kid at 25.0 s). qa.py: no issues for both files (35.3 s, loudness ok, first line = title, ends on a question, loop ok). All 3 sheets viewed plus ~50 draft stills incl. frame 0.1 s (living room full of snow, only your head in a Santa hat and Mittens on top, title + clock 7:01 AM DAY 2 + SNOW INSIDE 192 cm) and the first reward (indoor cloud forms at 4.0 s, flakes in the cereal by 5 s, Mittens '?!'). Fixed before rendering: camera inside the indoor cloud in the end shot (raised living-room ceiling to 3 m, cloud flattened, spheres near the lens hidden), ceiling lamp covering Mittens' face, Mittens blocking the hero at breakfast, hero off frame at 11 AM and on the avalanche, sledge rider leaving through the hallway wall, kid's beanie covering his face in the boom zoom, stare too close/blown out. Mix: voice-over-music 9.0 dB, voice-over-effects 20.1 dB; no-music copy made. 8 upgrades (snow in the cereal, Mittens' food buried 16 cm, snowman in the kitchen 32 cm, stairs = sledge run 40 cm, presents buried + Dad 64 cm, front door AVALANCHE 88 cm, tunnel to the fridge 136 cm, 192 cm only Mittens on top); absurd-but-real: kitchen snowman, Dad 'IT'S FINE' belly-deep, avalanche out of the front door; comment moment = SHOUT 'AVALANCHE!' (+ Mittens' stare with silence + push-in after the 192 cm reveal); boom zoom on the filming kid; Mittens circle 3 times (snowman, Dad, end). Known minors: clock visibly rolls between steps (e.g. 8:31 PM for a few frames on the cut to midnight); the sledge is mostly hidden in the ramp snow on the way down; Dad's raised mug hand is not visible in the end shot.",
    "music": "procedural song key 55 bpm 124 (music_library empty)",
-   "approval": "pending",
+   "approval": "approved",
    "youtube": {
-    "status": "vidiq_draft",
+    "status": "retry_later",
     "vidiq_post": "3b64abfe-ae3e-4f96-a3c9-081f02b11152",
     "note": "Dec 25: Zapier YouTube 429 for 3 days; drafted in vidIQ, waiting for owner OK",
-    "evening_run": "2026-12-25T20:58-03:00: not uploaded via Zapier - status was vidiq_draft (waiting for owner OK), not pending"
+    "evening_run": "2026-12-25T20:58-03:00: not uploaded via Zapier - status was vidiq_draft (waiting for owner OK), not pending",
+    "error": "Zapier youtube_upload_video 429 Too Many Requests twice (2026-12-25 ~21:10 and ~21:15 -03), after owner said \"upload it please\"",
+    "last_attempt": "2026-12-25T21:15-03:00"
    },
    "tiktok": {
     "status": "retired",
