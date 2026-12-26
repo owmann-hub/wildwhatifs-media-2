@@ -3947,35 +3947,35 @@
    "note_made": "slug blackhole; title as planned; counter = pull reach (where the black hole's pull beats Earth's gravity), sizes proton -> marble"
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-30",
    "slug": "earth-stops",
    "type": "rule",
    "title": "What if the Earth stopped spinning?",
    "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
   },
   {
-   "date": "2026-12-28",
+   "date": "2027-01-01",
    "slug": "oxygen-5s",
    "type": "series",
    "title": "What if oxygen disappeared for 5 seconds?",
    "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying. SERIES '…for 5 seconds': fixed title pattern, same countdown style every week."
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-03",
    "slug": "tsunami-beach",
    "type": "race",
    "title": "What if a tsunami hit your beach?",
    "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-05",
    "slug": "saturn-rings",
    "type": "rule",
    "title": "What if Earth had rings like Saturn?",
    "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "slug": "only-you",
    "type": "timelapse",
    "title": "What if every human disappeared except you?",
@@ -4503,5 +4503,6 @@
    "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
   }
  ],
- "upload_issues_dec25": "Zapier YouTube upload 429 since Dec 22 (quota); vidiq_instagram_publish_reel removed (use vidiq_social_post_*); Metricool free plan 20 posts/month used up for December (TikTok fails until Jan 1)."
+ "upload_issues_dec25": "Zapier YouTube upload 429 since Dec 22 (quota); vidiq_instagram_publish_reel removed (use vidiq_social_post_*); Metricool free plan 20 posts/month used up for December (TikTok fails until Jan 1).",
+ "calendar_rule": "Owner Dec 26: channels alternate. What If posts every other day at 23:00 Buenos Aires (days since 2026-12-26 is EVEN); the zombie channel has the other days. Dec 26 blackhole (approved), Dec 27 invisible and Dec 28 tree were already scheduled in vidIQ and stay. Next new video: Dec 30."
 }
