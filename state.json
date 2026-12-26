@@ -2285,7 +2285,7 @@
    "upgrades": 7,
    "music": "procedural song key 50 bpm 118 (music_library empty)",
    "qa": "render.mjs qa (0.5 s): 2 ranges, both checked and fixed/false alarms (a far-side tree swept through the camera at 15.0 s -> objects behind the camera no longer pulled; focus behind flying debris at 16.0 s = intended). qa.py: no issues for both files (35.2 s, loudness ok, first line = title, ends on a question, loop ok). All 3 sheets viewed plus ~60 draft stills incl. frame 0.1 s (Earth with the glowing marble-sized black hole, you + Mittens on your bed, title + counter 7,449 km) and the first reward (black hole pops into the bedroom at 3.2 s, papers/socks start flying by ~5 s). Fixed before the final render: overlapping title lines, REWIND tag over the title, boom zoom inside the brother's head, Mittens hidden after the town/orbit shots, polar-ice/atmosphere artefact squares over Earth, washed-out white Earth in orbit (camera was over the North Pole), Mittens' stare camera going through the hero's arm (now a lens zoom). Mix: voice-over-music 9.0 dB, voice-over-effects 14.0 dB; no-music copy made. 7 upgrades (socks 2 m, bed+brother 6 m, your street 500 m, town lifts off 15 km, space station 400 km, ocean runs to your house 1,500 km, marble = Earth's mass 6,371 km), each with its size label; absurd-but-real: brother keeps gaming while sliding in, neighbour hanging from the lamp post like a flag with his coffee, ISS turning toward you ('HOUSTON?!'); comment moment = Mittens' stare (silence + zoom) after the Earth-mass reveal; boom zoom on the brother ('SIX SEVEN!' = trend nod). Mittens circle 2 (town, orbit). Known minors: the brother is mostly off the right edge until his boom zoom; houses in the town shot are small; black-hole core looks dark brown rather than black in the town/orbit shots (bloom/haze); the TOWN step (15 km) is shown from the air, not with the hero.",
-   "approval": "pending",
+   "approval": "approved",
    "youtube": {
     "status": "pending",
     "due": "2026-12-26T20:57-03:00"
@@ -2298,7 +2298,8 @@
    "instagram": {
     "status": "pending",
     "due": "2026-12-27T06:35-03:00"
-   }
+   },
+   "approved_at": "2026-12-26 (owner replied \"ok\" in the Youtube chat)"
   }
  ],
  "premise_bank": [
