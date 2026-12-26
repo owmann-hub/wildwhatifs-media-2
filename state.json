@@ -2265,6 +2265,40 @@
     "via": "vidiq",
     "checked_at": "2026-12-25T23:33-03:00"
    }
+  },
+  {
+   "slug": "blackhole",
+   "post_date": "2026-12-26",
+   "type": "rule",
+   "file": "videos/2026-12-26-blackhole.mp4",
+   "file_tiktok": "videos/2026-12-26-blackhole-nomusic.mp4",
+   "title": "WHAT IF a black hole appeared in your room? 🕳️",
+   "caption": "Smaller than an atom: your socks fly in. A nucleus: your brother keeps gaming. An atom: your whole street. A virus: your town lifts off. A hair: the space station turns around. A marble: as heavy as Earth. Send this to the friend who'd keep gaming. How big would you let it get before you ran? 👇",
+   "hashtags": "#whatif #blackhole #space #mittens #shorts",
+   "place": "your bedroom on a normal afternoon (mint walls, SPACE poster, bed, desk with HOMEWORK, your brother gaming on the TV), your street (street kit v2) with the black hole bursting out of your house, your whole town from the air lifting off, orbit next to the space station, and the whole Earth from space stretching toward the marble-sized black hole while you and Mittens float on your bed (new)",
+   "cast": [
+    "YOUR BROTHER (new: purple hoodie, green headset, keeps gaming while his chair slides into the black hole: 'SIX SEVEN!' = trend nod + send-to-a-friend, boom zoom)",
+    "THE NEIGHBOUR (new: pink shirt, hangs horizontally from the lamp post like a flag, still holding his coffee: 'MORNING!')",
+    "THE SPACE STATION CREW (new, 'HOUSTON?!')"
+   ],
+   "duration_s": 35.2,
+   "upgrades": 7,
+   "music": "procedural song key 50 bpm 118 (music_library empty)",
+   "qa": "render.mjs qa (0.5 s): 2 ranges, both checked and fixed/false alarms (a far-side tree swept through the camera at 15.0 s -> objects behind the camera no longer pulled; focus behind flying debris at 16.0 s = intended). qa.py: no issues for both files (35.2 s, loudness ok, first line = title, ends on a question, loop ok). All 3 sheets viewed plus ~60 draft stills incl. frame 0.1 s (Earth with the glowing marble-sized black hole, you + Mittens on your bed, title + counter 7,449 km) and the first reward (black hole pops into the bedroom at 3.2 s, papers/socks start flying by ~5 s). Fixed before the final render: overlapping title lines, REWIND tag over the title, boom zoom inside the brother's head, Mittens hidden after the town/orbit shots, polar-ice/atmosphere artefact squares over Earth, washed-out white Earth in orbit (camera was over the North Pole), Mittens' stare camera going through the hero's arm (now a lens zoom). Mix: voice-over-music 9.0 dB, voice-over-effects 14.0 dB; no-music copy made. 7 upgrades (socks 2 m, bed+brother 6 m, your street 500 m, town lifts off 15 km, space station 400 km, ocean runs to your house 1,500 km, marble = Earth's mass 6,371 km), each with its size label; absurd-but-real: brother keeps gaming while sliding in, neighbour hanging from the lamp post like a flag with his coffee, ISS turning toward you ('HOUSTON?!'); comment moment = Mittens' stare (silence + zoom) after the Earth-mass reveal; boom zoom on the brother ('SIX SEVEN!' = trend nod). Mittens circle 2 (town, orbit). Known minors: the brother is mostly off the right edge until his boom zoom; houses in the town shot are small; black-hole core looks dark brown rather than black in the town/orbit shots (bloom/haze); the TOWN step (15 km) is shown from the air, not with the hero.",
+   "approval": "pending",
+   "youtube": {
+    "status": "pending",
+    "due": "2026-12-26T20:57-03:00"
+   },
+   "tiktok": {
+    "status": "retired",
+    "due": "2026-12-26T23:05-03:00",
+    "note": "Dec 25 owner: Wild What Ifs no longer posts to TikTok"
+   },
+   "instagram": {
+    "status": "pending",
+    "due": "2026-12-27T06:35-03:00"
+   }
   }
  ],
  "premise_bank": [
@@ -2305,7 +2339,8 @@
   "snowfight",
   "voice",
   "tree",
-  "snow"
+  "snow",
+  "blackhole"
  ],
  "plan_november": [
   {
@@ -3227,6 +3262,11 @@
   {
    "slug": "snow",
    "place": "your yellow kitchen at breakfast (cereal bowl, snowman by the fridge), the blue hallway stairs turned into a sledge run, the pink living room with the Christmas tree and string lights, your street at 6 PM (green front door, the neighbour's kid on the pavement, no snow outside), the kitchen at midnight with a trench dug to the fridge, and the living room at 7 AM filled with 192 cm of snow under an indoor cloud (new)"
+  },
+  {
+   "slug": "blackhole",
+   "date": "2026-12-26",
+   "place": "your bedroom on a normal afternoon (mint walls, SPACE poster, bed, desk with HOMEWORK, your brother gaming on the TV), your street (street kit v2) with the black hole bursting out of your house, your whole town from the air lifting off, orbit next to the space station, and the whole Earth from space stretching toward the marble-sized black hole while you and Mittens float on your bed (new)"
   }
  ],
  "cast_log": [
@@ -3531,6 +3571,14 @@
    "cast": [
     "DAD (new: red Christmas jumper, glasses, buried to the belly on the couch with his mug: 'IT'S FINE.' = send-to-a-friend)",
     "THE NEIGHBOUR'S KID (new: green beanie, films the avalanche: 'POV: YOUR HOUSE IS A SNOW GLOBE' = trend nod, boom zoom)"
+   ]
+  },
+  {
+   "slug": "blackhole",
+   "cast": [
+    "YOUR BROTHER (new: purple hoodie, green headset, keeps gaming while his chair slides into the black hole: 'SIX SEVEN!' = trend nod + send-to-a-friend, boom zoom)",
+    "THE NEIGHBOUR (new: pink shirt, hangs horizontally from the lamp post like a flag, still holding his coffee: 'MORNING!')",
+    "THE SPACE STATION CREW (new, 'HOUSTON?!')"
    ]
   }
  ],
@@ -3893,7 +3941,9 @@
    "slug": "blackhole-room",
    "type": "rule",
    "title": "What if a black hole appeared in your room?",
-   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying."
+   "notes": "★★.2 WORLD-SCALE: start with you in an everyday place, end with the city/planet in danger. All ★★ basics: open on the ending + REWIND, own counter big at top, ≥7 upgrades each caused by the premise, new place every 2–3 upgrades, Mittens' stare once, ≤8-word title, 30–40 s. Hypothetical and fun: no gore, nobody shown dying.",
+   "made": "2026-12-26",
+   "note_made": "slug blackhole; title as planned; counter = pull reach (where the black hole's pull beats Earth's gravity), sizes proton -> marble"
   },
   {
    "date": "2026-12-27",

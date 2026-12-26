@@ -1,0 +1,82 @@
+[
+ {
+  "id": "l0",
+  "text": "What if a black hole appeared in your room?",
+  "key": "black",
+  "nocap": true,
+  "speed": 1.15,
+  "formula": "Title question word for word (7 words after 'What if', one rule). Spoken from 0 s over the END STATE: the black hole now the size of a marble, as heavy as Earth, sitting where your town was; Earth's oceans and clouds spiral into its glowing disk; you and Mittens on your bed orbiting it in the foreground. Then REWIND to your bedroom on a normal afternoon. COUNTER = the black hole's PULL REACH: the distance within which its pull is stronger than Earth's gravity (things there fly toward it). Physics used everywhere: Schwarzschild radius Rs = 2GM/c^2, so a black hole of diameter D has mass M = c^2 D / (4G); its pull equals Earth's gravity g = 9.81 m/s^2 at R = sqrt(GM/g) = (c/2) * sqrt(D/g) (G cancels). The growth itself (it eats and grows) is the 'what if'; every size/reach pair is computed with this formula."
+ },
+ {
+  "id": "l1",
+  "text": "One the size of a marble would weigh as much as Earth.",
+  "key": "earth",
+  "speed": 1.15,
+  "y": 1300,
+  "formula": "Reality first (lean). Earth's Schwarzschild radius: 2 x 6.674e-11 x 5.972e24 / (2.998e8)^2 = 8.87 mm, so an Earth-mass black hole is 1.77 cm across, about a marble (standard toy marble ~1.6 cm). Source: Schwarzschild radius formula; Earth mass 5.972e24 kg (NASA Earth fact sheet)."
+ },
+ {
+  "id": "l2",
+  "text": "Yours is smaller than an atom. Two metres. Your socks fly in.",
+  "key": "socks",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 1 (place: your bedroom). Size of a proton: D = 1.68e-15 m (charge radius 0.841 fm x 2, CODATA). M = c^2 D/(4G) = 5.7e11 kg (570 million tonnes). R = (c/2) sqrt(D/g) = 1.4990e8 x sqrt(1.68e-15/9.81) = 1.96 m -> 'two metres': socks, homework, pencils within 2 m lift and spiral in. REACH 2 m."
+ },
+ {
+  "id": "l3",
+  "text": "It eats and grows. Six metres. Your brother keeps gaming.",
+  "key": "gaming",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 2 + absurd-but-real #1 + send-to-a-friend + boom zoom. D = 1.57e-14 m (about the size of a uranium nucleus, ~15 fm), M = 5.3e12 kg, R = 1.499e8 x sqrt(1.57e-14/9.81) = 6.0 m: bigger than the 4 x 5 m bedroom, so the bed, desk and the brother's gaming chair slide toward it, while he keeps playing (bubble 'SIX SEVEN!' = trend nod to the '6-7' meme, said because the counter shows 6 m). REACH 6 m."
+ },
+ {
+  "id": "l4",
+  "text": "The size of an atom. Five hundred metres. Your whole street.",
+  "key": "street",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 3 (place: your street outside). Hydrogen atom D = 2 x Bohr radius = 1.06e-10 m: M = 3.6e16 kg, R = 1.499e8 x sqrt(1.06e-10/9.81) = 493 m ~ 'five hundred metres' (counter shows ~500 m). Everything on the street within 500 m (cars, bins, trees, roofs) is pulled sideways harder than gravity and spirals toward your house. Absurd-but-real #2: at the edge of the reach the pull is about as strong as gravity, so the neighbour hangs horizontally from the lamp post like a flag, still holding his coffee ('MORNING!'). You and Mittens ride your bed out of the window into orbit around the black hole."
+ },
+ {
+  "id": "l5",
+  "text": "A virus. Fifteen kilometres. Your whole town lifts off.",
+  "key": "town",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 4 (place: your town from the air). A virus D = 100 nm = 1e-7 m (typical virus 20-300 nm): M = 3.4e19 kg, R = 1.499e8 x sqrt(1e-7/9.81) = 15.1 km. A town is a few km across, so every house in it is inside the reach and is pulled up toward the black hole. REACH 15 km."
+ },
+ {
+  "id": "l6",
+  "text": "A hair. Four hundred kilometres. The space station turns toward you.",
+  "key": "station",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 5 + HALFWAY TWIST (place: orbit above Earth). A human hair D = 70 micrometres (typical 17-180 um): M = 2.4e22 kg (a third of the Moon's mass, 7.35e22 kg), R = 1.499e8 x sqrt(7e-5/9.81) = 400 km = the space station's orbit height (~400-420 km, NASA). So the ISS is pulled off its path toward your town. REACH 400 km."
+ },
+ {
+  "id": "l7",
+  "text": "A grain of sand. Fifteen hundred kilometres. The ocean runs to your house.",
+  "key": "ocean",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 6 + absurd-but-real #3. A sand grain D = 1 mm: M = 3.4e23 kg (4.6 Moons), R = 1.499e8 x sqrt(1e-3/9.81) = 1,513 km ~ 'fifteen hundred kilometres'. Water within 1,500 km is pulled sideways harder than it is pulled down, so the sea flows across the land toward the black hole in a giant spiral. REACH 1,500 km."
+ },
+ {
+  "id": "l8",
+  "text": "A marble. Now it weighs as much as Earth.",
+  "key": "marble",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "UPGRADE 7 (biggest, pays off line 1). D = 1.77 cm = 2 x 8.87 mm (Earth's Schwarzschild radius): M = 5.97e24 kg = one Earth. R = 1.499e8 x sqrt(0.01774/9.81) = 6,374 km ~ Earth's radius 6,371 km (consistency check: an Earth mass pulls with 1 g at 6,371 km). The whole planet starts to fall toward your room: the Earth stretches into a teardrop toward it. REACH 6,371 km. Then Mittens' stare (silence + push-in) = comment moment."
+ },
+ {
+  "id": "l9",
+  "text": "How big would you let it get before you ran?",
+  "key": "ran",
+  "speed": 1.12,
+  "y": 1300,
+  "formula": "Ending question, specific and answerable with a guess (socks, street, town...). Said while the black hole keeps growing and the counter keeps climbing; last frame = first frame (loop)."
+ }
+]
