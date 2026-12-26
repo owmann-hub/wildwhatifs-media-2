@@ -55,7 +55,7 @@
     "posted_at": "2026-11-09T20:58"
    },
    "tiktok": {
-    "status": "posted_manually",
+    "status": "retired",
     "due": "2026-11-09T23:05",
     "reason": "tiktok_manual_until 2026-11-15 (account warm-up)",
     "file": "videos/2026-11-sneeze-nomusic.mp4",
@@ -88,7 +88,7 @@
     "posted_at": "2026-11-10T20:59"
    },
    "tiktok": {
-    "status": "manual_requested",
+    "status": "retired",
     "due": "2026-11-10T23:05",
     "reason": "tiktok_manual_until 2026-11-15 (account warm-up)",
     "file": "videos/2026-11-heat-nomusic.mp4",
@@ -119,7 +119,7 @@
     "posted_at": "2026-11-11T21:01"
    },
    "tiktok": {
-    "status": "manual_requested",
+    "status": "retired",
     "due": "2026-11-11T23:05",
     "reason": "tiktok_manual_until 2026-11-15 (account warm-up)",
     "file": "videos/2026-11-shrink-nomusic.mp4",
@@ -152,7 +152,7 @@
     "posted_at": "2026-11-12T20:58"
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "retired",
     "metricool_id": 430696390,
     "due": "2026-11-17T13:05"
    },
@@ -184,7 +184,7 @@
     "posted_at": "2026-11-13T20:58"
    },
    "tiktok": {
-    "status": "manual_requested",
+    "status": "retired",
     "due": "2026-11-13T23:05",
     "reason": "tiktok_manual_until 2026-12-31 (owner posts by hand)",
     "file": "videos/2026-11-13-sunoff-nomusic.mp4",
@@ -217,7 +217,7 @@
     "posted_at": "2026-11-14T20:58"
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "retired",
     "metricool_id": 430696441,
     "due": "2026-11-18T13:05"
    },
@@ -251,7 +251,7 @@
     "posted_at": "2026-11-15T20:59"
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "retired",
     "metricool_id": 430696487,
     "due": "2026-11-19T13:05"
    },
@@ -285,7 +285,7 @@
     "posted_at": "2026-11-16T20:59"
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "retired",
     "due": "2026-11-16T23:05",
     "metricool_id": 430830655
    },
@@ -357,7 +357,7 @@
     "posted_at": "2026-11-17T20:59"
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "retired",
     "due": "2026-11-17T23:05",
     "metricool_id": 432195167
    },
@@ -396,7 +396,7 @@
     "posted_at": "2026-11-18T20:58"
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "retired",
     "due": "2026-11-18T23:05",
     "metricool_id": 433582607
    },
@@ -1030,7 +1030,7 @@
     "approval_at_post": "pending (no reply)"
    },
    "tiktok": {
-    "status": "skipped",
+    "status": "retired",
     "note": "Dec 6: missed handoff; skipped (weakest video)"
    },
    "instagram": {
@@ -2075,8 +2075,13 @@
     "posted_at": "2026-12-21T23:05-03:00"
    },
    "instagram": {
-    "status": "vidiq_draft",
-    "vidiq_post": "9d625fdb-2b6b-49c4-a55c-5edc498f60c3"
+    "status": "posted",
+    "vidiq_post": "9d625fdb-2b6b-49c4-a55c-5edc498f60c3",
+    "url": "https://www.instagram.com/reel/DhY1kUzOedJ/",
+    "media_id": "18011456951794157",
+    "posted_at": "2026-12-25T19:20-03:00",
+    "via": "vidiq",
+    "checked_at": "2026-12-25T23:33-03:00"
    }
   },
   {
@@ -2105,12 +2110,17 @@
    "music": "procedural song key 55 bpm 118 (music_library empty)",
    "approval": "pending",
    "youtube": {
-    "status": "vidiq_draft",
+    "status": "posted",
     "vidiq_post": "1a94d1fa-7ab3-4654-a61a-d1c2f0b6842d",
-    "note": "Dec 25: Zapier YouTube 429 for 3 days; drafted in vidIQ, waiting for owner OK"
+    "note": "Dec 25: Zapier YouTube 429 for 3 days; drafted in vidIQ, waiting for owner OK",
+    "id": "8LlaHy44fWA",
+    "url": "https://www.youtube.com/shorts/8LlaHy44fWA",
+    "via": "vidiq",
+    "vidiq_publication_id": "4f7ce168-ebc3-44c6-b878-6aa87024aadc",
+    "confirmed_at": "2026-12-25T23:33-03:00"
    },
    "tiktok": {
-    "status": "manual_requested",
+    "status": "retired",
     "due": "2026-12-22T23:05-03:00",
     "metricool_id": 481490535,
     "error": "Metricool post 481490535 still ERROR (account limit) at Dec 23 check; not rescheduled (Dec quota 21/20)",
@@ -2118,8 +2128,10 @@
     "last_check": "2026-12-24T23:38-03:00"
    },
    "instagram": {
-    "status": "vidiq_draft",
-    "vidiq_post": "1a94d1fa-7ab3-4654-a61a-d1c2f0b6842d"
+    "status": "scheduled_vidiq",
+    "vidiq_post": "1a94d1fa-7ab3-4654-a61a-d1c2f0b6842d",
+    "scheduled_for": "2026-12-26T13:00-03:00",
+    "checked_at": "2026-12-25T23:33-03:00"
    }
   },
   {
@@ -2145,10 +2157,11 @@
    "youtube": {
     "status": "vidiq_draft",
     "vidiq_post": "7520f1d6-f813-4e27-aa15-1c12cb5e6e6a",
-    "note": "Dec 25: Zapier YouTube 429 for 3 days; drafted in vidIQ, waiting for owner OK"
+    "note": "vidIQ YouTube destination still an unapproved draft; waiting for owner OK",
+    "checked_at": "2026-12-25T23:33-03:00"
    },
    "tiktok": {
-    "status": "manual_requested",
+    "status": "retired",
     "due": "2026-12-23T23:05-03:00",
     "note": "Metricool December free-plan limit reached (posts_used 2026-12 = 21 >= 20; yesterday's post failed with 'account limit'); post manually with file_tiktok",
     "reason": "Metricool December free-plan limit reached (21/20); post manually with file_tiktok",
@@ -2156,8 +2169,10 @@
     "last_check": "2026-12-24T23:38-03:00"
    },
    "instagram": {
-    "status": "vidiq_draft",
-    "vidiq_post": "7520f1d6-f813-4e27-aa15-1c12cb5e6e6a"
+    "status": "scheduled_vidiq",
+    "vidiq_post": "7520f1d6-f813-4e27-aa15-1c12cb5e6e6a",
+    "scheduled_for": "2026-12-28T13:00-03:00",
+    "checked_at": "2026-12-25T23:33-03:00"
    }
   },
   {
@@ -2182,12 +2197,17 @@
    "music": "procedural song key 62 bpm 114 (music_library empty)",
    "approval": "pending",
    "youtube": {
-    "status": "vidiq_draft",
+    "status": "posted",
     "vidiq_post": "bd772e19-24e5-4850-8baf-7ff602530c6c",
-    "note": "Dec 25: Zapier YouTube 429 for 3 days; drafted in vidIQ, waiting for owner OK"
+    "note": "Dec 25: Zapier YouTube 429 for 3 days; drafted in vidIQ, waiting for owner OK",
+    "id": "NTEYUK9ROnU",
+    "url": "https://www.youtube.com/shorts/NTEYUK9ROnU",
+    "via": "vidiq",
+    "vidiq_publication_id": "2babbdfb-062c-4930-8aa1-d905e0e0e5dc",
+    "confirmed_at": "2026-12-25T23:33-03:00"
    },
    "tiktok": {
-    "status": "manual_requested",
+    "status": "retired",
     "due": "2026-12-24T23:05-03:00",
     "metricool_id": 484960280,
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7970179&openWithPostUuid=2264572069597169380",
@@ -2195,8 +2215,10 @@
     "manual_requested_at": "2026-12-24T23:38-03:00"
    },
    "instagram": {
-    "status": "vidiq_draft",
-    "vidiq_post": "bd772e19-24e5-4850-8baf-7ff602530c6c"
+    "status": "scheduled_vidiq",
+    "vidiq_post": "bd772e19-24e5-4850-8baf-7ff602530c6c",
+    "scheduled_for": "2026-12-27T13:00-03:00",
+    "checked_at": "2026-12-25T23:33-03:00"
    }
   },
   {
@@ -2219,12 +2241,15 @@
    "music": "procedural song key 55 bpm 124 (music_library empty)",
    "approval": "approved",
    "youtube": {
-    "status": "retry_later",
+    "status": "posted",
     "vidiq_post": "3b64abfe-ae3e-4f96-a3c9-081f02b11152",
-    "note": "Dec 25: Zapier YouTube 429 for 3 days; drafted in vidIQ, waiting for owner OK",
+    "note": "Published via vidIQ after owner OK (Zapier 429 earlier today); no Zapier retry needed",
     "evening_run": "2026-12-25T20:58-03:00: not uploaded via Zapier - status was vidiq_draft (waiting for owner OK), not pending",
-    "error": "Zapier youtube_upload_video 429 Too Many Requests twice (2026-12-25 ~21:10 and ~21:15 -03), after owner said \"upload it please\"",
-    "last_attempt": "2026-12-25T21:15-03:00"
+    "id": "v_Oes1MZbD8",
+    "url": "https://www.youtube.com/shorts/v_Oes1MZbD8",
+    "via": "vidiq",
+    "vidiq_publication_id": "f31b9be3-63e4-4412-8ebc-a16b439d874b",
+    "confirmed_at": "2026-12-25T23:33-03:00"
    },
    "tiktok": {
     "status": "retired",
@@ -2232,8 +2257,13 @@
     "note": "Dec 25 owner: Wild What Ifs no longer posts to TikTok"
    },
    "instagram": {
-    "status": "vidiq_draft",
-    "vidiq_post": "3b64abfe-ae3e-4f96-a3c9-081f02b11152"
+    "status": "posted",
+    "vidiq_post": "3b64abfe-ae3e-4f96-a3c9-081f02b11152",
+    "url": "https://www.instagram.com/reel/DhZLVHPKbIl/",
+    "media_id": "18105587378445809",
+    "posted_at": "2026-12-25T22:30-03:00",
+    "via": "vidiq",
+    "checked_at": "2026-12-25T23:33-03:00"
    }
   }
  ],
