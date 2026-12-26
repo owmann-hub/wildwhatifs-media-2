@@ -40,6 +40,11 @@ Evidence: `what-if-channel/top-videos-analysis-dec2.md`. 9 of our 10 most-viewed
 17. **New place every 2–3 upgrades** (owner, Dec 15): the middle of Hiccups, Phone and Thoughts dropped to 55–64% watched where the same shot repeats. Move the camera to a new recognisable place (kitchen → street → stadium → city → sky) at least every 2–3 upgrades, so no shot repeats.
 18. **Mittens' STARE, once per video** (owner, Dec 15): our own signature reaction — `setCatFace(cat, 'stare')`, a flat half-lidded deadpan held ~1.5 s with a slow push-in on his face while the narrator goes silent and the music dips, right after the most absurd moment. Preview: engine/scenes/stare.js. Original design only; never imitate another brand's cat character. It can be the video's comment moment (★.11).
 
+## ★★★ LOOK: STREET KIT v2 (owner, Dec 25: "looks muuuuuch better")
+Every video set on a street/suburb/house uses the detailed street kit in `engine/scenes/street2.js` (copy its `house`, `tree`, `bush`, `fence`, `mailbox`, `lamp`, `car`, `bin`, `hydrant` builders and its textures; never the old flat box houses): siding walls, tiled overhanging roofs, real inset windows (hollow frame + glass + mullions + sill + shutters), doors with panels/steps/porch light, brick base, gutters, textured grass/asphalt/sidewalk/curbs, trees, fences, mailboxes, lamps, parked cars. Light: low warm sun with long shadows (shadow map 4096), blue hemisphere fill, sky gradient (sky dome scaled inside the camera's far plane) + warm fog. Change the time of day/weather to fit the story, keep the detail.
+- **Faces (owner: "the eyes kinda bugged out"):** every frame call `setFace(P, {...})` BEFORE `life(P, t)` for every person; never set eye scales or pupil positions by hand (they drift or pop out).
+- Next upgrades planned: rounder trees, better characters and Mittens.
+
 ## ★ REWARDING, SIMPLE (owner, Nov 26: this comes first and overrides anything below that disagrees)
 
 Model: polystoriesdaily "What would happen if your speed doubled every minute?" (113 s, and people still watch to the end). The owner: "the whole point is to make a video so good that it doesn't matter how long it is, people still stay."

@@ -2,7 +2,7 @@
 // Detailed suburb at golden hour: houses with siding, tiled gable roofs with overhang, inset windows with frames/sills/glass,
 // doors with frames + steps, gutters, chimneys; textured grass/asphalt/sidewalk/curbs; trees, bushes, picket fences, mailboxes,
 // lamp posts, parked cars, bins, hydrant; hero + Mittens. Low warm sun with long shadows, blue fill, sky gradient + haze.
-import { clamp, lerp, smooth, easeInOut, rng, makePerson, makeCat, setCatFace, catLife, life, makeSkyDome, carGeos, RoundedBoxGeometry } from './lib.js';
+import { clamp, lerp, smooth, easeInOut, rng, makePerson, makeCat, setCatFace, catLife, life, setFace, makeSkyDome, carGeos, RoundedBoxGeometry } from './lib.js';
 
 export async function create({ THREE, W, H }) {
   const R = rng(42);
@@ -120,7 +120,7 @@ export async function create({ THREE, W, H }) {
   const cam = new THREE.PerspectiveCamera(56, W / H, 0.1, 2000);
   return { scene: S, camera: cam, info: { TOTAL: 7 },
     update(t) {
-      hero.headPivot.rotation.set(0, 0, 0); hero.armL.rotation.set(0, 0, 0.12); hero.armR.rotation.set(0, 0, -0.12); hero.group.rotation.z = 0; hero.eyeL.scale.set(1, 1, 1); hero.eyeR.scale.set(1, 1, 1); life(hero, t, 1); setCatFace(cat, 'smug', 0.6); catLife(cat, t, 1);
+      hero.headPivot.rotation.set(0, 0, 0); hero.armL.rotation.set(0, 0, 0.12); hero.armR.rotation.set(0, 0, -0.12); hero.group.rotation.z = 0; setFace(hero, { mouth: 'smile', look: [0.3, 0] }); life(hero, t, 1); setCatFace(cat, 'smug', 0.6); catLife(cat, t, 1);
       // slow cinematic dolly + rise
       const k = easeInOut(clamp(t / 7));
       cam.position.set(lerp(-4.0, 1.5, k), lerp(2.8, 3.8, k), lerp(21.8, 21.0, k)); cam.lookAt(lerp(2.0, 0.8, k), lerp(2.9, 3.0, k), 5);
