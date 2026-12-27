@@ -322,7 +322,7 @@
     "reason": "Nov 17: owner found the jump video confusing (lines/jokes); asteroid has the same disconnected writing and the old 5-second format, so it was pulled before posting. Files kept; rebuild only if the owner asks."
    },
    "tiktok": {
-    "status": "shelved",
+    "status": "retired",
     "reason": "Nov 17: owner found the jump video confusing (lines/jokes); asteroid has the same disconnected writing and the old 5-second format, so it was pulled before posting. Files kept; rebuild only if the owner asks."
    },
    "instagram": {
@@ -2128,10 +2128,13 @@
     "last_check": "2026-12-24T23:38-03:00"
    },
    "instagram": {
-    "status": "scheduled_vidiq",
+    "status": "posted",
     "vidiq_post": "1a94d1fa-7ab3-4654-a61a-d1c2f0b6842d",
-    "scheduled_for": "2026-12-26T13:00-03:00",
-    "checked_at": "2026-12-25T23:33-03:00"
+    "checked_at": "2026-12-26T23:33-03:00",
+    "url": "https://www.instagram.com/reel/DhavWLfyKXV/",
+    "media_id": "18510055537105131",
+    "posted_at": "2026-12-26T13:05-03:00",
+    "via": "vidiq"
    }
   },
   {
@@ -2155,10 +2158,15 @@
    "music": "procedural song key 58 bpm 124 (music_library empty)",
    "approval": "pending",
    "youtube": {
-    "status": "vidiq_draft",
+    "status": "posted",
     "vidiq_post": "7520f1d6-f813-4e27-aa15-1c12cb5e6e6a",
-    "note": "vidIQ YouTube destination still an unapproved draft; waiting for owner OK",
-    "checked_at": "2026-12-25T23:33-03:00"
+    "checked_at": "2026-12-25T23:33-03:00",
+    "id": "s4PlckRyXOc",
+    "url": "https://www.youtube.com/shorts/s4PlckRyXOc",
+    "via": "vidiq",
+    "vidiq_publication_id": "776c27e3-f7c3-428c-8a92-b156a8d90387",
+    "posted_at": "2026-12-26T10:39-03:00",
+    "confirmed_at": "2026-12-26T23:33-03:00"
    },
    "tiktok": {
     "status": "retired",
@@ -2172,7 +2180,7 @@
     "status": "scheduled_vidiq",
     "vidiq_post": "7520f1d6-f813-4e27-aa15-1c12cb5e6e6a",
     "scheduled_for": "2026-12-28T13:00-03:00",
-    "checked_at": "2026-12-25T23:33-03:00"
+    "checked_at": "2026-12-26T23:33-03:00"
    }
   },
   {
@@ -2218,7 +2226,7 @@
     "status": "scheduled_vidiq",
     "vidiq_post": "bd772e19-24e5-4850-8baf-7ff602530c6c",
     "scheduled_for": "2026-12-27T13:00-03:00",
-    "checked_at": "2026-12-25T23:33-03:00"
+    "checked_at": "2026-12-26T23:33-03:00"
    }
   },
   {
@@ -2291,7 +2299,8 @@
     "due": "2026-12-26T20:57-03:00",
     "error": "Zapier youtube_upload_video: 429 Too Many Requests",
     "attempted_at": "2026-12-26T22:59:50-03:00",
-    "note": "Not found in vidIQ (no post/draft) at the 20:57 check; one Zapier attempt, no retry."
+    "note": "Not found in vidIQ (no post/draft) at the 20:57 check; one Zapier attempt, no retry.",
+    "night_check": "2026-12-26T23:33-03:00: no vidIQ post/draft found; Zapier backoff active until 2026-12-27T22:59:50-03:00 so no upload attempt; waiting for owner OK"
    },
    "tiktok": {
     "status": "retired",
