@@ -2344,7 +2344,7 @@
    "upgrades": 7,
    "music": "procedural song key 55 bpm 124 (music_library empty)",
    "qa": "render.mjs qa (0.5 s): 2 ranges at 25.5/26.5 s focus_hidden by the hero's own arm (false alarm, checked by eye) after moving the vulture into frame. qa.py: no issues for both files (33.4 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok). All 3 sheets viewed plus ~40 draft stills incl. frame 0.1 s (you + Mittens at 30 km, black sky, curved Earth, title + 30.9 km), the first reward (liftoff at 4-5 s, kid reacts) and the last frame (= frame 0). Fixed before the final render: milky bloom haze over the 9-11 km shots, hero off-frame in the roof shot, the vulture's wing filling the frame, the passenger's legs poking out under the plane, the record bar's post covering your face, grey frosted hair (now only frosted eyebrows), glowing eyes at 30 km. Mix: voice-over-music 9.0 dB, voice-over-effects 16.5 dB; no-music copy made. 7 upgrades each with a real threshold: 3 m > high-jump record 2.45 m, 10 m > roof ridge 8.5 m, 2 km cloud (soaked), 3 km 0.69 atm chips bag x1.45, 9 km -43.5 C, 11 km cruise altitude + Ruppell's vulture record 11,300 m, 30 km 1.2% air -> black sky. Absurd-but-real: roof full of lost footballs, soaked by a cloud, chips bag ballooning, vulture next to the plane. Boom zoom on soaked Mittens (15.3 s); comment moment = Mittens' stare after the plane + vulture (27.4-28.7 s, silence). Known minors: Earth's curvature drawn exaggerated (smaller Earth) so it reads at a glance; clouds on Earth at 30 km look like cartoon blobs; Mittens circle not used.",
-   "approval": "pending",
+   "approval": "approved",
    "youtube": {
     "status": "pending",
     "due": "2026-12-27T20:57-03:00"
@@ -2357,7 +2357,8 @@
    "instagram": {
     "status": "pending",
     "due": "2026-12-28T06:35-03:00"
-   }
+   },
+   "approved_at": "2026-12-27 (owner replied \"ok\" in the Youtube chat)"
   }
  ],
  "premise_bank": [
