@@ -2312,8 +2312,15 @@
     "note": "Dec 25 owner: Wild What Ifs no longer posts to TikTok"
    },
    "instagram": {
-    "status": "pending",
-    "due": "2026-12-27T06:35-03:00"
+    "status": "posted",
+    "due": "2026-12-27T06:35-03:00",
+    "vidiq_post": "27d10b0e-bb04-4027-90ac-c850d69a070d",
+    "publication_id": "84aafc7d-e46b-45c1-9d5f-b09831704aa5",
+    "url": "https://www.instagram.com/reel/DhcnsykCq9q/",
+    "media_id": "17922380586507331",
+    "posted_at": "2026-12-27T06:39-03:00",
+    "via": "vidiq",
+    "ai_label": true
    },
    "approved_at": "2026-12-26 (owner replied \"ok\" in the Youtube chat)"
   }
