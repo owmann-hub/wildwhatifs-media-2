@@ -2180,7 +2180,7 @@
         "status": "scheduled_vidiq",
         "vidiq_post": "7520f1d6-f813-4e27-aa15-1c12cb5e6e6a",
         "scheduled_for": "2026-12-28T13:00-03:00",
-        "checked_at": "2026-12-26T23:33-03:00"
+        "checked_at": "2026-12-27T23:33-03:00"
       }
     },
     {
@@ -2223,10 +2223,14 @@
         "manual_requested_at": "2026-12-24T23:38-03:00"
       },
       "instagram": {
-        "status": "scheduled_vidiq",
+        "status": "posted",
         "vidiq_post": "bd772e19-24e5-4850-8baf-7ff602530c6c",
         "scheduled_for": "2026-12-27T13:00-03:00",
-        "checked_at": "2026-12-26T23:33-03:00"
+        "checked_at": "2026-12-27T23:33-03:00",
+        "url": "https://www.instagram.com/reel/DhdT7JVNKw8/",
+        "media_id": "18086163875739801",
+        "posted_at": "2026-12-27T13:00-03:00",
+        "via": "vidiq"
       }
     },
     {
@@ -2295,7 +2299,7 @@
       "qa": "render.mjs qa (0.5 s): 2 ranges, both checked and fixed/false alarms (a far-side tree swept through the camera at 15.0 s -> objects behind the camera no longer pulled; focus behind flying debris at 16.0 s = intended). qa.py: no issues for both files (35.2 s, loudness ok, first line = title, ends on a question, loop ok). All 3 sheets viewed plus ~60 draft stills incl. frame 0.1 s (Earth with the glowing marble-sized black hole, you + Mittens on your bed, title + counter 7,449 km) and the first reward (black hole pops into the bedroom at 3.2 s, papers/socks start flying by ~5 s). Fixed before the final render: overlapping title lines, REWIND tag over the title, boom zoom inside the brother's head, Mittens hidden after the town/orbit shots, polar-ice/atmosphere artefact squares over Earth, washed-out white Earth in orbit (camera was over the North Pole), Mittens' stare camera going through the hero's arm (now a lens zoom). Mix: voice-over-music 9.0 dB, voice-over-effects 14.0 dB; no-music copy made. 7 upgrades (socks 2 m, bed+brother 6 m, your street 500 m, town lifts off 15 km, space station 400 km, ocean runs to your house 1,500 km, marble = Earth's mass 6,371 km), each with its size label; absurd-but-real: brother keeps gaming while sliding in, neighbour hanging from the lamp post like a flag with his coffee, ISS turning toward you ('HOUSTON?!'); comment moment = Mittens' stare (silence + zoom) after the Earth-mass reveal; boom zoom on the brother ('SIX SEVEN!' = trend nod). Mittens circle 2 (town, orbit). Known minors: the brother is mostly off the right edge until his boom zoom; houses in the town shot are small; black-hole core looks dark brown rather than black in the town/orbit shots (bloom/haze); the TOWN step (15 km) is shown from the air, not with the hero.",
       "approval": "approved",
       "youtube": {
-        "status": "vidiq_draft",
+        "status": "posted",
         "due": "2026-12-26T20:57-03:00",
         "error": "Zapier youtube_upload_video: 429 Too Many Requests",
         "attempted_at": "2026-12-26T22:59:50-03:00",
@@ -2304,7 +2308,12 @@
         "vidiq_post": "de70889b-273d-43aa-9d34-4f8829b40bac",
         "vidiq_publication_id": "1c78d297-b018-45fa-8301-fd38a8f44118",
         "planned_for": "2026-12-28T23:00-03:00",
-        "owner_ok": "2026-12-26 (chat reply 'ok'); vidIQ draft made, final publish confirmation pending"
+        "owner_ok": "2026-12-26 (chat reply 'ok'); vidIQ draft made, final publish confirmation pending",
+        "id": "tqiOTQ2RSio",
+        "url": "https://www.youtube.com/shorts/tqiOTQ2RSio",
+        "via": "vidiq",
+        "posted_at": "2026-12-27T10:39-03:00",
+        "confirmed_at": "2026-12-27T23:33-03:00"
       },
       "tiktok": {
         "status": "retired",
@@ -2346,9 +2355,11 @@
       "qa": "render.mjs qa (0.5 s): 2 ranges at 25.5/26.5 s focus_hidden by the hero's own arm (false alarm, checked by eye) after moving the vulture into frame. qa.py: no issues for both files (33.4 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok). All 3 sheets viewed plus ~40 draft stills incl. frame 0.1 s (you + Mittens at 30 km, black sky, curved Earth, title + 30.9 km), the first reward (liftoff at 4-5 s, kid reacts) and the last frame (= frame 0). Fixed before the final render: milky bloom haze over the 9-11 km shots, hero off-frame in the roof shot, the vulture's wing filling the frame, the passenger's legs poking out under the plane, the record bar's post covering your face, grey frosted hair (now only frosted eyebrows), glowing eyes at 30 km. Mix: voice-over-music 9.0 dB, voice-over-effects 16.5 dB; no-music copy made. 7 upgrades each with a real threshold: 3 m > high-jump record 2.45 m, 10 m > roof ridge 8.5 m, 2 km cloud (soaked), 3 km 0.69 atm chips bag x1.45, 9 km -43.5 C, 11 km cruise altitude + Ruppell's vulture record 11,300 m, 30 km 1.2% air -> black sky. Absurd-but-real: roof full of lost footballs, soaked by a cloud, chips bag ballooning, vulture next to the plane. Boom zoom on soaked Mittens (15.3 s); comment moment = Mittens' stare after the plane + vulture (27.4-28.7 s, silence). Known minors: Earth's curvature drawn exaggerated (smaller Earth) so it reads at a glance; clouds on Earth at 30 km look like cartoon blobs; Mittens circle not used.",
       "approval": "approved",
       "youtube": {
-        "status": "pending",
+        "status": "retry_later",
         "due": "2026-12-27T20:57-03:00",
-        "note": "Dec 27 20:57 check (ran 22:57): no vidiq_post id; Zapier backoff active until 22:59:50, so no upload attempted. Still pending."
+        "note": "Dec 27 night check: backoff had expired; one Zapier attempt -> 429; no retry. Waiting for owner OK in vidIQ.",
+        "error": "Zapier youtube_upload_video: 429 Too Many Requests",
+        "attempted_at": "2026-12-27T23:33-03:00"
       },
       "tiktok": {
         "status": "retired",
@@ -4615,5 +4626,5 @@
   "upload_issues_dec25": "Zapier YouTube upload 429 since Dec 22 (quota); vidiq_instagram_publish_reel removed (use vidiq_social_post_*); Metricool free plan 20 posts/month used up for December (TikTok fails until Jan 1).",
   "calendar_rule": "Owner Dec 26: channels alternate. What If posts every other day at 23:00 Buenos Aires (days since 2026-12-26 is EVEN); the zombie channel has the other days. Dec 26 blackhole (approved), Dec 27 invisible and Dec 28 tree were already scheduled in vidIQ and stay. Next new video: Dec 30.",
   "retention_dec26": "Best ~80% watched (hair 81, gravity flipped 79, nails 76, last person 76); hiccups 55, burps 61 lose people at 10-15 s; 47% swipe at start.",
-  "zapier_backoff_until": "2026-12-27T22:59:50-03:00"
+  "zapier_backoff_until": "2026-12-28T23:33-03:00"
 }
