@@ -2181,10 +2181,13 @@
         "last_check": "2026-12-24T23:38-03:00"
       },
       "instagram": {
-        "status": "scheduled_vidiq",
+        "status": "posted",
         "vidiq_post": "7520f1d6-f813-4e27-aa15-1c12cb5e6e6a",
         "scheduled_for": "2026-12-28T13:00-03:00",
-        "checked_at": "2026-12-27T23:33-03:00"
+        "checked_at": "2026-12-27T23:33-03:00",
+        "media_id": "18135421654834091",
+        "posted_at": "2026-12-28T13:03-03:00",
+        "note": "confirmed by weekly report Dec 28 (vidIQ post analytics)"
       }
     },
     {
@@ -4585,6 +4588,111 @@
         "Comments are still 0 everywhere and shares near 0: make the last line a pick-a-side or 'how long would YOU last?' question shown on screen, and check that the comment moment (stare/shout) lands in the first half, not only at the end."
       ],
       "vidiq_credits_left": 60
+    },
+    {
+      "date": "2026-12-28",
+      "week": "posts of 2026-12-21..2026-12-27 (snowfight, voice, tree, invisible, snow, blackhole, fly); IG posts bunched Dec 25-28, fly YouTube still not uploaded (Zapier 429)",
+      "instagram": {
+        "source": "vidIQ instagram_my_post_analytics (5 credits)",
+        "total_views_7": 3909,
+        "settled_5_views": 3532,
+        "prev_week_views": 7886,
+        "per_reel": {
+          "snowfight": [
+            1404,
+            "37s",
+            46.3
+          ],
+          "snow": [
+            223,
+            "35s",
+            27.4
+          ],
+          "voice": [
+            202,
+            "37s",
+            44.5
+          ],
+          "blackhole": [
+            206,
+            "35s",
+            43.1
+          ],
+          "invisible": [
+            1497,
+            "35s",
+            62.5
+          ],
+          "fly": [
+            149,
+            "33s",
+            36.1,
+            "<1 day"
+          ],
+          "tree": [
+            228,
+            "33s",
+            39.7,
+            "<1 day"
+          ]
+        },
+        "per_reel_format": "[views, length, avg watched %]",
+        "skateboard_final": [
+          1847,
+          "37s",
+          51.0
+        ],
+        "best": "invisible 1,497, 62.5% watched (best % yet), 27% skip; snowfight 1,404 with 22 likes",
+        "worst": "snow 223, 27.4% watched, 48% skip; voice 202 and blackhole 206 also never got a push",
+        "note": "same bimodal pattern (~1.5K or ~200); 0 comments, 0 shares, 0 saves on every Reel; nothing posted Dec 21-24, then 2 a day Dec 26-28"
+      },
+      "youtube": {
+        "source": "vidIQ channel_analytics by video (5 credits), window Dec 14-28 (data lags ~2 days)",
+        "per_video": {
+          "snowfight": [
+            975,
+            "70.1%",
+            "+2 subs"
+          ],
+          "voice": [
+            1002,
+            "60.2%",
+            "+1 sub"
+          ],
+          "snow": [
+            721,
+            "52.6%",
+            "0 subs"
+          ],
+          "tree": "not in analytics yet",
+          "invisible": "not in analytics yet",
+          "blackhole": "not in analytics yet",
+          "fly": "not uploaded (Zapier 429)"
+        },
+        "per_video_format": "[views, avg view %]",
+        "last_week_updated": {
+          "nails": 1548,
+          "burp": 1294,
+          "moonstreet": 1189,
+          "lights": 1101,
+          "chocolate": 1066,
+          "stoptime": 1063,
+          "skateboard": 977
+        },
+        "best": "voice 1,002 / snowfight 975 (70% viewed, +2 subs)",
+        "worst": "snow 721, 52.6% viewed, 0 subs",
+        "note": "settled videos ~1,000 each, flat vs last week; 0 shares on every video again"
+      },
+      "other_channels": {
+        "trending_scan": "what-if Shorts since Dec 21 by VPH: tiny channels broke out (21-371 subs). 'What If Nobody Knows What You're Building?' 61 s 3.6M (Lorescope, 255 subs); 'What If Your Birthday Became Coordinates?' 82 s 444K with 5,065 comments (every viewer comments their own birthday/place); 'What If You Could Stop Time?' 159 s Roblox story 1.27M; 'What If God Answered Every Prayer?' 99 s 476K (whole-world consequence); 'What if Your Swing Never Stopped' 66 s 296K (runaway, our format). Winners this week were 53-99 s, opposite of last week's 14-30 s: length isn't the lever, premise is.",
+        "watchlist": "skipped: only 15 vidIQ credits this week (10 used on own numbers, 5 on trending). Next in rotation: instagram yami.loops."
+      },
+      "suggestions": [
+        "Snow-inside-the-house (one house) and voice (one person's loudness) were the losers on both platforms; invisible (your own body) and snowfight (escalates to the whole town) won. That matches the new rule 20: keep to whole-planet or your-body premises only. Blackhole lost 41% at the start, like burp in dB: sizes like 'nucleus, atom, virus' are abstract, so use things the viewer can see.",
+        "Steal the mechanism (not the content) of 'Birthday Became Coordinates' (5,065 comments): a premise where every viewer has their own answer to type, e.g. built around their age, height or country, with the question on screen in the first half. Our comments are still 0 everywhere.",
+        "Instagram: go back to exactly one Reel a day at the usual slot; the catch-up doubles of Dec 26-28 mostly stuck at ~200. Get fly onto YouTube (Zapier 429 since Dec 22) by hand if tonight's retry fails."
+      ],
+      "vidiq_credits_left": 0
     }
   ],
   "approval_rule": "New items get approval 'pending'. Owner replies ok → 'approved'. Posting at 20:57 posts 'approved' or 'pending'; never 'changes_requested' or hold:true (see PIPELINE.md).",
