@@ -1,0 +1,98 @@
+[
+ {
+  "id": "l0",
+  "text": "What if the Earth stopped spinning?",
+  "key": "spinning",
+  "nocap": true,
+  "speed": 1.1,
+  "formula": "Title question word for word (6 words after 'What if', one rule, a fear everyone already has). Spoken from 0 s over the END STATE: the whole Earth seen from space, stopped, the oceans gathered at the two poles and one giant continent around the middle; counter 0 km/h; Mittens circle. Then REWIND to your front garden. COUNTER = HOW FAST YOUR STREET SPINS (km/h), dropping to 0 as the Earth brakes."
+ },
+ {
+  "id": "l1",
+  "text": "Your street spins at 1,300 km/h. Then the Earth brakes.",
+  "say": "Your street spins at thirteen hundred kilometres an hour. Then the Earth brakes.",
+  "key": "brakes",
+  "speed": 1.14,
+  "y": 1400,
+  "formula": "Reality line. Earth's equator moves 2*pi*6378.137 km / 23.934 h (sidereal day) = 1,674 km/h (465 m/s). At a mid-latitude street (~39 deg, e.g. Madrid/Beijing/Washington/Melbourne latitudes) v = 1,674 * cos(39 deg) = 1,301 km/h -> 'about 1,300 km/h'. You don't feel it because everything (you, the air, your cereal) moves with you. The premise: the solid Earth brakes in steps; air, water and anything loose keep their speed (inertia, Newton's first law), so relative to the ground they rush east at the speed the ground lost. Place A: breakfast at a garden table in your front garden (street kit v2), Mittens on the table."
+ },
+ {
+  "id": "l2",
+  "text": "Minus 10. You stop. Your cereal doesn't.",
+  "say": "Minus ten. You stop. Your cereal doesn't.",
+  "key": "cereal",
+  "speed": 1.14,
+  "y": 1400,
+  "formula": "UPGRADE 1 (spin 1,290 km/h). A 10 km/h drop is like a bus braking from 10 km/h: you (gripping the table, feet on the ground) stop with the ground; the loose cereal and milk keep moving at 10 km/h = 2.8 m/s and fly out of the bowl across the garden. Absurd-but-real #1 + narrator against the hero."
+ },
+ {
+  "id": "l3",
+  "text": "Minus 50. The air keeps going. Laundry flies flat.",
+  "say": "Minus fifty. The air keeps going. Laundry flies flat.",
+  "key": "laundry",
+  "speed": 1.14,
+  "y": 1400,
+  "formula": "UPGRADE 2 (spin 1,250 km/h). The air keeps its speed too, so a 50 km/h wind blows east down your street: Beaufort 7 'near gale' is 50-61 km/h (whole trees in motion, hard to walk against; Met Office Beaufort scale). The neighbour's washing on her line flies out flat like flags; leaves stream past; you lean into the wind."
+ },
+ {
+  "id": "l4",
+  "text": "Minus 120. Hurricane wind. Bye, trampoline.",
+  "say": "Minus a hundred and twenty. Hurricane wind. Bye, trampoline.",
+  "key": "trampoline",
+  "speed": 1.14,
+  "y": 1400,
+  "formula": "UPGRADE 3 (spin 1,180 km/h), place B: your street, wide. Beaufort 12 'hurricane force' starts at 118 km/h (64 knots). Garden trampolines are routinely blown away by gusts of ~80-100 km/h (UK storm reports), so at 120 km/h the neighbour's trampoline lifts over the roofs (absurd-but-real #2). THE WEATHER REPORTER leans into the wind: 'IT'S JUST A BREEZE!' (trend nod to the storm-reporter meme)."
+ },
+ {
+  "id": "l5",
+  "text": "Minus 260. Worse than any hurricane. Cars roll away.",
+  "say": "Minus two hundred sixty. Worse than any hurricane. Cars roll away.",
+  "key": "cars",
+  "speed": 1.14,
+  "y": 1400,
+  "formula": "UPGRADE 4 (spin 1,040 km/h). Saffir-Simpson Category 5 = sustained winds of 252 km/h or more, the top of the scale (NOAA NHC), so 260 km/h is beyond any hurricane category. Enhanced Fujita EF3 (218-266 km/h): 'heavy cars lifted off the ground and thrown' (NOAA SPC EF-scale damage indicators) -> the parked cars roll down the street."
+ },
+ {
+  "id": "l6",
+  "text": "You hold the mailbox. Mittens holds you.",
+  "key": "mittens",
+  "speed": 1.12,
+  "y": 1400,
+  "formula": "Narrator against the hero (setup: the mailbox and Mittens were in the first shot). You hang flat in the wind like a flag holding your mailbox post; Mittens hangs on to your ankle. Boom zoom on Mittens' face (send-to-a-friend: the friend who clings to you)."
+ },
+ {
+  "id": "l7",
+  "text": "Minus 700. Faster than the fastest train. Your house leaves.",
+  "say": "Minus seven hundred. Faster than the fastest train. Your house leaves.",
+  "key": "house",
+  "speed": 1.14,
+  "y": 1400,
+  "formula": "UPGRADE 5 (spin 1,300 - 700 = 600 km/h; wind 700 km/h). Fastest train ever: Japan's L0 Series maglev, 603 km/h on 21 April 2015 (Guinness World Records). EF5 tornado winds (>322 km/h): 'strong frame houses lifted off foundations and carried considerable distances' (NOAA EF scale). At 700 km/h (> 603 km/h) your house lifts off its foundation and flies east. Then Mittens' STARE (silence + push-in) = comment moment."
+ },
+ {
+  "id": "l8",
+  "text": "Minus 1,000. Faster than a jet. The whole town flies east.",
+  "say": "Minus a thousand. Faster than a jet. The whole town flies east.",
+  "key": "town",
+  "speed": 1.14,
+  "y": 1400,
+  "formula": "UPGRADE 6 (spin 1,300 - 1,000 = 300 km/h; wind 1,000 km/h), place C: your town from above. Airliners cruise at ~900 km/h (Mach 0.78-0.85 at 11 km ~ 830-900 km/h). Houses, cars and trees stream east over the town; you are still on your mailbox."
+ },
+ {
+  "id": "l9",
+  "text": "Zero. Now one day lasts a whole year.",
+  "say": "Zero. Now one day lasts a whole year.",
+  "key": "year",
+  "speed": 1.12,
+  "y": 1400,
+  "formula": "UPGRADE 7 (spin 0 km/h), place D: the Earth from space. With no spin, the only thing that moves the Sun across your sky is the Earth's orbit, so a solar day becomes one year (365.25 days): about six months of daylight, then six months of night. On screen: the Earth stops turning, a fixed day/night line, label '1 DAY = 1 YEAR'."
+ },
+ {
+  "id": "l10",
+  "text": "The oceans run to the poles. What would you hold on to?",
+  "key": "poles",
+  "speed": 1.12,
+  "y": 1400,
+  "formula": "BIGGEST REVEAL in the last 2-3 s (the whole planet changed). Spin flattens the Earth: equatorial radius 6,378.1 km vs polar 6,356.8 km (21 km bulge) and the oceans bulge with it. Without the spin, gravity pulls the water back into a sphere, so the oceans flow toward the poles and one giant continent rises around the equator (Esri / W. Fraczek 2010 study 'Why Doesn't the Ocean Flow to the Poles?' map of a non-spinning Earth: two polar oceans and one equatorial megacontinent). Our map is a simplified drawing of that result. The question is answerable and runs straight into the title (loop): '...What would you hold on to? / What if the Earth stopped spinning?'"
+ }
+]
