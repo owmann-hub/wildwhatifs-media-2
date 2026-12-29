@@ -2362,11 +2362,18 @@
       "qa": "render.mjs qa (0.5 s): 2 ranges at 25.5/26.5 s focus_hidden by the hero's own arm (false alarm, checked by eye) after moving the vulture into frame. qa.py: no issues for both files (33.4 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok). All 3 sheets viewed plus ~40 draft stills incl. frame 0.1 s (you + Mittens at 30 km, black sky, curved Earth, title + 30.9 km), the first reward (liftoff at 4-5 s, kid reacts) and the last frame (= frame 0). Fixed before the final render: milky bloom haze over the 9-11 km shots, hero off-frame in the roof shot, the vulture's wing filling the frame, the passenger's legs poking out under the plane, the record bar's post covering your face, grey frosted hair (now only frosted eyebrows), glowing eyes at 30 km. Mix: voice-over-music 9.0 dB, voice-over-effects 16.5 dB; no-music copy made. 7 upgrades each with a real threshold: 3 m > high-jump record 2.45 m, 10 m > roof ridge 8.5 m, 2 km cloud (soaked), 3 km 0.69 atm chips bag x1.45, 9 km -43.5 C, 11 km cruise altitude + Ruppell's vulture record 11,300 m, 30 km 1.2% air -> black sky. Absurd-but-real: roof full of lost footballs, soaked by a cloud, chips bag ballooning, vulture next to the plane. Boom zoom on soaked Mittens (15.3 s); comment moment = Mittens' stare after the plane + vulture (27.4-28.7 s, silence). Known minors: Earth's curvature drawn exaggerated (smaller Earth) so it reads at a glance; clouds on Earth at 30 km look like cartoon blobs; Mittens circle not used.",
       "approval": "approved",
       "youtube": {
-        "status": "retry_later",
+        "status": "posted",
         "due": "2026-12-27T20:57-03:00",
         "note": "Dec 27 night check: backoff had expired; one Zapier attempt -> 429; no retry. Waiting for owner OK in vidIQ.",
         "error": "Zapier youtube_upload_video: 429 Too Many Requests",
-        "attempted_at": "2026-12-27T23:33-03:00"
+        "attempted_at": "2026-12-27T23:33-03:00",
+        "id": "JmZLmhHCBeA",
+        "url": "https://www.youtube.com/shorts/JmZLmhHCBeA",
+        "via": "vidiq",
+        "vidiq_post": "8007c777-137a-478c-aee0-6f5262381bc1",
+        "vidiq_publication_id": "84a970c9-604f-4637-88f8-a5b7f0eef9fb",
+        "posted_at": "2026-12-28T13:27-03:00",
+        "confirmed_at": "2026-12-28T23:33:57-03:00"
       },
       "tiktok": {
         "status": "retired",
@@ -2411,10 +2418,12 @@
       "qa": "render.mjs qa (0.5 s): flags at 2.0 (rewind), 14.0/14.5/16.5 (camera panning reporter -> trampoline, tree briefly in front), 18.5 (rolling car passes in front of you = the 'cars roll away' moment), 27.5-30 (town aerial, focus house mid-air) - all checked by eye; fixed before the final render: a parked car filling the trampoline shot, the laundry out of frame, a car rolling into the lens, the Earth too close at the end. qa.py: no issues for both files (36.5 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok after moving the space shot to the last 3 s). All 3 sheets viewed plus ~45 draft stills incl. frame 0.1 s (the stopped Earth with polar oceans + equatorial continent, title, 0 km/h, Mittens circle), the first reward (cereal flies at 5.7 s) and the last frame (= frame 0). Mix: voice-over-music 9.0 dB, voice-over-effects 15.1 dB; no-music copy made. 7 upgrades each with a real threshold: -10 (bus braking, cereal keeps going), -50 (Beaufort 7 near gale, laundry flat), -120 (Beaufort 12 hurricane, trampoline), -260 (> Cat 5 252 km/h, EF3 cars thrown), -700 (> 603 km/h maglev record, EF5 houses off foundations), -1,000 (> airliner cruise ~900), 0 (1 solar day = 1 year) + finale: oceans to the poles (21 km equatorial bulge; Esri/Fraczek 2010 map). Boom zoom on Mittens holding your ankle (21.45 s); comment moment = Mittens' stare after your house leaves (26.0-27.35 s, silence). Known minors: the Earth maps are simplified drawings (wavy coastline), flying houses seen from below look like brick boxes, Mittens' stare is in profile (he hangs sideways), file encoded at maxrate 8M to stay under 40 MB.",
       "approval": "pending",
       "youtube": {
-        "status": "pending",
+        "status": "retry_later",
         "due": "2026-12-28T20:57-03:00",
-        "note": "Dec 28 evening check (22:57): no vidIQ post yet; Zapier skipped because zapier_backoff_until (2026-12-28T23:33-03:00) is still in the future. Waiting for owner OK in vidIQ.",
-        "checked_at": "2026-12-28T22:57-03:00"
+        "note": "Dec 28 night check: backoff expired 23:33; one Zapier attempt -> 429; no retry. No vidIQ post/draft found. Waiting for owner OK in vidIQ.",
+        "checked_at": "2026-12-28T22:57-03:00",
+        "error": "Zapier youtube_upload_video: 429 Too Many Requests",
+        "attempted_at": "2026-12-28T23:33:57-03:00"
       },
       "tiktok": {
         "status": "retired",
@@ -4787,5 +4796,5 @@
   "upload_issues_dec25": "Zapier YouTube upload 429 since Dec 22 (quota); vidiq_instagram_publish_reel removed (use vidiq_social_post_*); Metricool free plan 20 posts/month used up for December (TikTok fails until Jan 1).",
   "calendar_rule": "Owner Dec 26: channels alternate. What If posts every other day at 23:00 Buenos Aires (days since 2026-12-26 is EVEN); the zombie channel has the other days. Dec 26 blackhole (approved), Dec 27 invisible and Dec 28 tree were already scheduled in vidIQ and stay. Next new video: Dec 30.",
   "retention_dec26": "Best ~80% watched (hair 81, gravity flipped 79, nails 76, last person 76); hiccups 55, burps 61 lose people at 10-15 s; 47% swipe at start.",
-  "zapier_backoff_until": "2026-12-28T23:33-03:00"
+  "zapier_backoff_until": "2026-12-29T23:33:57-03:00"
 }
