@@ -12,5 +12,6 @@ You check ONE script before anything is rendered. You did not write it.
    - A6 **Ends bigger**: street level, then planet, then space (as far as the idea goes); biggest moment in the last 2-3 s.
    - A7 **Counter**: its own counter, spoken and shown, always moving.
    - A8 **Length and ending**: 30-40 s; lines of 12 words or fewer; a specific question at the end that runs into the title (loop).
-3. Verdict: **GO** (32+ of 40 and no 0-2 on A1 or A2) or **FIX FIRST** with the exact lines to rewrite and a better version of each.
+   - A9 **Tension to the end** (Dec 28): short and tense; every step raises the stakes or a danger, and an open question (will it stop? what's left?) keeps the viewer watching until the last second. A video that could end halfway without losing anything scores 0-2.
+3. Verdict: **GO** (36+ of 45 and no 0-2 on A1, A2 or A9) or **FIX FIRST** with the exact lines to rewrite and a better version of each.
 Reply in at most 15 lines.

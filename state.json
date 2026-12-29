@@ -4140,21 +4140,21 @@
     },
     {
       "date": "2026-12-30",
-      "slug": "fall-sun",
+      "slug": "fireworks-1000x",
+      "kind": "world",
+      "escalate": true,
+      "title": "What if fireworks were 1,000 times stronger?",
       "type": "race",
-      "title": "What if you fell into the Sun?",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale.",
-      "kind": "fear",
-      "escalate": false
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. NEW YEAR'S PLAN (owner, Dec 28): New Year's Eve fireworks worldwide; your street, then whole cities, then seen from space."
     },
     {
       "date": "2026-12-31",
-      "slug": "oxygen-5s",
-      "type": "series",
-      "title": "What if oxygen disappeared for 5 seconds?",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. SERIES '…for 5 seconds'.",
-      "kind": "fear",
-      "escalate": true
+      "slug": "year-per-second",
+      "kind": "world",
+      "escalate": true,
+      "title": "What if every year passed in one second?",
+      "type": "race",
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. NEW YEAR'S PLAN (owner, Dec 28): The owner's own idea; the main character and Mittens are not affected while the whole world ages around them, year after year, ending far in the future."
     }
   ],
   "weekly_reports": [
@@ -4728,12 +4728,12 @@
   "plan_january": [
     {
       "date": "2027-01-01",
-      "slug": "teleport",
-      "kind": "daydream",
-      "escalate": false,
-      "title": "What if you could teleport?",
-      "type": "rule",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale."
+      "slug": "time-froze-nye",
+      "kind": "world",
+      "escalate": true,
+      "title": "What if time froze at 11:59:59 on New Year's Eve?",
+      "type": "race",
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. NEW YEAR'S PLAN (owner, Dec 28): The whole planet stuck one second before midnight."
     },
     {
       "date": "2027-01-02",
@@ -4806,10 +4806,38 @@
       "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale. SERIES '…for 5 seconds'.",
       "kind": "fear",
       "escalate": false
+    },
+    {
+      "date": "2027-01-10",
+      "slug": "fall-sun",
+      "type": "race",
+      "title": "What if you fell into the Sun?",
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale. (moved from its old date by the owner's New Year's plan, Dec 28)",
+      "kind": "fear",
+      "escalate": false
+    },
+    {
+      "date": "2027-01-11",
+      "slug": "oxygen-5s",
+      "type": "series",
+      "title": "What if oxygen disappeared for 5 seconds?",
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. SERIES '…for 5 seconds'. (moved from its old date by the owner's New Year's plan, Dec 28)",
+      "kind": "fear",
+      "escalate": true
+    },
+    {
+      "date": "2027-01-12",
+      "slug": "teleport",
+      "kind": "daydream",
+      "escalate": false,
+      "title": "What if you could teleport?",
+      "type": "rule",
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale. (moved from its old date by the owner's New Year's plan, Dec 28)"
     }
   ],
   "upload_issues_dec25": "Zapier YouTube upload 429 since Dec 22 (quota); vidiq_instagram_publish_reel removed (use vidiq_social_post_*); Metricool free plan 20 posts/month used up for December (TikTok fails until Jan 1).",
   "calendar_rule": "Owner Dec 26: channels alternate. What If posts every other day at 23:00 Buenos Aires (days since 2026-12-26 is EVEN); the zombie channel has the other days. Dec 26 blackhole (approved), Dec 27 invisible and Dec 28 tree were already scheduled in vidIQ and stay. Next new video: Dec 30.",
   "retention_dec26": "Best ~80% watched (hair 81, gravity flipped 79, nails 76, last person 76); hiccups 55, burps 61 lose people at 10-15 s; 47% swipe at start.",
-  "zapier_backoff_until": "2026-12-29T23:33:57-03:00"
+  "zapier_backoff_until": "2026-12-29T23:33:57-03:00",
+  "new_years_plan_applied": true
 }
