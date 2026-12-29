@@ -2412,7 +2412,9 @@
       "approval": "pending",
       "youtube": {
         "status": "pending",
-        "due": "2026-12-28T20:57-03:00"
+        "due": "2026-12-28T20:57-03:00",
+        "note": "Dec 28 evening check (22:57): no vidIQ post yet; Zapier skipped because zapier_backoff_until (2026-12-28T23:33-03:00) is still in the future. Waiting for owner OK in vidIQ.",
+        "checked_at": "2026-12-28T22:57-03:00"
       },
       "tiktok": {
         "status": "retired",
