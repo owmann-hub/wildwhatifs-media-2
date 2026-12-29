@@ -1,0 +1,115 @@
+[
+ {
+  "id": "l0",
+  "text": "What if every human disappeared except you?",
+  "key": "you",
+  "nocap": true,
+  "speed": 1.12,
+  "formula": "Title question word for word (5 words after 'What if', one rule: every human is gone, you and the animals stay). Spoken from 0 s over the END STATE: Earth from space at night, the night side completely dark (no city lights at all), ONE bright orange dot = your signal fire; title on screen; Mittens circle. Hold ~1.4 s, then ◀◀ REWIND to a busy morning on your street. COUNTER (own, Dec 29): first HUMANS ON EARTH 8,200,000,000 -> 1 at the blink; from then on LIGHTS ON EARTH (share of the world's electric night lights still on, big %) with the time of the step as a small label under it; it falls 100% -> about 50% -> about 5% -> 0%, and at the end it reads 1 LIGHT = your fire. Frame 0 shows 'LIGHTS ON EARTH: 1'. Thread / open question for tension: is anyone else out there? You keep signalling bigger and bigger while the planet goes dark around you, light by light. Different from the Dec 5 'last person on Earth' (one street, time-alone counter, street turns into a forest) and the Nov 21 'humans vanished + time sped up' (deep time to the Sun): this one is about the world's LIGHTS going out in the first weeks and your search for anyone else; no forest, no deep time."
+ },
+ {
+  "id": "l1",
+  "text": "Eight billion people. One blink. Just you.",
+  "key": "you",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "Reality line + the premise happening (first reward at ~4.3 s). World population: UN DESA World Population Prospects 2024 = about 8.2 billion in mid-2025 (passed 8 billion on 15 Nov 2022) -> 'eight billion'. Counter HUMANS ON EARTH 8,200,000,000 snaps to 1 on 'One blink'. Place A: your street on a busy morning (street kit v2): THE JOGGER (new) mid-stride, THE MOWER NEIGHBOUR (new) mowing, a driver in every car. THE MOWER NEIGHBOUR stands on his lawn beside his ROBOT MOWER, phone in hand. On the blink each person vanishes in a soft puff; the jogger's earbuds drop; the robot mower (it needs nobody) keeps mowing on its own, straight into the flowerbed (absurd-but-real #1; push and ride-on mowers would stop by themselves, robot mowers don't). Mittens on your doorstep: shock."
+ },
+ {
+  "id": "l2",
+  "text": "Minute one. No drivers. Cars keep rolling.",
+  "key": "rolling",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 1 (LIGHTS ON EARTH 100%, label MINUTE 1). An automatic-transmission car in Drive 'creeps' forward at idle at about 5-10 km/h with no foot on either pedal (idle creep; standard behaviour of torque-converter automatics, e.g. AAA / car-maker manuals). Manual cars would stall and some newer cars shift into Park when the seat is empty, so the line says 'cars', not 'every car'. With no drivers the automatic cars on your street roll on slowly and bump into each other and the parked cars: a fender-bender chain, a car alarm, a car rolls into the neighbour's hedge. Nobody is in them (empty seats visible). Counter first tick: 100% -> 99% at hour one as the first unattended plants trip (illustrative, within the 1-2 day window)."
+ },
+ {
+  "id": "l3a",
+  "text": "Hour one.",
+  "key": "hour",
+  "speed": 1.1,
+  "y": 1380,
+  "formula": "UPGRADE 2 begins (LIGHTS ON EARTH 100%, label HOUR 1). You walk to the middle of the street and take a deep breath (arms and knees bend)."
+ },
+ {
+  "id": "l3b",
+  "text": "HELLO?!",
+  "key": "hello",
+  "shout": true,
+  "speed": 1.15,
+  "y": 1380,
+  "formula": "COMMENT MOMENT (★.11): a sudden SHOUT, the only loud line, camera snaps in on your face. The thread: is anyone else out there?"
+ },
+ {
+  "id": "l3c",
+  "text": "Only the dogs answer.",
+  "key": "dogs",
+  "speed": 1.1,
+  "y": 1380,
+  "formula": "Animals are not human, so they all stay. There are about 900 million dogs on Earth (estimate cited by Gompper 2014 'Free-Ranging Dogs and Wildlife Conservation', Oxford UP; often quoted ~700 million-1 billion). Every pet dog on your street (golden, black, white, spotted, a tiny one) runs out through open gates and garden doors to you and piles around you, tails wagging (absurd-but-real #2). Then MITTENS' STARE (★★.18) at the camera, silence, push-in ~1.3 s: the comment moment's visual payoff."
+ },
+ {
+  "id": "l4",
+  "text": "Day one. Nobody runs the power plants. Your street goes dark.",
+  "key": "lights",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 3 (LIGHTS ON EARTH falls 100% -> about 50%, label DAY 1; the % is an illustrative estimate inside the sourced 1-2 day failure window, shown as 'about'). Your street at night, every window and street lamp lit, then they click off house by house. Power grids must balance supply and demand every second; plants run on automation and need people to refuel, dispatch and repair them. Without operators fossil plants stop within hours as fuel runs out and protective systems trip, and grids fail within roughly 1-2 days (Alan Weisman, The World Without Us, 2007; National Geographic/History 'Life After People' 2008: most power fails within ~48 hours). Nuclear plants shut themselves down automatically. You switch on a flashlight; the dogs' eyes glint."
+ },
+ {
+  "id": "l5",
+  "text": "Day two. The whole grid fails. Cities blink out.",
+  "key": "cities",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 4 (LIGHTS ON EARTH about 50% -> about 5%, label DAY 2: only buildings with backup generators still lit), place B: your town from above at night with the city on the horizon. The city's lights go out block by block in a wave (cascading grid failure: when one part trips, the load shifts and neighbouring parts trip too, as in the 2003 North American blackout that cut power to ~50 million people in minutes - mentioned only as the physics, not shown). Same 1-2 day window as above: day one is your own street going dark (a local outage as the first plants trip), day two the cascade takes the whole grid. You are a tiny flashlight dot on your street; the dogs around you."
+ },
+ {
+  "id": "l6",
+  "text": "Week one. You paint HELP on the highway. Mittens signs it.",
+  "key": "help",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 5 (LIGHTS ON EARTH about 5%, label WEEK 1), place C: the empty highway from above by day, abandoned cars stopped in their lanes. Logical next step of the thread (is anyone else out there?): a signal for planes or satellites. Giant white letters H E L P (each ~15 m) painted across the lanes, you with a paint roller; Mittens walks through the wet paint and leaves paw prints across the P (narrator against the hero: 'Mittens signs it'). BOOM ZOOM on Mittens' paint-covered paws/face."
+ },
+ {
+  "id": "l7",
+  "text": "Week two. The generators run dry. Almost every light is gone.",
+  "key": "gone",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 6 (LIGHTS ON EARTH about 5% -> about 0% (shown as '~0%'), label WEEK 2). Place D: the hill above your town at dusk, looking at the dark city where only the hospital tower (and a few other generator-powered buildings) still glows; then they go out one by one and the counter hits ~0%. 'Almost': off-grid solar lights with batteries and a few automated hydro plants can keep some lights on, but they are tiny and scattered. Hospitals keep diesel for their emergency generators for roughly 1-4 days on site (NFPA 110 / US CMS rules: many sites 96 hours; some longer), and with no deliveries they run dry within days to a couple of weeks -> 'week two' is a safe upper bound."
+ },
+ {
+  "id": "l8",
+  "text": "Month six. Still no answer. Coyotes circle your dogs.",
+  "key": "coyotes",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 7 (LIGHTS ON EARTH ~0%, label MONTH 6): tension beat - danger rises and the thread is repeated ('still no answer'). Your street at dusk: the lawns knee-high (no forest, no trees in the road) (six months without mowing), the rolled cars still where they stopped. Coyotes already live in and around many North American cities and suburbs (e.g. Chicago's Cook County Coyote Project, Gehrt 2007; urban coyotes are well documented), and with no people they move in: three coyotes circle at the edge of the street; your dogs bunch around you, hackles up; Mittens on your shoulder, scared. Nobody is hurt."
+ },
+ {
+  "id": "l9",
+  "text": "So you light the biggest fire you can.",
+  "key": "fire",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "The thread again (is anyone out there?): night, a clearing on the hill above the dark town, you light a huge signal bonfire (the same hill as week two, now at night; you have a few months' stubble). Dogs around you, Mittens on a log. It is the brightest thing for kilometres because every electric light on Earth is out. Camera starts the big pull-out (crane up and back)."
+ },
+ {
+  "id": "l10",
+  "text": "From space, Earth is dark. Except your fire.",
+  "key": "fire",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "BIGGEST REVEAL in the last 2-3 s: continuous pull-out from the fire to orbit; the whole night side of the Earth is black (normally it glows with city lights, e.g. NASA 'Black Marble' images) except ONE bright orange dot: your fire; the counter turns from ~0% to 'LIGHTS ON EARTH: 1'. Satellites can see that: the VIIRS Day/Night Band on Suomi NPP/NOAA-20 detects single fishing-boat lights and gas flares at night (NASA Earth Observatory, 'Night Lights' / VIIRS DNB), so a huge bonfire is visible from orbit. (Natural fires from lightning would also show; the line says 'Earth is dark' = no city lights, which is the point.) The camera ends exactly on the frame-0 composition."
+ },
+ {
+  "id": "l11",
+  "text": "How long would you keep looking?",
+  "key": "looking",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "Specific answerable question (pays off the thread 'is anyone else out there?'), spoken while the camera is still drifting over the dark Earth; it runs straight into the title question at the loop: '...How long would you keep looking? / What if every human disappeared except you?'. No end card; last frame = frame 0."
+ }
+]

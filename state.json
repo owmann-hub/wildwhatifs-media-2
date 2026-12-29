@@ -4136,7 +4136,10 @@
       "title": "What if every human disappeared except you?",
       "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale.",
       "kind": "daydream",
-      "escalate": false
+      "escalate": false,
+      "status": "made_not_queued",
+      "made": "2026-12-29",
+      "note": "Dec 29: video made (lights-out angle) but NOT queued: video-look checker FIX FIRST after 2 fix rounds (B3 camera still 0.0-1.2 s). Files in videos/2026-12-29-onlyyou*.mp4 for the owner to review."
     },
     {
       "date": "2026-12-30",
@@ -4839,5 +4842,40 @@
   "calendar_rule": "Owner Dec 26: channels alternate. What If posts every other day at 23:00 Buenos Aires (days since 2026-12-26 is EVEN); the zombie channel has the other days. Dec 26 blackhole (approved), Dec 27 invisible and Dec 28 tree were already scheduled in vidIQ and stay. Next new video: Dec 30.",
   "retention_dec26": "Best ~80% watched (hair 81, gravity flipped 79, nails 76, last person 76); hiccups 55, burps 61 lose people at 10-15 s; 47% swipe at start.",
   "zapier_backoff_until": "2026-12-29T23:33:57-03:00",
-  "new_years_plan_applied": true
+  "new_years_plan_applied": true,
+  "not_queued": [
+    {
+      "slug": "onlyyou",
+      "post_date": "2026-12-29",
+      "type": "timelapse",
+      "kind": "daydream",
+      "escalate": true,
+      "file": "videos/2026-12-29-onlyyou.mp4",
+      "file_tiktok": "videos/2026-12-29-onlyyou-nomusic.mp4",
+      "title": "WHAT IF every human disappeared except you? 🌑",
+      "caption": "The lights go out first. 8 billion people, one blink, just you. Day two: whole cities blink out. Week two: almost every light on Earth is gone. Month six: you light the biggest fire you can. Send this to the friend who'd keep looking with you. How long would you keep looking? 👇",
+      "hashtags": "#whatif #alone #science #mittens #shorts",
+      "place": "your street on a busy morning (street kit v2), the same street at night, your town + the city from above at night, the highway from above (HELP letters), the hill above town at dusk (hospital = last light), your street at dusk month six (knee-high lawns), the hill at night (signal fire), Earth from space at night (one light)",
+      "cast": [
+        "THE JOGGER (new, vanishes)",
+        "THE MOWER NEIGHBOUR with his robot mower (new, vanishes; the mower keeps going)",
+        "THE STREET'S DOGS (new, 5)",
+        "COYOTES (new, 3)",
+        "MITTENS (stare after the dogs pile in; signs HELP with his paws)"
+      ],
+      "duration_s": 36.0,
+      "upgrades": 8,
+      "music": "procedural song key 50 bpm 116 (music_library empty; new style on hold)",
+      "qa": "render.mjs qa clean after fixes (focus flags at 3.0 and 16.5-19 fixed); qa.py: no issues on both files (36.0 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok); every sheet viewed; mix voice-over-music 9.0 dB, voice-over-effects 15.6 dB; no-music copy made.",
+      "checks": {
+        "topic": "GO (scope 5, instant 5, ends bigger 5, logic 5, fresh 4)",
+        "script": "GO 39/45 (round 2; round 1 38/45)",
+        "facts_policy": "OK after 2 fix rounds (r1 FIX FIRST: too close to Dec 5 'last person' + 'every car' overclaim + day1/day2 overlap -> rebuilt around the lights going out, new LIGHTS ON EARTH counter, no forest; r2 FIX FIRST: 'zero lights' overclaim, robot mower, lights angle in caption -> fixed; r3: only a caption timeline fix, applied)",
+        "video_look": "FIX FIRST 39/60 after 2 fix rounds (r1 39/60, r2 36/60, r3 39/60). Still blocking: B3 = 2 (camera reads as still 0.0-1.2 s on the dark Earth hold). r3 other notes: counter switches metric 0-5 s (HUMANS -> LIGHTS), B8 extras (time tag, REWIND, Mittens circle), cat cropped at 11-12 s with a black dog at the left edge, arms stiff at 9.5 s, city towers plain boxes 17-18 s, bonfire ground empty 30 s. Fixed between rounds: square star glare in space, cars passing through each other, driver head through the roof, dogs clipping legs, joints (kneel, walk knees), hill framing, counter out of the top band, more highway/town detail.",
+        "sound": "POST 12/14 (Voice 3, Mix 3, Shape 2, SFX+copyright 4; r1 11/14)"
+      },
+      "approval": "not_queued",
+      "status": "not_queued: video-look checker still FIX FIRST after 2 fix rounds"
+    }
+  ]
 }
