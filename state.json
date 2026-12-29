@@ -2086,7 +2086,8 @@
         "posted_at": "2026-12-25T19:20-03:00",
         "via": "vidiq",
         "checked_at": "2026-12-25T23:33-03:00"
-      }
+      },
+      "files_deleted": "2026-12-29 (housekeeping: all platforms done >3 days)"
     },
     {
       "slug": "voice",
@@ -2283,7 +2284,8 @@
         "posted_at": "2026-12-25T22:30-03:00",
         "via": "vidiq",
         "checked_at": "2026-12-25T23:33-03:00"
-      }
+      },
+      "files_deleted": "2026-12-29 (housekeeping: all platforms done >3 days)"
     },
     {
       "slug": "blackhole",
@@ -2435,8 +2437,17 @@
         "note": "Dec 25 owner: Wild What Ifs no longer posts to TikTok"
       },
       "instagram": {
-        "status": "pending",
-        "due": "2026-12-29T06:35-03:00"
+        "status": "posted",
+        "due": "2026-12-29T06:35-03:00",
+        "vidiq_post": "a74571b9-e194-40c4-bde0-74e22c9cef25",
+        "publication_id": "b0c4c747-a583-4af6-a093-1efdb3a64e63",
+        "upload_id": "4a1e461d-4156-4f79-84fb-3343737f0a75",
+        "url": "https://www.instagram.com/reel/DhhxVtmBQHV/",
+        "permalink": "https://www.instagram.com/reel/DhhxVtmBQHV/",
+        "media_id": "18115864237911925",
+        "posted_at": "2026-12-29T06:41-03:00",
+        "via": "vidiq",
+        "ai_label": true
       }
     }
   ],
