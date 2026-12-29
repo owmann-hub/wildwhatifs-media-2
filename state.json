@@ -2416,14 +2416,18 @@
       "upgrades": 7,
       "music": "procedural song key 52 bpm 120 (music_library empty)",
       "qa": "render.mjs qa (0.5 s): flags at 2.0 (rewind), 14.0/14.5/16.5 (camera panning reporter -> trampoline, tree briefly in front), 18.5 (rolling car passes in front of you = the 'cars roll away' moment), 27.5-30 (town aerial, focus house mid-air) - all checked by eye; fixed before the final render: a parked car filling the trampoline shot, the laundry out of frame, a car rolling into the lens, the Earth too close at the end. qa.py: no issues for both files (36.5 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok after moving the space shot to the last 3 s). All 3 sheets viewed plus ~45 draft stills incl. frame 0.1 s (the stopped Earth with polar oceans + equatorial continent, title, 0 km/h, Mittens circle), the first reward (cereal flies at 5.7 s) and the last frame (= frame 0). Mix: voice-over-music 9.0 dB, voice-over-effects 15.1 dB; no-music copy made. 7 upgrades each with a real threshold: -10 (bus braking, cereal keeps going), -50 (Beaufort 7 near gale, laundry flat), -120 (Beaufort 12 hurricane, trampoline), -260 (> Cat 5 252 km/h, EF3 cars thrown), -700 (> 603 km/h maglev record, EF5 houses off foundations), -1,000 (> airliner cruise ~900), 0 (1 solar day = 1 year) + finale: oceans to the poles (21 km equatorial bulge; Esri/Fraczek 2010 map). Boom zoom on Mittens holding your ankle (21.45 s); comment moment = Mittens' stare after your house leaves (26.0-27.35 s, silence). Known minors: the Earth maps are simplified drawings (wavy coastline), flying houses seen from below look like brick boxes, Mittens' stare is in profile (he hangs sideways), file encoded at maxrate 8M to stay under 40 MB.",
-      "approval": "pending",
+      "approval": "approved",
       "youtube": {
-        "status": "retry_later",
+        "status": "vidiq_draft",
         "due": "2026-12-28T20:57-03:00",
         "note": "Dec 28 night check: backoff expired 23:33; one Zapier attempt -> 429; no retry. No vidIQ post/draft found. Waiting for owner OK in vidIQ.",
         "checked_at": "2026-12-28T22:57-03:00",
         "error": "Zapier youtube_upload_video: 429 Too Many Requests",
-        "attempted_at": "2026-12-28T23:33:57-03:00"
+        "attempted_at": "2026-12-28T23:33:57-03:00",
+        "vidiq_post": "f965a67d-5bce-4481-917c-d8b3124704b7",
+        "vidiq_publication_id": "eebddea7-b5a9-4139-99ed-138c887738ee",
+        "vidiq_upload_id": "6e672b84-1219-405d-8fa3-1bce3e64793e",
+        "owner_ok": "2026-12-28 23:4x (chat reply ok); vidIQ draft made, final publish confirmation pending"
       },
       "tiktok": {
         "status": "retired",
