@@ -2556,7 +2556,8 @@
     "voice",
     "tree",
     "snow",
-    "blackhole"
+    "blackhole",
+    "fireworks"
   ],
   "plan_november": [
     {
@@ -3487,6 +3488,10 @@
     {
       "slug": "fly",
       "place": "BUS 12 stop on your street -> above your roof -> clouds over your town -> 11 km with a plane -> 30 km edge of space"
+    },
+    {
+      "slug": "fireworks",
+      "place": "your porch at midnight (street kit v2, sparkler floodlights the street) -> the neighbour's lawn + his rocket followed up through the clouds -> the whole street, 40 rockets, car alarms -> the hill above town facing the city show (bright midnight, pressure wave over the town) -> crane over the whole valley town (every window flashing) -> a branch of singing birds -> low over the continent -> Earth from space, chains of blooms along each time zone (time-lapse +1..+5 hours)"
     }
   ],
   "cast_log": [
@@ -3807,6 +3812,15 @@
         "kid at the bus stop (+1000 AURA, MY BALL!)",
         "plane passenger (SIR?!)",
         "vulture"
+      ]
+    },
+    {
+      "slug": "fireworks",
+      "cast": [
+        "THE GRAPE NEIGHBOUR (new: eats his 12 New Year's grapes through everything)",
+        "THE PROPOSER + partner (new, Bad Timing: the boom knocks the ring box out of his hand)",
+        "SONGBIRDS (new)",
+        "MITTENS (stare after the car alarms; boom zoom at the boom)"
       ]
     }
   ],
@@ -4214,7 +4228,10 @@
       "escalate": true,
       "title": "What if fireworks were 1,000 times stronger?",
       "type": "race",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. NEW YEAR'S PLAN (owner, Dec 28): New Year's Eve fireworks worldwide; your street, then whole cities, then seen from space."
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. NEW YEAR'S PLAN (owner, Dec 28): New Year's Eve fireworks worldwide; your street, then whole cities, then seen from space.",
+      "status": "made",
+      "made": "2026-12-30",
+      "note": "Dec 30: video made but NOT queued: video-look checker FIX FIRST after 2 fix rounds (r3 39/60, B3 = 2: camera still 17.9-19.0 s). Files videos/2026-12-30-fireworks*.mp4 for the owner to review."
     },
     {
       "date": "2026-12-31",
@@ -4918,5 +4935,50 @@
   "retention_dec26": "Best ~80% watched (hair 81, gravity flipped 79, nails 76, last person 76); hiccups 55, burps 61 lose people at 10-15 s; 47% swipe at start.",
   "zapier_backoff_until": "2026-12-29T23:33:57-03:00",
   "new_years_plan_applied": true,
-  "not_queued": []
+  "not_queued": [
+    {
+      "slug": "fireworks",
+      "post_date": "2026-12-30",
+      "type": "race",
+      "kind": "world",
+      "escalate": true,
+      "file": "videos/2026-12-30-fireworks.mp4",
+      "file_tiktok": "videos/2026-12-30-fireworks-nomusic.mp4",
+      "title": "WHAT IF fireworks were 1,000 times stronger? 🎆",
+      "caption": "One sparkler lights the whole street. Every car alarm screams. The birds think it's morning. From space, a line of flashes runs down the planet. Send this to the friend who lights the fireworks every year. Which city would you watch it from? 👇",
+      "hashtags": "#whatif #newyearseve #fireworks #science #shorts",
+      "place": "your porch at midnight (street kit v2, sparkler floodlights the street) -> the neighbour's lawn + his rocket followed up through the clouds -> the whole street, 40 rockets, car alarms -> the hill above town facing the city show (bright midnight, pressure wave over the town) -> crane over the whole valley town (every window flashing) -> a branch of singing birds -> low over the continent -> Earth from space, chains of blooms along each time zone (time-lapse +1..+5 hours)",
+      "cast": [
+        "THE GRAPE NEIGHBOUR (new: eats his 12 New Year's grapes through everything)",
+        "THE PROPOSER + partner (new, Bad Timing: the boom knocks the ring box out of his hand)",
+        "SONGBIRDS (new)",
+        "MITTENS (stare after the car alarms; boom zoom at the boom)"
+      ],
+      "duration_s": 37.0,
+      "upgrades": 9,
+      "music": "procedural song key 53 bpm 124 (music_library empty; new style on hold)",
+      "qa": "render.mjs qa checked (flags fixed or false alarms: rewind 1.5 s); qa.py: no issues on both files (37.0 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok after fix); every sheet viewed; mix voice-over-music 9.0 dB, voice-over-effects 14.0 dB; no-music copy made.",
+      "checks": {
+        "topic": "GO (scope 4, instant 5, ends bigger 5, logic 4, fresh 4)",
+        "script": "GO 37/45 (round 2; r1 FIX FIRST 35/45: numbers in upgrade lines)",
+        "facts_policy": "OK (round 2; r1 FIX FIRST: frame 0 too close to Dec 29 dark Earth -> coloured bloom chains)",
+        "video_look": "FIX FIRST 39/60 after 2 fix rounds (r1 31/60, r2 36/60, r3 39/60). Still blocking: B3 = 2 (camera reads as still 17.9-19.0 s; many slow slides). r3 other notes: 1,000x strength not obvious enough (bursts look normal-sized at 7-9 s, city just hazy 15-21 s), framing off-centre 10-11 s / 20-21 s / 29-31 s, sparkler bloom washes the face 3-5 s, counter hidden during the stare at 13 s, extras (place tag, REWIND, music notes). Fixed between rounds: still ending (globe now turns + time-lapse of 5 more time zones), counter frozen (now counts up), step back to the street (12:01 now a crane over the whole valley town + birds on the hill), pressure wave visible, framing at 6/15/22 s, a tree blocking 17-18 s.",
+        "sound": "POST 11/14 (Voice 3, Mix 2, Shape 2, SFX+copyright 4; r1 12/14, r2 12/14)"
+      },
+      "approval": "pending",
+      "status": "not_queued: video-look checker still FIX FIRST after 2 fix rounds",
+      "youtube": {
+        "status": "held",
+        "due": "2026-12-30T20:57-03:00"
+      },
+      "tiktok": {
+        "status": "retired",
+        "due": "2026-12-30T23:05-03:00"
+      },
+      "instagram": {
+        "status": "held",
+        "due": "2026-12-31T06:35-03:00"
+      }
+    }
+  ]
 }

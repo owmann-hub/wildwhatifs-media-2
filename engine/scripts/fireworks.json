@@ -1,0 +1,91 @@
+[
+ {
+  "id": "l0",
+  "text": "What if fireworks were 1,000 times stronger?",
+  "say": "What if fireworks were one thousand times stronger?",
+  "key": "1,000",
+  "nocap": true,
+  "speed": 1.12,
+  "formula": "Title question word for word (6 words after 'What if', one rule: every firework releases 1,000x the energy, so 1,000x the light and sound energy). Spoken from 0 s over the END STATE: Earth from space at night, low over the curved limb, a north-south chain of huge COLOURED firework blooms (gold, red, green, blue domes of light, each brighter than a city) along your time zone, coloured glow on the clouds, and the next zone's chain just starting to sparkle; deliberately different from the Dec 29 dark-Earth-with-one-light shot (colour, motion, low limb angle, many bursts, not city lights); title on screen. Hold ~1.3 s, then REWIND to your front porch at 11:59 PM on New Year's Eve. COUNTER (own): FIREWORKS LIT, big at the top: 1 -> 2 -> 40 -> THOUSANDS -> 1,000,000+ -> 2,000,000+ (frame 0 shows 2,000,000+); small label = the place. Thread / open question for tension: how far does it go? Each step is bigger; the last line says it will not stop: the next time zone in one hour. Spoken counter: one sparkler, forty rockets, thousands of shells, a million more, a million more every hour."
+ },
+ {
+  "id": "l1",
+  "text": "Midnight. One sparkler lights up your whole street.",
+  "key": "sparkler",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 1 (FIREWORKS LIT 1, label YOUR PORCH), first reward ~3.5 s. Your street (street kit v2) at night, New Year's Eve, houses with lit windows and string lights. You light a sparkler on your porch; 1,000x the light output turns it into a floodlight: the whole street, the houses opposite and the parked cars throw long hard shadows, sparks spray metres across the lawn. Light energy scales with the energy released (same chemistry, 1,000x the fuel burning per second -> ~1,000x the luminous output). A normal sparkler gives a small glow of a few metres; at 1,000x it is in stadium-floodlight territory (illustrative, not a number on screen). Mittens on the porch: fur puffs, pupils tiny."
+ },
+ {
+  "id": "l2",
+  "text": "Your neighbour's rocket flies 30 times faster. Straight above the clouds.",
+  "key": "30",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 2 (FIREWORKS LIT 2, label NEXT DOOR). THE GRAPE NEIGHBOUR (new) lights a backyard rocket. 1,000x the lift energy: kinetic energy 1/2 m v^2 x1000 -> launch speed x sqrt(1000) ~ 31.6x. A consumer rocket that normally bursts ~50 m up would, without drag, climb ~1000x higher (h = v^2 / 2g); even with heavy air drag it passes low clouds (stratus/cumulus bases ~0.5-2 km, WMO cloud atlas). It bursts above the cloud deck and the clouds glow from inside, punched open. Camera follows the trail up (follow shot / crane)."
+ },
+ {
+  "id": "l3",
+  "text": "Forty rockets on your street. Every car alarm screams.",
+  "key": "alarm",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 3 (FIREWORKS LIT 40, label YOUR STREET; illustrative count for one street). Sound energy x1000 = +30 dB (10*log10(1000) = 30). Loud bangs (thunder, fireworks) already trigger car alarms through their shock/vibration sensors (MotorBiscuit, 'Why car alarms go off with loud noises like thunder and fireworks', 2022: 'when there's a loud noise near a car, such as thunder, fireworks, and gunshots, vibrations travel and impact the car, which makes the car alarm go off'). At +30 dB every parked car's alarm goes off at once, hazard lights blinking down the street. ABSURD-BUT-REAL #1: THE GRAPE NEIGHBOUR keeps calmly eating his 12 New Year's grapes (Spanish/Latin American midnight tradition) through it all. Then MITTENS' STARE at camera (silence, push-in ~1.3 s) = comment moment. Tension: the street shakes, hazard lights everywhere, Mittens hides under the porch bench after the stare."
+ },
+ {
+  "id": "l4",
+  "text": "Downtown, thousands of shells. Midnight turns 1,000 times brighter.",
+  "key": "1,000",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 4 (FIREWORKS LIT counts up 40 -> 5,000+, label THE CITY; spoken 'thousands of shells': big city shows fire thousands of shells; the 5,000+ on screen is an illustrative 'thousands' figure, not a sourced count). New place: the hill above town looking at the city skyline. Light x1000: a big show seen from a few km away gives a dim, flickering glow on the ground (well under 1 lux, moonlight-level ~0.1-0.3 lux); x1000 brings it to roughly 100-300 lux, the level of a dark overcast day (overcast daylight ~100-1,000 lux; illuminance reference tables, e.g. Engineering Toolbox / IES). So 'bright as day' = a gloomy-day level, shown as a white-gold sky, sharp shadows behind the people on the hill. THE PROPOSER (new, Bad Timing) is down on one knee; the flash lights them like a stage. Line now says exactly '1,000 times brighter' (light x1000, the premise); the picture shows a gloomy-day-bright white-gold sky."
+ },
+ {
+  "id": "l5",
+  "text": "Ten seconds later, the boom hits. Thirty decibels louder.",
+  "key": "thirty",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 5. Sound travels ~343 m/s, so the boom of a show 3-4 km away arrives ~10 s after the flash (3,430 m / 343 m/s = 10 s). Sound energy x1000 = +30 dB (10*log10(1000) = 30). Shown: a visible pressure ring of dust and leaves rolling over the town from the city toward the hill, trees bending, the Proposer's ring box jolted out of his hand into the grass (Bad Timing). Danger rises; nobody hurt."
+ },
+ {
+  "id": "l6",
+  "text": "Every window rattles. Birds start their morning song at 12:01.",
+  "key": "12:01",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 6 (absurd-but-real #2). At +30 dB the boom makes window panes and walls vibrate across town (normal big shows already rattle nearby windows): shown from a crane over the whole valley town below the hill: hundreds of houses, every window flashing and shaking, car hazard lights blinking in every street. Birds: songbirds time their dawn song by light; birds under bright artificial light start singing before dawn (Miller 2006, The Condor 108:130-139, American robins; Kempenaers et al. 2010, Current Biology, streetlights advance dawn song). With the sky 1,000x brighter at midnight, birds in the hill trees wake and sing. Mittens annoyed. '12:01': the flash is at midnight and the boom ~10 s later; birds react within the first minute (illustrative)."
+ },
+ {
+  "id": "l7",
+  "text": "Then a million more go off across your time zone.",
+  "key": "million",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 7 (FIREWORKS LIT: 1,000,000+, spoken 'a million more', label YOUR TIME ZONE; illustrative). Every city in the same time zone reaches midnight at the same moment, so their shows start together (fact of clocks/time zones). New place: aerial over the continent at night, dozens of cities flashing white at the same instant, a chain of glowing domes running north to south. 'a million more' is a deliberately low illustrative figure for every city show and backyard firework across a whole time zone of the Americas at once (hundreds of millions of people). Counter counts up 8,000 -> 1,000,000+ and keeps climbing slowly (illustrative)."
+ },
+ {
+  "id": "l8",
+  "text": "From space, a line of flashes runs down the planet.",
+  "key": "space",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 8 (pull out to orbit, coloured blooms along the line). Time zones are bands of ~15 degrees of longitude (360/24) running pole to pole, so midnight falls on a north-south line of cities. City lights are already visible from orbit (NASA Earth Observatory 'Black Marble' / astronaut night photos from the ISS at ~400 km); fireworks 1,000x brighter would flash far brighter than any city, so from space the midnight time zone shows as a line of bright white flashes from top to bottom of the night side."
+ },
+ {
+  "id": "l9",
+  "text": "Every hour, the next time zone adds a million more.",
+  "key": "hour",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "Tension: it never stops. Midnight moves west by one standard time zone every hour (15 degrees per hour), so the next line of flashes starts an hour later (a few zones are offset by 30 or 45 minutes; 'the next time zone' is still true). The camera keeps drifting; the next band to the west begins to sparkle. Counter moves: 1,000,000+ -> 2,000,000+, label NEXT TIME ZONE; 'every hour' = it keeps going all night around the planet. BIGGEST REVEAL in the last 2-3 s (during l9 end and l10): the camera keeps pulling back to the widest shot of the video, the whole planet, with the second chain of coloured blooms igniting west of the first: the planet itself now ringed by two lines of light, and it will keep going all night. VISUAL (Dec 30 look fix): after the next zone lights at 33.2 s, the last 3 s are a clearly labelled TIME-LAPSE of the following hours (+1 HOUR ... +5 HOURS under the counter) while the planet turns: one more chain of blooms every 'hour', the counter 2,000,000+ -> 6,000,000+ (a million more per zone, as narrated). Frame 0 = that final state."
+ },
+ {
+  "id": "l10",
+  "text": "Which city would you watch it from?",
+  "key": "city",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "Specific answerable comment question, spoken over the moving space shot (no end card); runs straight into the title at the loop: '...Which city would you watch it from? / What if fireworks were 1,000 times stronger?'. Last frame = frame 0 composition."
+ }
+]
