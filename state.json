@@ -4902,6 +4902,15 @@
       "title": "What if you could teleport?",
       "type": "rule",
       "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale. (moved from its old date by the owner's New Year's plan, Dec 28)"
+    },
+    {
+      "date": "2027-01-13",
+      "slug": "everyone-jumps",
+      "kind": "world",
+      "escalate": true,
+      "title": "What if everybody jumped at the same time?",
+      "type": "race",
+      "notes": "Owen's idea (Dec 30): a REMAKE of the Nov 16 jump video, which he found confusing because it came before the rules were clear. Build it fresh, not from the Nov 16 files. All 8 billion people jump at once; the landings shake the ground, start in your street and end with what it does to the whole planet. It must make sense: every step follows logically from the premise, nothing random, real physics checked before scripting, and it ends bigger than it starts (★★.20). Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply."
     }
   ],
   "upload_issues_dec25": "Zapier YouTube upload 429 since Dec 22 (quota); vidiq_instagram_publish_reel removed (use vidiq_social_post_*); Metricool free plan 20 posts/month used up for December (TikTok fails until Jan 1).",
