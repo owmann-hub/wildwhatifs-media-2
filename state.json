@@ -4802,16 +4802,16 @@
       "escalate": true,
       "title": "What if time froze at 11:59:59 on New Year's Eve?",
       "type": "race",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. NEW YEAR'S PLAN (owner, Dec 28): The whole planet stuck one second before midnight."
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. NEW YEAR'S PLAN (owner, Dec 28): The whole planet stuck one second before midnight. OWNER (Dec 30): topic check against ★★.20; he asked Claude to fix the topics that broke or bent the rules. REWORKED: it must make sense: you and Mittens are the only ones still moving (the same exception as Dec 31), walk from the frozen party to the frozen city, and end on the frozen planet from space with every firework stuck mid-burst. Make it look and feel different from Dec 31's 'every year in one second'."
     },
     {
       "date": "2027-01-02",
-      "slug": "tsunami-beach",
-      "type": "race",
-      "title": "What if a tsunami hit your beach?",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale.",
+      "slug": "wind-stronger",
       "kind": "fear",
-      "escalate": false
+      "escalate": true,
+      "title": "What if the wind got 10 km/h stronger every hour?",
+      "type": "race",
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. Every step follows logically from the premise, nothing random; check every number before scripting. OWNER (Dec 30): topic check against ★★.20; he asked Claude to fix the topics that broke or bent the rules. Replaces 'What if a tsunami hit your beach? (one beach = in between)'. Counter = wind speed with real thresholds (umbrellas, trees, roofs, hurricane categories, faster than any storm ever measured); your street, then cities, then storms covering the planet seen from space."
     },
     {
       "date": "2027-01-03",
@@ -4824,12 +4824,12 @@
     },
     {
       "date": "2027-01-04",
-      "slug": "jump-100x",
-      "type": "race",
-      "title": "What if you could jump 100× higher?",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale.",
+      "slug": "stronger-10x",
       "kind": "daydream",
-      "escalate": false
+      "escalate": true,
+      "title": "What if you got 10 times stronger every minute?",
+      "type": "race",
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. Every step follows logically from the premise, nothing random; check every number before scripting. OWNER (Dec 30): topic check against ★★.20; he asked Claude to fix the topics that broke or bent the rules. Replaces 'What if you could jump 100x higher? (a fixed jump can't end bigger; Jan 13 covers everyone jumping)'. Your own body: lift a chair, a car, a truck, a house; the ground can't hold what you lift, so you sink and crack the street; end at planet scale with real physics (what holding a mountain does to the ground)."
     },
     {
       "date": "2027-01-05",
@@ -4842,12 +4842,12 @@
     },
     {
       "date": "2027-01-06",
-      "slug": "volcano-yard",
-      "type": "race",
-      "title": "What if a volcano opened in your backyard?",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale.",
+      "slug": "all-volcanoes",
       "kind": "fear",
-      "escalate": false
+      "escalate": true,
+      "title": "What if every volcano on Earth erupted at once?",
+      "type": "race",
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. Every step follows logically from the premise, nothing random; check every number before scripting. OWNER (Dec 30): topic check against ★★.20; he asked Claude to fix the topics that broke or bent the rules. Replaces 'What if a volcano opened in your backyard? (one backyard = in between)'. About 1,350 active volcanoes; ash over cities, flights grounded, the sky going dark worldwide, a volcanic winter; end with the darkened planet from space."
     },
     {
       "date": "2027-01-07",
@@ -4878,12 +4878,12 @@
     },
     {
       "date": "2027-01-10",
-      "slug": "fall-sun",
-      "type": "race",
-      "title": "What if you fell into the Sun?",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale. (moved from its old date by the owner's New Year's plan, Dec 28)",
+      "slug": "sun-hotter",
       "kind": "fear",
-      "escalate": false
+      "escalate": true,
+      "title": "What if the Sun got 1% hotter every day?",
+      "type": "race",
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. Every step follows logically from the premise, nothing random; check every number before scripting. OWNER (Dec 30): topic check against ★★.20; he asked Claude to fix the topics that broke or bent the rules. Replaces 'What if you fell into the Sun? (a trip, not a change to the world or your body)'. Hotter summers, ice melting, oceans warming, then oceans boiling; end with Earth seen from space as the Sun swells. Keep the order of effects real."
     },
     {
       "date": "2027-01-11",
@@ -4896,12 +4896,12 @@
     },
     {
       "date": "2027-01-12",
-      "slug": "teleport",
+      "slug": "everyone-teleports",
       "kind": "daydream",
-      "escalate": false,
-      "title": "What if you could teleport?",
+      "escalate": true,
+      "title": "What if everyone on Earth could teleport?",
       "type": "rule",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. Personal-sized is fine; no need to reach planet scale. (moved from its old date by the owner's New Year's plan, Dec 28)"
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. Every step follows logically from the premise, nothing random; check every number before scripting. OWNER (Dec 30): topic check against ★★.20; he asked Claude to fix the topics that broke or bent the rules. Replaces 'What if you could teleport? (only a list of places)'. Empty roads and airports, then traffic, borders, cities and shops changing worldwide; end with the whole planet rearranged. Consequences must follow logically."
     },
     {
       "date": "2027-01-13",
