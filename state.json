@@ -2240,7 +2240,8 @@
         "media_id": "18086163875739801",
         "posted_at": "2026-12-27T13:00-03:00",
         "via": "vidiq"
-      }
+      },
+      "files_deleted": "2026-12-31 (housekeeping: all platforms done >3 days)"
     },
     {
       "slug": "snow",
@@ -2341,7 +2342,8 @@
         "via": "vidiq",
         "ai_label": true
       },
-      "approved_at": "2026-12-26 (owner replied \"ok\" in the Youtube chat)"
+      "approved_at": "2026-12-26 (owner replied \"ok\" in the Youtube chat)",
+      "files_deleted": "2026-12-31 (housekeeping: all platforms done >3 days)"
     },
     {
       "slug": "fly",
@@ -2560,12 +2562,19 @@
         "status": "retired"
       },
       "instagram": {
-        "status": "scheduled_vidiq",
+        "status": "posted",
         "vidiq_post": "5dbdbfc5-8033-46f8-afce-44367086cae0",
         "publication_id": "8c5a95d1-e335-4159-a241-e3a107310fd0",
         "due": "2026-12-31T06:35-03:00",
         "scheduled_for": "2026-12-31T06:35-03:00",
-        "checked_at": "2026-12-30T23:32-03:00"
+        "checked_at": "2026-12-31T06:36-03:00",
+        "url": "https://www.instagram.com/reel/Dhm6u-EtJpy/",
+        "permalink": "https://www.instagram.com/reel/Dhm6u-EtJpy/",
+        "media_id": "17881002285584167",
+        "posted_at": "2026-12-31T06:35-03:00",
+        "via": "vidiq",
+        "ai_label": true,
+        "note": "published by the vidIQ schedule; confirmed by morning run (no re-publish)"
       },
       "approval_note": "owner Dec 30 19:29: upload as is (look check FIX FIRST 39/60 known)"
     }
