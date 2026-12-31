@@ -2551,16 +2551,21 @@
         "status": "posted",
         "id": "_UKce7GmwW4",
         "url": "https://www.youtube.com/shorts/_UKce7GmwW4",
-        "posted_via": "vidIQ"
+        "posted_via": "vidIQ",
+        "vidiq_post": "5dbdbfc5-8033-46f8-afce-44367086cae0",
+        "vidiq_publication_id": "a801e3d6-e367-4b52-916c-23937f3f34f0",
+        "confirmed_at": "2026-12-30T23:32-03:00"
       },
       "tiktok": {
         "status": "retired"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "scheduled_vidiq",
         "vidiq_post": "5dbdbfc5-8033-46f8-afce-44367086cae0",
         "publication_id": "8c5a95d1-e335-4159-a241-e3a107310fd0",
-        "due": "2026-12-31T06:35-03:00"
+        "due": "2026-12-31T06:35-03:00",
+        "scheduled_for": "2026-12-31T06:35-03:00",
+        "checked_at": "2026-12-30T23:32-03:00"
       },
       "approval_note": "owner Dec 30 19:29: upload as is (look check FIX FIRST 39/60 known)"
     }
