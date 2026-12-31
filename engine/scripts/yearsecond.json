@@ -1,0 +1,94 @@
+[
+ {
+  "id": "l0",
+  "text": "What if every year passed in one second?",
+  "key": "year",
+  "nocap": true,
+  "speed": 1.12,
+  "formula": "Title question word for word (7 words after 'What if', one rule). Spoken from 0 s over the END STATE (Dec 31 test rule: frame 0 = the single biggest moment): Earth from space 31 million years from now, framed CLOSE on Australia: the continent slid 2,000 km north into Asia from its dashed old outline, a huge glowing arrow with a '2,000 KM' tag, ice-sheet caps at the top of the globe, the blurred Sun band glowing across space, counter YEAR 31,538,026 big at the top, a big pulsing pin 'YOU + MITTENS' (Script checker r1 fix: make frame 0 extreme). Hold ~1.3 s, then REWIND to your front lawn at 11:59:59 PM on New Year's Eve 2026. COUNTER (own): YEAR 2026 -> 2027 ... -> 2042 -> 2086 -> 2626 -> 3000 -> 88,426 -> 606,826 -> 31,538,026. Open question for tension (A9): where does it stop? Every step is bigger in time, place and danger; the last line asks A or B."
+ },
+ {
+  "id": "l1",
+  "text": "Only you and Mittens stay outside time.",
+  "key": "Mittens",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "The one setup line (owner's idea: the hero and Mittens are not affected while the world ages around them). Shown: your front lawn (street kit v2) at 11:59:59 PM, Dec 31 2026, party hats, a clock '11:59:59', the neighbour with a baby in a stroller on the porch next door. Says why you don't age or starve: you are outside time. Your town is in the northern US (Great Lakes latitude, ~43 N), inside the area that ice-age ice sheets covered (they reached about 40 N), so the l8 ice step is logical."
+ },
+ {
+  "id": "l2",
+  "text": "Midnight. Every second, a whole year. Snow, flowers, snow.",
+  "key": "year",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 1 (first reward ~5 s): the clock hits midnight and the counter rolls 2027, 2028... one per real second (1 s = 1 year, the premise). 365 days per second means 365 day-night cycles per second (365 Hz flicker), which the eye averages to steady light; the Sun's daily paths blur into a glowing band across the sky that swings north-south once a second (seasons; real: the Sun's noon height changes with the seasons by 2 x 23.4 degrees). Seasons strobe once per second: snow on the lawn, then green grass and flowers, orange leaves, snow again."
+ },
+ {
+  "id": "l3",
+  "text": "Sixteen seconds. The baby next door drives off.",
+  "key": "Sixteen",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 2 (YEAR 2042 = 2026 + 16): 16 seconds = 16 years. The baby born in 2026 is 16 and can drive in most US states (licence age 16; IIHS state licensing table). Shown: the baby in the stroller grows in a time-lapse into a teen who gets in a small car and blurs off down the street. Houses get repainted in flashes, the street tree grows."
+ },
+ {
+  "id": "l4",
+  "text": "One minute. Sixty years. He's a grandpa now.",
+  "key": "grandpa",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 3 (YEAR 2086 = 2026 + 60): 60 s = 60 years; the baby is 60, white hair, a grandkid at his side (illustrative but realistic: many people are grandparents by 60). Shown on the same street: old man waving at you, houses replaced/changed, cars change shape, trees huge. Mittens: shocked."
+ },
+ {
+  "id": "l5",
+  "text": "Ten minutes. Six hundred years. Towers rise around your lawn.",
+  "key": "hundred",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 4 + Dec 31 test rule (new bigger escalation at ~15 s: new place, bigger number): 10 min = 600 s = 600 years (YEAR 2626). New place: crane up from your lawn chair to the whole town: houses vanish and glass towers shoot up around you in a time-lapse (cities are rebuilt many times over centuries; e.g. most of London's buildings are under 200 years old). You and Mittens stay on your little patch of lawn. Danger: towers rising right next to you."
+ },
+ {
+  "id": "l6",
+  "text": "Year 3000. Tourists come to see Mittens.",
+  "key": "3000",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 5, absurd-but-real #1: 974 s after midnight = YEAR 3000. A person and a cat who have not aged for 1,000 years would be a famous sight, so the plaza around your lawn is a tourist spot: a queue, phones flashing, a sign 'THE AGELESS CAT'. Setup: the hero and Mittens never change (l1). Then MITTENS' STARE at the camera (silence, push-in ~1.4 s) = comment moment."
+ },
+ {
+  "id": "l7",
+  "text": "One day. 86,400 years. The stars change shape.",
+  "key": "stars",
+  "say": "One day. Eighty-six thousand four hundred years. The stars change shape.",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 6 (YEAR 88,426 = 2026 + 86,400): 1 day = 86,400 s = 86,400 years. Stars move across the sky (proper motion); over about 50,000-100,000 years the Big Dipper's shape is clearly different (EarthSky, 'The Big Dipper will look different in 100,000 years'; astronomy references on proper motion). Shown: night-sky time-lapse above the ruined/rebuilt city, the Big Dipper's seven stars sliding into a new shape, labelled BIG DIPPER. New place: the sky."
+ },
+ {
+  "id": "l8",
+  "text": "One week. 600,000 years. Ice buries the towers. Does it stop?",
+  "key": "Ice",
+  "say": "One week. Six hundred thousand years. Ice buries the towers. Does it stop?",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 7 (YEAR 606,826 = 2026 + 604,800; '600,000' rounds 604,800): over the last ~800,000 years ice ages have come roughly every 100,000 years (NOAA/NASA Earth Observatory, Milankovitch cycles; ice cores), so a 600,000-year span would normally hold about six glacial cycles; at their peak ice sheets covered much of North America and northern Europe up to ~3 km thick. The spoken open question 'Does it stop?' keeps the tension (A9). Shown: high crane over the land: a white ice sheet sweeps over the towers and pulls back, again and again; danger."
+ },
+ {
+  "id": "l9",
+  "text": "One year. 31 million years. Australia moves 2,000 kilometres.",
+  "key": "2,000",
+  "say": "One year. Thirty-one million years. Australia moves two thousand kilometres.",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 8 + BIGGEST REVEAL in the last 2-3 s (YEAR 31,538,026 = 2026 + 31,536,000 s in a 365-day year). The Australian plate moves north-northeast about 7 cm per year (Geoscience Australia, 'Australia is moving'), so 31.5 million years x 7 cm = ~2,200 km; said as '2,000 kilometres' (rounded down). Shown: pull-out from your spot to the whole planet from space: Australia slides north toward Asia from its dashed old outline; the Atlantic a little wider. Frame 0 = this final state."
+ },
+ {
+  "id": "l10",
+  "text": "Stay outside time, or jump back in? Comment A or B!",
+  "key": "Comment",
+  "say": "Stay outside time, or jump back in? Comment A or B!",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "Dec 31 test rule: a real A/B comment question with two options that follow from the premise (stay outside time with Mittens and watch, vs jump back into normal time; script checker r2 fix), spoken over the moving space shot (no end card); on screen 'A: STAY OUTSIDE TIME   B: JUMP BACK IN - COMMENT A OR B'; runs straight into the title at the loop: '...Comment A or B! / What if every year passed in one second?'. Last frame = frame 0 composition."
+ }
+]
