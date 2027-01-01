@@ -2623,7 +2623,11 @@
         "id": "fN9W8GjfVLE",
         "url": "https://www.youtube.com/shorts/fN9W8GjfVLE",
         "posted_via": "vidIQ",
-        "publish_at": "2026-12-31T20:57-03:00"
+        "publish_at": "2026-12-31T20:57-03:00",
+        "vidiq_post": "62b30f83-37e2-4524-b4c1-40cf7a260b20",
+        "vidiq_publication_id": "75812edb-72b4-456d-891e-0a07d5726640",
+        "confirmed_at": "2026-12-31T22:57-03:00",
+        "confirmed_by": "20:57 evening check (vidIQ status completed; Zapier not used)"
       },
       "tiktok": {
         "status": "retired"
@@ -2634,7 +2638,8 @@
         "publication_id": "c03430d3-bebd-4665-bd4e-86f4f4f30919",
         "due": "2027-01-01T06:35-03:00"
       },
-      "approval_note": "owner Dec 31 20:18: upload at its due time (look check 44/60 known)"
+      "approval_note": "owner Dec 31 20:18: upload at its due time (look check 44/60 known)",
+      "hold_note": "hold:true is left over from before the owner's OK (approval_note Dec 31 20:18); the evening check did not mark it held because YouTube was already published."
     }
   ],
   "premise_bank": [
