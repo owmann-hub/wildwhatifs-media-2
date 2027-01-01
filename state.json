@@ -2651,6 +2651,59 @@
       },
       "approval_note": "owner Dec 31 20:18: upload at its due time (look check 44/60 known)",
       "hold_note": "hold:true is left over from before the owner's OK (approval_note Dec 31 20:18); the evening check did not mark it held because YouTube was already published."
+    },
+    {
+      "slug": "windhour",
+      "post_date": "2027-01-01",
+      "type": "race",
+      "kind": "fear",
+      "escalate": true,
+      "test": "retention-dec31",
+      "file": "videos/2027-01-01-windhour.mp4",
+      "file_tiktok": "videos/2027-01-01-windhour-nomusic.mp4",
+      "title": "WHAT IF the wind got stronger every hour? 🌪️",
+      "caption": "Every hour, all the wind on Earth gets 10 km/h stronger. Your kite finally flies... then it flies you. Then roofs go, then windows, then the whole planet. Where do you hide? A: your basement, or B: the subway tunnel? Comment A or B 👇",
+      "description": "Every hour the wind gets 10 km/h stronger, everywhere at once. From your kite to a planet windier than Neptune.\n\nAnimated · AI voice\n\n#whatif #wind #weather #science #shorts",
+      "hashtags": "#whatif #wind #weather #science #shorts",
+      "place": "Earth from space wrapped in one white storm spiral, 2,580 km/h (frame 0) -> REWIND -> your street on a golden afternoon (street kit v2): the kite flops, flies, drags you; bins roll; the tree next to you rips out; you run inside -> (14 s) the city downtown in a hurricane (awnings tearing, neon signs swinging, parked cars sliding, a SUNNY WEEKEND billboard tearing loose) -> your living room (TV weather map, lamp, pizza, guitar, plants): the roof leaves; Mittens' stare -> the basement stairs (coats, shelf, boxes): cars, sheds and trees fly overhead -> the city: every window bursts at the speed of sound, crane up -> Earth from space, one storm, clouds torn off into space",
+      "cast": [
+        "YOU (hero, kite)",
+        "MITTENS (unimpressed at the flop, chases you, stare after the roof leaves)",
+        "no other people: everyone is sheltering (nobody shown in danger)"
+      ],
+      "duration_s": 38.4,
+      "upgrades": 8,
+      "music": "procedural song (music2.song) key 52, bpm 124 (music_library empty; new style on hold, not used; different key/bpm from Dec 31)",
+      "sound_sources": "narrator Kokoro af_heart (Apache-2.0); music mix.py/music2.py procedural song; all effects synthesized in code (engine/scripts/windhour_sfx.py + mix.py built-ins)",
+      "earth_texture": "engine/assets/earth_atmos_2048.jpg from the three.js examples (MIT), storm clouds drawn in code",
+      "qa": "render.mjs qa checked (only focus flags, all intended: Earth under the storm layers, city/flying-object focus); qa.py: no issues on both files (38.4 s, loudness ok, first line = title, ends on a question, loop ok, ending motion ok); every sheet viewed; mix voice-over-music 9.0 dB, voice-over-effects 14.0 dB; no-music copy made.",
+      "checks": {
+        "topic": "GO (scope 5, instant 3, ends bigger 5, logic 4, fresh 4) for the wind entry; the Jan 1 plan entry 'What if time froze at 11:59:59 on New Year's Eve?' got NEW TOPIC (fresh 1: same core as 'stop time' Dec 19 + Dec 31 time video; 10-word title)",
+        "script": "GO 40/45 (round 2; r1 FIX FIRST 38/45: A/B option B referred to the lost kite)",
+        "facts_policy": "OK (round 2; r1 FIX FIRST: 410 km/h isn't faster than the 486 km/h Doppler record -> moved to hour 50; 2,100 only ties Neptune -> hour 250). Sources: WMO 408 km/h gust Barrow Island 1996; Guinness 486 km/h Bridge Creek-Moore 1999; NASA/Caltech Neptune ~2,000-2,100 km/h; NOAA Saffir-Simpson; Beaufort scale",
+        "video_look": "FIX FIRST 47/60 after 2 fix rounds (bar 48; B3 4, B4 4, B8 3 extra hour/place pill + rewind icon + A/B banner, B9 3 face washed out at 19.2 s / blurry flying objects 25 s, B10 3 last 8 s one Earth shot, B11 3 arms stiff at 3-5 s, B12 3 basement bare-looking; test rule 2 flagged: banner says only 👇, not 'COMMENT')",
+        "video_look_history": [
+          "FIX FIRST 40/60 (B8 0: six fact tags; B9 2: caption 1,240 vs counter 1,250, whisker line over the cat's mouth, faces cut; B10 3; B11 3; B12 3)",
+          "FIX FIRST 42/60 (B8 2; B11 2; end title collision at 38 s; caption on face 19.2 s)",
+          "FIX FIRST 47/60 (final)"
+        ],
+        "sound": "POST 13/14 (round 2; r1 POST 12/14). Voice 3, mix 3, shape 3, sound effects + copyright 4"
+      },
+      "approval": "pending",
+      "hold": true,
+      "status": "not_queued: video-look checker still FIX FIRST (47/60, bar 48) after 2 fix rounds; held for the owner's OK",
+      "youtube": {
+        "status": "held",
+        "due": "2027-01-01T20:57-03:00"
+      },
+      "tiktok": {
+        "status": "retired",
+        "note": "Dec 25 owner: Wild What Ifs no longer posts to TikTok"
+      },
+      "instagram": {
+        "status": "held",
+        "due": "2027-01-02T06:35-03:00"
+      }
     }
   ],
   "premise_bank": [
@@ -4971,16 +5024,21 @@
       "escalate": true,
       "title": "What if time froze at 11:59:59 on New Year's Eve?",
       "type": "race",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. NEW YEAR'S PLAN (owner, Dec 28): The whole planet stuck one second before midnight. OWNER (Dec 30): topic check against ★★.20; he asked Claude to fix the topics that broke or bent the rules. REWORKED: it must make sense: you and Mittens are the only ones still moving (the same exception as Dec 31), walk from the frozen party to the frozen city, and end on the frozen planet from space with every firework stuck mid-burst. Make it look and feel different from Dec 31's 'every year in one second'."
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. NEW YEAR'S PLAN (owner, Dec 28): The whole planet stuck one second before midnight. OWNER (Dec 30): topic check against ★★.20; he asked Claude to fix the topics that broke or bent the rules. REWORKED: it must make sense: you and Mittens are the only ones still moving (the same exception as Dec 31), walk from the frozen party to the frozen city, and end on the frozen planet from space with every firework stuck mid-burst. Make it look and feel different from Dec 31's 'every year in one second'.",
+      "status": "skipped: topic check",
+      "skipped": "topic check 2027-01-01: NEW TOPIC (fresh 1: same core as 'What if you could stop time?' Dec 19 and Dec 31 time video; title 10 words)"
     },
     {
-      "date": "2027-01-02",
+      "date": "2027-01-01",
       "slug": "wind-stronger",
       "kind": "fear",
       "escalate": true,
       "title": "What if the wind got 10 km/h stronger every hour?",
       "type": "race",
-      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. Every step follows logically from the premise, nothing random; check every number before scripting. OWNER (Dec 30): topic check against ★★.20; he asked Claude to fix the topics that broke or bent the rules. Replaces 'What if a tsunami hit your beach? (one beach = in between)'. Counter = wind speed with real thresholds (umbrellas, trees, roofs, hurricane categories, faster than any storm ever measured); your street, then cities, then storms covering the planet seen from space."
+      "notes": "Dec 26 rules: daydream/fear understood in 1 s (★★.2); open on the craziest moment, never the setup (★★.1); biggest reveal in the last 2–3 s + perfect loop (★★.19). All other ★★ basics apply. ★★.20/★★.22 apply. ESCALATE: start small (you/your room/your street), end with the whole planet changed. Every step follows logically from the premise, nothing random; check every number before scripting. OWNER (Dec 30): topic check against ★★.20; he asked Claude to fix the topics that broke or bent the rules. Replaces 'What if a tsunami hit your beach? (one beach = in between)'. Counter = wind speed with real thresholds (umbrellas, trees, roofs, hurricane categories, faster than any storm ever measured); your street, then cities, then storms covering the planet seen from space.",
+      "original_date": "2027-01-02",
+      "made": "2027-01-01",
+      "title_final": "What if the wind got stronger every hour?"
     },
     {
       "date": "2027-01-03",
@@ -5087,5 +5145,11 @@
   "retention_dec26": "Best ~80% watched (hair 81, gravity flipped 79, nails 76, last person 76); hiccups 55, burps 61 lose people at 10-15 s; 47% swipe at start.",
   "zapier_backoff_until": "2026-12-29T23:33:57-03:00",
   "new_years_plan_applied": true,
-  "not_queued": []
+  "not_queued": [
+    {
+      "date": "2027-01-01",
+      "slug": "windhour",
+      "reason": "video-look checker FIX FIRST 47/60 (bar 48) after 2 fix rounds; all other checks pass; held for owner OK (queue item has hold:true)"
+    }
+  ]
 }

@@ -1,0 +1,96 @@
+[
+ {
+  "id": "l0",
+  "text": "What if the wind got stronger every hour?",
+  "key": "wind",
+  "nocap": true,
+  "speed": 1.12,
+  "formula": "Title question word for word (6 words after 'What if', one rule; topic checker GO with this shorter title). Spoken from 0 s over the END STATE (Dec 31 test rule: frame 0 = the single biggest moment of the video): Earth from space at HOUR 250, the whole planet wrapped in one white spinning storm spiral, counter big at the top 'WIND 2,500 KM/H', tag 'FASTER THAN NEPTUNE'. Hold ~1.4 s, then REWIND (rewind sound + ◀◀) to your street at HOUR 1. COUNTER (own): WIND km/h = 10 x hour (premise rate: +10 km/h every hour, starting from calm, all wind on Earth), label HOUR N + place. Open question for tension (A9): does it ever stop? what's left?"
+ },
+ {
+  "id": "l1",
+  "text": "Ten kilometres an hour more, every hour. Everywhere.",
+  "key": "Everywhere",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "The one setup line: states the rate (10 km/h more each hour) and that it is ALL wind on Earth (topic checker: make it read as global). Place A: your street (street kit v2) on a calm sunny afternoon, HOUR 1 = 10 km/h: you try to fly a kite with Mittens beside you; it flops (Beaufort 2 'light breeze' 6-11 km/h: leaves rustle; most kites need roughly 13+ km/h). Opening wish (STANDARD 0.14): you just want your kite up; paid off in l3 (it flies you)."
+ },
+ {
+  "id": "l2",
+  "text": "Hour two. Twenty. Your kite finally flies.",
+  "key": "flies",
+  "speed": 1.12,
+  "y": 1600,
+  "formula": "UPGRADE 1 (first reward ~5 s): HOUR 2 = 2 x 10 = 20 km/h (Beaufort 4 'moderate breeze' 20-28 km/h: raises dust and loose paper, small branches move; a good kite-flying wind). Shown: the kite shoots up and flies, leaves and paper skitter down the street, trees sway."
+ },
+ {
+  "id": "l3",
+  "text": "Hour six. Sixty. Now the kite is flying you.",
+  "key": "you",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 2, absurd-but-real #1: HOUR 6 = 60 km/h (Beaufort 7 'near gale' 50-61 km/h: whole trees in motion, inconvenience felt when walking against the wind). Kite pull F = 0.5 x rho x v^2 x A x CL = 0.5 x 1.2 x (16.7 m/s)^2 x 2 m^2 x 1.0 = ~335 N (~34 kg-force), enough to drag an adult who holds on (kite-dragging accidents are real at these speeds). Shown: you are pulled along the sidewalk on your heels, Mittens running after you, bins rolling, umbrellas flipping, trees bending."
+ },
+ {
+  "id": "l4",
+  "text": "Hour nine. Ninety. Trees rip out. You run inside.",
+  "key": "Trees",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 3: HOUR 9 = 90 km/h (Beaufort 10 'storm' 89-102 km/h: trees uprooted, considerable structural damage). Shown: the street tree next to you tips over roots and all and tumbles down the road; you let go of the kite (it is gone) and you and Mittens run into your house (what a normal person would do)."
+ },
+ {
+  "id": "l5",
+  "text": "Hour 12. 120. Hurricane force, in every city at once.",
+  "key": "Hurricane",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 4 + Dec 31 test rule (new, bigger escalation at 14-16 s: NEW PLACE + new danger): HOUR 12 = 120 km/h >= 118 km/h = hurricane force (Beaufort 12) = Category 1 on the Saffir-Simpson scale (119-153 km/h). Because it is ALL wind on Earth, every city gets it at the same time. Shown: new place B = the city downtown seen from a street corner, storm sky, rain streaks, signs swinging, awnings tearing off, traffic lights spinning; your living-room TV (weather map: every city red) in the cut back. Also shown (script checker r2): parked cars sliding down the avenue, a billboard tearing loose.",
+  "say": "Hour twelve. A hundred twenty. Hurricane force, in every city at once."
+ },
+ {
+  "id": "l6",
+  "text": "Hour 26. 260. Your roof leaves.",
+  "key": "roof",
+  "say": "Hour twenty-six. Two sixty. Your roof leaves.",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 5, absurd-but-real #2: HOUR 26 = 260 km/h >= 252 km/h = Category 5 (NOAA NHC Saffir-Simpson: 'catastrophic damage... a high percentage of framed homes will be destroyed, with total roof failure and wall collapse'). Place C: your living room (lived-in: the TV still on with the weather map, lamp, couch, rug, plant, pizza box, rattling window), the ceiling/roof lifts off and flies away; you and Mittens on the couch now look straight up at the storm sky, then you both dive for the basement door. Then MITTENS' STARE at the camera (silence, push-in ~1.5 s) = comment moment."
+ },
+ {
+  "id": "l7",
+  "text": "Hour 50. 500. Faster than any wind ever measured.",
+  "key": "measured",
+  "say": "Hour fifty. Five hundred. Faster than any wind ever measured.",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 6: HOUR 50 = 500 km/h, faster than any wind ever measured: the highest gust measured at a weather station is 408 km/h (WMO record: Barrow Island, Australia, 10 April 1996, Tropical Cyclone Olivia), and the fastest wind ever measured anywhere is about 486 km/h (Doppler radar, 3 May 1999 Bridge Creek-Moore tornado, Guinness World Records). 500 > 486. Shown (checker r1 staging fix): you and Mittens on the basement stairs, looking up through the open basement door and the roofless house: cars, sheds and whole trees fly across the sky overhead (no people); the counter passes a 'RECORD 486' tag. Tension: it still hasn't stopped."
+ },
+ {
+  "id": "l8",
+  "text": "Hour 124. 1,240. Faster than sound. Windows burst.",
+  "key": "sound",
+  "say": "Hour one twenty four. Twelve forty. Faster than sound. Windows burst.",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 7: HOUR 124 = 1,240 km/h > 1,235 km/h = the speed of sound in air at sea level, 20 C (343 m/s x 3.6). Supersonic air makes shock waves: every window in the city bursts. Back to place B (the city), wide: glass towers' windows shattering in waves, glittering shards streaming sideways, shockwave rings. Nobody shown (everyone sheltering)."
+ },
+ {
+  "id": "l9",
+  "text": "Hour 250. 2,500. Faster than Neptune, the windiest planet.",
+  "key": "Neptune",
+  "say": "Hour two fifty. Twenty-five hundred. Faster than Neptune, the windiest planet.",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "UPGRADE 8 = the biggest reveal (last seconds): HOUR 250 = 2,500 km/h, faster than Neptune's winds, the fastest in the Solar System (NASA: more than 2,000 km/h; usual top figure about 2,100 km/h = 580 m/s; Caltech Cool Cosmos). 2,500 > 2,100 (facts checker r1 fix: moved from hour 210). On-screen tag 'STILL RISING' = the open question (A9: will it ever stop?). Place D: crane up out of the city into space: the whole Earth wrapped in one white spinning storm spiral, every continent hidden. Ends on the frame-0 composition (loop)."
+ },
+ {
+  "id": "l10",
+  "text": "Where do you hide? A, basement. Or B, subway tunnel?",
+  "key": "tunnel",
+  "say": "Where do you hide? A, basement. Or B, subway tunnel?",
+  "speed": 1.12,
+  "y": 1380,
+  "formula": "Dec 31 test rule: a real A/B comment question with two options that follow from the premise (where would you shelter from wind that never stops: your basement, or a deep subway tunnel; script checker r1 fix, the kite was already gone), spoken over the moving space shot (no end card); on screen 'A: BASEMENT  B: SUBWAY TUNNEL  COMMENT A OR B'; runs straight into the title at the loop: '...Or B, the subway tunnel? / What if the wind got stronger every hour?'. Last frame = frame 0 composition."
+ }
+]
