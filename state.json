@@ -2190,7 +2190,8 @@
         "media_id": "18135421654834091",
         "posted_at": "2026-12-28T13:03-03:00",
         "note": "confirmed by weekly report Dec 28 (vidIQ post analytics)"
-      }
+      },
+      "files_deleted": "2027-01-01 (housekeeping: all platforms done >3 days)"
     },
     {
       "slug": "invisible",
@@ -2398,7 +2399,8 @@
         "via": "vidiq",
         "ai_label": true
       },
-      "approved_at": "2026-12-27 (owner replied \"ok\" in the Youtube chat)"
+      "approved_at": "2026-12-27 (owner replied \"ok\" in the Youtube chat)",
+      "files_deleted": "2027-01-01 (housekeeping: all platforms done >3 days)"
     },
     {
       "slug": "earthstops",
@@ -2633,12 +2635,19 @@
         "status": "retired"
       },
       "instagram": {
-        "status": "scheduled_vidiq",
+        "status": "posted",
         "vidiq_post": "62b30f83-37e2-4524-b4c1-40cf7a260b20",
         "publication_id": "c03430d3-bebd-4665-bd4e-86f4f4f30919",
         "due": "2027-01-01T06:35-03:00",
         "scheduled_for": "2027-01-01T06:35-03:00",
-        "checked_at": "2026-12-31T23:31-03:00"
+        "checked_at": "2027-01-01T06:37-03:00",
+        "url": "https://www.instagram.com/reel/Dhpfh_Qv2xU/",
+        "permalink": "https://www.instagram.com/reel/Dhpfh_Qv2xU/",
+        "media_id": "18118611743618544",
+        "posted_at": "2027-01-01T06:35-03:00",
+        "via": "vidiq",
+        "ai_label": true,
+        "note": "published by the vidIQ schedule; confirmed by morning run (no re-publish)"
       },
       "approval_note": "owner Dec 31 20:18: upload at its due time (look check 44/60 known)",
       "hold_note": "hold:true is left over from before the owner's OK (approval_note Dec 31 20:18); the evening check did not mark it held because YouTube was already published."
