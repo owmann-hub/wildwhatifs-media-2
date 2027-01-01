@@ -2633,10 +2633,12 @@
         "status": "retired"
       },
       "instagram": {
-        "status": "scheduled",
+        "status": "scheduled_vidiq",
         "vidiq_post": "62b30f83-37e2-4524-b4c1-40cf7a260b20",
         "publication_id": "c03430d3-bebd-4665-bd4e-86f4f4f30919",
-        "due": "2027-01-01T06:35-03:00"
+        "due": "2027-01-01T06:35-03:00",
+        "scheduled_for": "2027-01-01T06:35-03:00",
+        "checked_at": "2026-12-31T23:31-03:00"
       },
       "approval_note": "owner Dec 31 20:18: upload at its due time (look check 44/60 known)",
       "hold_note": "hold:true is left over from before the owner's OK (approval_note Dec 31 20:18); the evening check did not mark it held because YouTube was already published."
