@@ -2457,7 +2457,8 @@
         "posted_at": "2026-12-29T06:41-03:00",
         "via": "vidiq",
         "ai_label": true
-      }
+      },
+      "files_deleted": "2027-01-02 (housekeeping: all platforms done >3 days)"
     },
     {
       "slug": "onlyyou",
@@ -2705,7 +2706,8 @@
       },
       "instagram": {
         "status": "held",
-        "due": "2027-01-02T06:35-03:00"
+        "due": "2027-01-02T06:35-03:00",
+        "morning_check": "2027-01-02T06:35-03:00: held (approval pending, hold:true) -> skipped; nothing posted"
       }
     }
   ],
