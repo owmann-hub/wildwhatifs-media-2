@@ -2693,10 +2693,12 @@
       "approval": "approved",
       "status": "not_queued: video-look checker still FIX FIRST (47/60, bar 48) after 2 fix rounds; held for the owner's OK",
       "youtube": {
-        "status": "submitted",
+        "status": "posted",
         "vidiq_post": "d238292c-3723-49bc-b35c-04191eeb4a97",
         "publication_id": "36b4ad74-6973-4529-ac50-cad9f1d8d0db",
-        "posted_via": "vidIQ"
+        "posted_via": "vidIQ",
+        "id": "2oSJX2zr9Hk",
+        "url": "https://www.youtube.com/shorts/2oSJX2zr9Hk"
       },
       "tiktok": {
         "status": "retired",
