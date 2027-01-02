@@ -2694,7 +2694,9 @@
       "status": "not_queued: video-look checker still FIX FIRST (47/60, bar 48) after 2 fix rounds; held for the owner's OK",
       "youtube": {
         "status": "held",
-        "due": "2027-01-01T20:57-03:00"
+        "due": "2027-01-01T20:57-03:00",
+        "checked_at": "2027-01-01T22:57-03:00",
+        "note": "20:57 evening check: hold:true (approval pending) -> nothing posted; no vidIQ post, Zapier not used"
       },
       "tiktok": {
         "status": "retired",
