@@ -2696,7 +2696,8 @@
         "status": "held",
         "due": "2027-01-01T20:57-03:00",
         "checked_at": "2027-01-01T22:57-03:00",
-        "note": "20:57 evening check: hold:true (approval pending) -> nothing posted; no vidIQ post, Zapier not used"
+        "note": "20:57 evening check: hold:true (approval pending) -> nothing posted; no vidIQ post, Zapier not used",
+        "night_check": "2027-01-01T23:31-03:00: held (approval pending, hold:true) -> skipped; no vidIQ post, Zapier not used"
       },
       "tiktok": {
         "status": "retired",
