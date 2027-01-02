@@ -2690,25 +2690,25 @@
         ],
         "sound": "POST 13/14 (round 2; r1 POST 12/14). Voice 3, mix 3, shape 3, sound effects + copyright 4"
       },
-      "approval": "pending",
-      "hold": true,
+      "approval": "approved",
       "status": "not_queued: video-look checker still FIX FIRST (47/60, bar 48) after 2 fix rounds; held for the owner's OK",
       "youtube": {
-        "status": "held",
-        "due": "2027-01-01T20:57-03:00",
-        "checked_at": "2027-01-01T22:57-03:00",
-        "note": "20:57 evening check: hold:true (approval pending) -> nothing posted; no vidIQ post, Zapier not used",
-        "night_check": "2027-01-01T23:31-03:00: held (approval pending, hold:true) -> skipped; no vidIQ post, Zapier not used"
+        "status": "submitted",
+        "vidiq_post": "d238292c-3723-49bc-b35c-04191eeb4a97",
+        "publication_id": "36b4ad74-6973-4529-ac50-cad9f1d8d0db",
+        "posted_via": "vidIQ"
       },
       "tiktok": {
         "status": "retired",
         "note": "Dec 25 owner: Wild What Ifs no longer posts to TikTok"
       },
       "instagram": {
-        "status": "held",
-        "due": "2027-01-02T06:35-03:00",
-        "morning_check": "2027-01-02T06:35-03:00: held (approval pending, hold:true) -> skipped; nothing posted"
-      }
+        "status": "scheduled",
+        "vidiq_post": "d238292c-3723-49bc-b35c-04191eeb4a97",
+        "publication_id": "8d3210b6-c053-43f6-bcad-08e3e46c195b",
+        "due": "2027-01-02T11:43-03:00"
+      },
+      "approval_note": "owner Jan 2 10:42: upload (look check 47/60 known)"
     }
   ],
   "premise_bank": [
@@ -5150,11 +5150,9 @@
   "retention_dec26": "Best ~80% watched (hair 81, gravity flipped 79, nails 76, last person 76); hiccups 55, burps 61 lose people at 10-15 s; 47% swipe at start.",
   "zapier_backoff_until": "2026-12-29T23:33:57-03:00",
   "new_years_plan_applied": true,
-  "not_queued": [
-    {
-      "date": "2027-01-01",
-      "slug": "windhour",
-      "reason": "video-look checker FIX FIRST 47/60 (bar 48) after 2 fix rounds; all other checks pass; held for owner OK (queue item has hold:true)"
-    }
-  ]
+  "not_queued": [],
+  "owner_preapproval": {
+    "date": "2027-01-02",
+    "note": "Owner Jan 2 10:42: upload today's video too, even if the look check says FIX FIRST. Post via vidIQ (Zapier YouTube keeps 429ing)."
+  }
 }
